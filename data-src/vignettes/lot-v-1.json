@@ -1,0 +1,187 @@
+[
+ {
+  "id": "rhume",
+  "n": "Rhume",
+  "fam": "infectieux-orl"
+ },
+ {
+  "id": "grippe",
+  "n": "Grippe",
+  "fam": "infectieux-orl"
+ },
+ {
+  "id": "covid",
+  "n": "Covid-19",
+  "fam": "infectieux-orl"
+ },
+ {
+  "id": "angv",
+  "n": "Angine virale",
+  "fam": "infectieux-orl"
+ },
+ {
+  "id": "angs",
+  "n": "Angine à streptocoque",
+  "fam": "infectieux-orl"
+ },
+ {
+  "id": "otite",
+  "n": "Otite moyenne aiguë",
+  "fam": "infectieux-orl"
+ },
+ {
+  "id": "sinus",
+  "n": "Sinusite",
+  "fam": "infectieux-orl"
+ },
+ {
+  "id": "bronchite",
+  "n": "Bronchite aiguë",
+  "fam": "respiratoire"
+ },
+ {
+  "id": "pneumo",
+  "n": "Pneumonie",
+  "fam": "respiratoire"
+ },
+ {
+  "id": "asthme",
+  "n": "Crise d'asthme",
+  "fam": "respiratoire"
+ },
+ {
+  "id": "rhinite",
+  "n": "Rhinite allergique",
+  "fam": "infectieux-orl"
+ },
+ {
+  "id": "gastro",
+  "n": "Gastro-entérite",
+  "fam": "digestif"
+ },
+ {
+  "id": "appendicite",
+  "n": "Appendicite",
+  "fam": "digestif"
+ },
+ {
+  "id": "cystite",
+  "n": "Infection urinaire (cystite)",
+  "fam": "uro-genital"
+ },
+ {
+  "id": "migraine",
+  "n": "Migraine",
+  "fam": "neuro"
+ },
+ {
+  "id": "tension",
+  "n": "Mal de tête de tension",
+  "fam": "neuro"
+ },
+ {
+  "id": "conj",
+  "n": "Conjonctivite",
+  "fam": "yeux"
+ },
+ {
+  "id": "varicelle",
+  "n": "Varicelle",
+  "fam": "peau"
+ },
+ {
+  "id": "laryngite",
+  "n": "Laryngite (voix rauque)",
+  "fam": "infectieux-orl"
+ },
+ {
+  "id": "oteext",
+  "n": "Otite externe (oreille de nageur)",
+  "fam": "infectieux-orl"
+ },
+ {
+  "id": "bouchon",
+  "n": "Bouchon de cérumen",
+  "fam": "infectieux-orl"
+ },
+ {
+  "id": "epistaxis",
+  "n": "Saignement de nez",
+  "fam": "infectieux-orl"
+ },
+ {
+  "id": "abcesdent",
+  "n": "Abcès dentaire",
+  "fam": "infectieux-orl"
+ },
+ {
+  "id": "dentaire",
+  "n": "Carie ou rage de dent",
+  "fam": "infectieux-orl"
+ },
+ {
+  "id": "aphtes",
+  "n": "Aphtes",
+  "fam": "infectieux-orl"
+ },
+ {
+  "id": "mono",
+  "n": "Mononucléose",
+  "fam": "infectieux-orl"
+ },
+ {
+  "id": "scarlatine",
+  "n": "Scarlatine",
+  "fam": "infectieux-orl"
+ },
+ {
+  "id": "oreillons",
+  "n": "Oreillons",
+  "fam": "infectieux-orl"
+ },
+ {
+  "id": "rougeole",
+  "n": "Rougeole",
+  "fam": "infectieux-orl"
+ },
+ {
+  "id": "rubeole",
+  "n": "Rubéole",
+  "fam": "infectieux-orl"
+ },
+ {
+  "id": "coqueluche",
+  "n": "Coqueluche",
+  "fam": "respiratoire"
+ },
+ {
+  "id": "epiglottite",
+  "n": "Épiglottite (gorge qui gonfle)",
+  "fam": "infectieux-orl"
+ },
+ {
+  "id": "candidose",
+  "n": "Muguet (mycose de la bouche)",
+  "fam": "infectieux-orl"
+ },
+ {
+  "id": "lyme",
+  "n": "Maladie de Lyme (piqûre de tique)",
+  "fam": "infectieux-orl"
+ },
+ {
+  "id": "meningite",
+  "n": "Méningite",
+  "fam": "neuro"
+ },
+ {
+  "id": "purpurafulm",
+  "n": "Infection grave avec taches violettes",
+  "fam": "infectieux-orl"
+ },
+ {
+  "id": "septicemie",
+  "n": "Infection généralisée grave",
+  "fam": "infectieux-orl"
+ }
+]

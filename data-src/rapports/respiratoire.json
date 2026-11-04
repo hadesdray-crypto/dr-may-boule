@@ -1,0 +1,570 @@
+[
+ {
+  "id": "bronchite",
+  "nom": "Bronchite aiguë",
+  "cas": 4,
+  "top1": 3,
+  "top3": 4,
+  "prisPar": {
+   "touxpost": 1
+  },
+  "echecs": [
+   {
+    "age": 25,
+    "sexe": "F",
+    "mois": 3,
+    "fact": [],
+    "oui": [
+     "toux",
+     "nez",
+     "gorge",
+     "duree10"
+    ],
+    "classementObtenu": [
+     "touxpost 33%",
+     "rhume 21%",
+     "bronchite 15%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "progress (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "duree10"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pneumo",
+  "nom": "Pneumonie",
+  "cas": 4,
+  "top1": 3,
+  "top3": 4,
+  "prisPar": {
+   "grippe": 1
+  },
+  "echecs": [
+   {
+    "age": 45,
+    "sexe": "F",
+    "mois": 12,
+    "fact": [],
+    "oui": [
+     "fievre",
+     "toux",
+     "touxgrasse",
+     "poitrine",
+     "frissons",
+     "fatigue",
+     "courba"
+    ],
+    "classementObtenu": [
+     "grippe 49%",
+     "pneumo 42%",
+     "bronchite 6%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "souffle (P=0.65)",
+     "souffleeffort (P=0.7)",
+     "appetit (P=0.65)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "courba"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "asthme",
+  "nom": "Crise d'asthme",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "coqueluche",
+  "nom": "Coqueluche",
+  "cas": 4,
+  "top1": 1,
+  "top3": 3,
+  "prisPar": {
+   "touxpost": 2,
+   "bronchite": 1
+  },
+  "echecs": [
+   {
+    "age": 35,
+    "sexe": "F",
+    "mois": 3,
+    "fact": [],
+    "oui": [
+     "toux",
+     "touxquintes",
+     "touxnuit",
+     "duree10",
+     "contact"
+    ],
+    "classementObtenu": [
+     "touxpost 65%",
+     "coqueluche 18%",
+     "bronchite 14%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "progress (P=0.8)",
+     "nuit (P=0.6)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 45,
+    "sexe": "M",
+    "mois": 10,
+    "fact": [],
+    "oui": [
+     "toux",
+     "touxquintes",
+     "touxsemaines",
+     "nuit"
+    ],
+    "classementObtenu": [
+     "bronchite 10%",
+     "touxpost 6%",
+     "hta 4%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "touxnuit (P=0.7)",
+     "duree10 (P=0.8)",
+     "contact (P=0.7)",
+     "progress (P=0.8)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 22,
+    "sexe": "F",
+    "mois": 2,
+    "fact": [],
+    "oui": [
+     "toux",
+     "touxsemaines",
+     "touxnuit"
+    ],
+    "classementObtenu": [
+     "touxpost 68%",
+     "bronchite 12%",
+     "coqueluche 7%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "touxquintes (P=0.85)",
+     "duree10 (P=0.8)",
+     "contact (P=0.7)",
+     "progress (P=0.8)",
+     "nuit (P=0.6)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "tuberculose",
+  "nom": "Tuberculose",
+  "cas": 4,
+  "top1": 1,
+  "top3": 1,
+  "prisPar": {
+   "bronchite": 2,
+   "covid": 1
+  },
+  "echecs": [
+   {
+    "age": 45,
+    "sexe": "M",
+    "mois": 11,
+    "fact": [
+     "fumeur"
+    ],
+    "oui": [
+     "toux",
+     "touxsemaines",
+     "amaigri",
+     "sueursnuit",
+     "fievre",
+     "fatigue",
+     "touxsang"
+    ],
+    "classementObtenu": [
+     "bronchite 31%",
+     "covid 22%",
+     "diabete2 4%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "duree10 (P=0.9)",
+     "appetit (P=0.6)",
+     "souffleeffort (P=0.6)",
+     "progress (P=0.9)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 28,
+    "sexe": "F",
+    "mois": 2,
+    "fact": [],
+    "oui": [
+     "toux",
+     "touxsemaines",
+     "fievre",
+     "sueursnuit",
+     "amaigri",
+     "appetit",
+     "poitrine"
+    ],
+    "classementObtenu": [
+     "bronchite 62%",
+     "pleuresie 10%",
+     "covid 10%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "duree10 (P=0.9)",
+     "fatigue (P=0.75)",
+     "souffleeffort (P=0.6)",
+     "progress (P=0.9)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 22,
+    "sexe": "F",
+    "mois": 9,
+    "fact": [],
+    "oui": [
+     "toux",
+     "touxsemaines",
+     "fatigue",
+     "appetit"
+    ],
+    "classementObtenu": [
+     "covid 9%",
+     "bronchite 7%",
+     "lombalgie 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "duree10 (P=0.9)",
+     "amaigri (P=0.6)",
+     "souffleeffort (P=0.6)",
+     "progress (P=0.9)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "bpco",
+  "nom": "BPCO (bronches abîmées par le tabac)",
+  "cas": 4,
+  "top1": 2,
+  "top3": 4,
+  "prisPar": {
+   "bronchite": 1,
+   "touxpost": 1
+  },
+  "echecs": [
+   {
+    "age": 72,
+    "sexe": "F",
+    "mois": 12,
+    "fact": [
+     "fumeur"
+    ],
+    "oui": [
+     "toux",
+     "touxgrasse",
+     "souffle",
+     "souffleeffort",
+     "fatigue",
+     "fumeur",
+     "progress"
+    ],
+    "classementObtenu": [
+     "bronchite 83%",
+     "pneumo 11%",
+     "bpco 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "touxsemaines (P=0.8)",
+     "duree10 (P=0.85)",
+     "recidive (P=0.7)",
+     "aggeffort (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 55,
+    "sexe": "M",
+    "mois": 10,
+    "fact": [
+     "fumeur"
+    ],
+    "oui": [
+     "toux",
+     "touxsemaines",
+     "fumeur",
+     "touxgrasse"
+    ],
+    "classementObtenu": [
+     "touxpost 41%",
+     "bronchite 31%",
+     "bpco 12%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "duree10 (P=0.85)",
+     "souffle (P=0.9)",
+     "souffleeffort (P=0.9)",
+     "progress (P=0.85)",
+     "recidive (P=0.7)",
+     "aggeffort (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "embolie",
+  "nom": "Embolie pulmonaire (caillot dans le poumon)",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "pneumothorax",
+  "nom": "Pneumothorax (poumon qui se décolle)",
+  "cas": 4,
+  "top1": 3,
+  "top3": 3,
+  "prisPar": {
+   "bronchite": 1
+  },
+  "echecs": [
+   {
+    "age": 26,
+    "sexe": "F",
+    "mois": 6,
+    "fact": [],
+    "oui": [
+     "souffle",
+     "poitrine",
+     "toux"
+    ],
+    "classementObtenu": [
+     "bronchite 27%",
+     "covid 5%",
+     "touxpost 5%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "douleurpique (P=0.6)",
+     "soufflebrutal (P=0.75)",
+     "souffleeffort (P=0.6)",
+     "debut (P=0.8)",
+     "fumeur (P=0.65)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "toux"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "oedemepulm",
+  "nom": "Œdème pulmonaire (eau dans les poumons)",
+  "cas": 4,
+  "top1": 3,
+  "top3": 3,
+  "prisPar": {
+   "insuffcard": 1
+  },
+  "echecs": [
+   {
+    "age": 69,
+    "sexe": "M",
+    "mois": 2,
+    "fact": [
+     "cardiopathie"
+    ],
+    "oui": [
+     "souffle",
+     "souffleeffort",
+     "orthopnee",
+     "toux",
+     "nuit",
+     "oedemejambes",
+     "atcdcoeur"
+    ],
+    "classementObtenu": [
+     "insuffcard 93%",
+     "bpco 3%",
+     "embolie 1%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "souffleeffort (P dans ton profil: 0.04, absent => bruit de fond)"
+    ],
+    "signesAttendusMaisAbsents": [
+     "soufflerepos (P=0.8)",
+     "spo2bas (P=0.65)",
+     "frhaute (P=0.65)",
+     "tachy (P=0.6)",
+     "hypertens (P=0.6)",
+     "fatigue (P=0.65)",
+     "aggeffort (P=0.8)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "souffleeffort"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pleuresie",
+  "nom": "Pleurésie",
+  "cas": 4,
+  "top1": 0,
+  "top3": 4,
+  "prisPar": {
+   "bronchite": 3,
+   "pericardite": 1
+  },
+  "echecs": [
+   {
+    "age": 55,
+    "sexe": "M",
+    "mois": 12,
+    "fact": [],
+    "oui": [
+     "poitrine",
+     "toux",
+     "fievre",
+     "souffle",
+     "souffleeffort"
+    ],
+    "classementObtenu": [
+     "bronchite 55%",
+     "pleuresie 22%",
+     "pneumo 11%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "fatigue (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 40,
+    "sexe": "F",
+    "mois": 3,
+    "fact": [],
+    "oui": [
+     "poitrine",
+     "fievre",
+     "toux",
+     "fatigue"
+    ],
+    "classementObtenu": [
+     "bronchite 55%",
+     "covid 14%",
+     "pleuresie 10%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "souffle (P=0.65)",
+     "souffleeffort (P=0.6)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 68,
+    "sexe": "M",
+    "mois": 2,
+    "fact": [
+     "fumeur"
+    ],
+    "oui": [
+     "poitrine",
+     "souffle",
+     "souffleeffort",
+     "toux",
+     "amaigri",
+     "fatigue"
+    ],
+    "classementObtenu": [
+     "bronchite 36%",
+     "pneumo 26%",
+     "pleuresie 25%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "fievre (P=0.6)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 30,
+    "sexe": "M",
+    "mois": 1,
+    "fact": [],
+    "oui": [
+     "poitrine",
+     "douleurthor",
+     "douleurpique",
+     "toux",
+     "fievre",
+     "souffle"
+    ],
+    "classementObtenu": [
+     "pericardite 83%",
+     "pleuresie 10%",
+     "pneumothorax 4%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "souffleeffort (P=0.6)",
+     "fatigue (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "douleurthor"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fausseroute",
+  "nom": "Fausse route ou objet inhalé",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "touxpost",
+  "nom": "Toux qui traîne après une infection",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ }
+]

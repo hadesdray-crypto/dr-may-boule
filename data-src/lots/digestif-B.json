@@ -1,0 +1,102 @@
+[
+ {
+  "id": "occlusion",
+  "n": "Occlusion intestinale",
+  "c": "",
+  "fam": "digestif",
+  "urg": "urgences",
+  "grave": true,
+  "p": 0.001,
+  "traumato": false
+ },
+ {
+  "id": "peritonite",
+  "n": "Péritonite",
+  "c": "",
+  "fam": "digestif",
+  "urg": "15",
+  "grave": true,
+  "p": 0.001,
+  "traumato": false
+ },
+ {
+  "id": "hemorroides",
+  "n": "Hémorroïdes",
+  "c": "",
+  "fam": "digestif",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.02,
+  "traumato": false
+ },
+ {
+  "id": "fissure",
+  "n": "Fissure anale",
+  "c": "",
+  "fam": "digestif",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "intolactose",
+  "n": "Intolérance au lactose",
+  "c": "",
+  "fam": "digestif",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "coeliaque",
+  "n": "Intolérance au gluten (maladie cœliaque)",
+  "c": "",
+  "fam": "digestif",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.004,
+  "traumato": false
+ },
+ {
+  "id": "mici",
+  "n": "Maladie de Crohn ou colite inflammatoire",
+  "c": "",
+  "fam": "digestif",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.003,
+  "traumato": false
+ },
+ {
+  "id": "hernie",
+  "n": "Hernie",
+  "c": "",
+  "fam": "digestif",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.008,
+  "traumato": false
+ },
+ {
+  "id": "hemodig",
+  "n": "Saignement digestif grave",
+  "c": "",
+  "fam": "digestif",
+  "urg": "15",
+  "grave": true,
+  "p": 0.001,
+  "traumato": false
+ },
+ {
+  "id": "oxyures",
+  "n": "Oxyures (vers)",
+  "c": "",
+  "fam": "digestif",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.006,
+  "traumato": false
+ }
+]

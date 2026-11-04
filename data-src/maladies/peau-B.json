@@ -1,0 +1,873 @@
+{
+ "allergiemedoc": {
+  "s": {
+   "fievre": 0.25,
+   "toux": 0.05,
+   "gorge": 0.08,
+   "ventre": 0.05,
+   "nausee": 0.05,
+   "tete": 0.1,
+   "fatigue": 0.08,
+   "diarrhee": 0.03,
+   "purpura": 0.01,
+   "nuque": 0.01,
+   "confus": 0.01,
+   "malaise": 0.02,
+   "medocnew": 0.9,
+   "eruption": 0.85,
+   "demangeaisons": 0.6,
+   "urticaire": 0.3,
+   "boutons": 0.35,
+   "gonflevisage": 0.12,
+   "recidive": 0.2,
+   "debut": 0.5,
+   "progress": 0.4,
+   "contact": 0.1,
+   "voyage": 0.03,
+   "collectivite": 0.1,
+   "vesicules": 0.05,
+   "souffle": 0.08,
+   "siffle": 0.05,
+   "detresse": 0.02,
+   "plaquessec": 0.08,
+   "immuno": 0.04,
+   "duree10": 0.15,
+   "nez": 0.08,
+   "yeuxgratte": 0.1,
+   "vomis": 0.05,
+   "apresaliment": 0.03,
+   "piqure": 0.04,
+   "rougeolepro": 0.03,
+   "joues": 0.01
+  },
+  "a": "Arrête de prendre le médicament suspect seulement si ton médecin ou ton pharmacien te le dit, et montre-leur l'éruption. Ne gratte pas et garde la boîte du médicament.",
+  "m": "Consulte vite un médecin ou un pharmacien, le jour même si possible. Si ton visage ou ta langue gonflent ou si tu as du mal à respirer, appelle le 15 (ou le 112) tout de suite.",
+  "src": "HAS ; NICE CKS ; Ameli ; Vidal ; sociétés savantes de dermatologie ; Société française d'allergologie",
+  "age": [
+   [
+    0,
+    2,
+    0.7
+   ],
+   [
+    2,
+    15,
+    0.8
+   ],
+   [
+    15,
+    65,
+    1.2
+   ],
+   [
+    65,
+    120,
+    1.5
+   ]
+  ],
+  "risk": {
+   "allergie": 1.5,
+   "immunodep": 1.3
+  },
+  "note": "Estimation clinique. Question medocnew très liée à l'éruption."
+ },
+ "piqinsecte": {
+  "s": {
+   "fievre": 0.03,
+   "toux": 0.05,
+   "gorge": 0.04,
+   "ventre": 0.05,
+   "nausee": 0.05,
+   "tete": 0.1,
+   "fatigue": 0.08,
+   "diarrhee": 0.03,
+   "purpura": 0.01,
+   "nuque": 0.01,
+   "confus": 0.01,
+   "malaise": 0.02,
+   "piqure": 0.95,
+   "boutons": 0.6,
+   "demangeaisons": 0.7,
+   "eruption": 0.4,
+   "peauchaude": 0.08,
+   "gonflevisage": 0.04,
+   "debut": 0.6,
+   "progress": 0.15,
+   "erytheme": 0.02,
+   "tique": 0.03,
+   "vesicules": 0.1,
+   "contact": 0.05,
+   "duree10": 0.1,
+   "recidive": 0.3,
+   "urticaire": 0.12,
+   "abcescut": 0.03,
+   "medocnew": 0.05,
+   "chaleurext": 0.2,
+   "saison": 0.15,
+   "demangnuit": 0.04,
+   "poux": 0.01,
+   "plaquessec": 0.04,
+   "voyage": 0.08,
+   "effort": 0.1,
+   "collectivite": 0.1
+  },
+  "a": "Lave à l'eau et au savon, mets du froid sur la piqûre et évite de gratter. Si le dard est resté, retire-le doucement.",
+  "m": "En général pas besoin de médecin. Consulte si la rougeur s'étend, si ça chauffe, ou si tu as de la fièvre. Si ton visage gonfle ou si tu as du mal à respirer, appelle le 15 (ou le 112) tout de suite.",
+  "src": "HAS ; NICE CKS ; Ameli ; Vidal ; sociétés savantes de dermatologie ; Santé publique France",
+  "age": [
+   [
+    0,
+    2,
+    1.3
+   ],
+   [
+    2,
+    15,
+    2
+   ],
+   [
+    15,
+    65,
+    1
+   ],
+   [
+    65,
+    120,
+    0.7
+   ]
+  ],
+  "saison": {
+   "hiver": 0.3,
+   "printemps": 1.2,
+   "ete": 2.5,
+   "automne": 1
+  },
+  "risk": {
+   "allergie": 1.3
+  }
+ },
+ "erysipele": {
+  "s": {
+   "fievre": 0.75,
+   "toux": 0.05,
+   "gorge": 0.04,
+   "ventre": 0.05,
+   "nausee": 0.05,
+   "tete": 0.1,
+   "fatigue": 0.4,
+   "diarrhee": 0.03,
+   "purpura": 0.02,
+   "nuque": 0.01,
+   "confus": 0.03,
+   "malaise": 0.1,
+   "peauchaude": 0.92,
+   "fievre39": 0.35,
+   "frissons": 0.5,
+   "debut": 0.5,
+   "progress": 0.35,
+   "eruption": 0.6,
+   "ganglionsaut": 0.25,
+   "courba": 0.3,
+   "appetit": 0.3,
+   "jambeunique": 0.2,
+   "oedemejambes": 0.15,
+   "vesicules": 0.1,
+   "abcescut": 0.05,
+   "piqure": 0.1,
+   "demangeaisons": 0.1,
+   "boutons": 0.1,
+   "surpoids": 0.5,
+   "diabeteconnu": 0.2,
+   "immobil": 0.04,
+   "recidive": 0.2,
+   "contact": 0.03,
+   "tachy": 0.1,
+   "hypotens": 0.02,
+   "vomis": 0.04,
+   "brulurecut": 0.02,
+   "plaquessec": 0.05,
+   "mycoseplis": 0.12,
+   "immuno": 0.08,
+   "sedentaire": 0.3,
+   "alcool": 0.15
+  },
+  "a": "Repose-toi et surélève la jambe si elle est touchée. Ne mets pas de crème maison dessus et trace au stylo le bord de la rougeur pour voir si elle s'étend.",
+  "m": "Consulte un médecin dans la journée : il faut des antibiotiques. Si tu as très forte fièvre, si tu es confus, si la peau devient violette ou noire, va aux urgences ou appelle le 15.",
+  "src": "HAS ; Société de pathologie infectieuse de langue française (SPILF) ; Ameli ; NICE CKS cellulitis",
+  "age": [
+   [
+    0,
+    15,
+    0.1
+   ],
+   [
+    15,
+    40,
+    0.4
+   ],
+   [
+    40,
+    65,
+    1.5
+   ],
+   [
+    65,
+    120,
+    3
+   ]
+  ],
+  "risk": {
+   "obesite": 2,
+   "diabete": 2,
+   "immunodep": 2,
+   "anticoag": 1.2
+  },
+  "saison": {
+   "hiver": 0.9,
+   "printemps": 1,
+   "ete": 1.2,
+   "automne": 1
+  },
+  "note": "Jambe la plus fréquente ; peauchaude formulée assez large."
+ },
+ "abces": {
+  "s": {
+   "fievre": 0.25,
+   "toux": 0.05,
+   "gorge": 0.04,
+   "ventre": 0.05,
+   "nausee": 0.05,
+   "tete": 0.1,
+   "fatigue": 0.15,
+   "diarrhee": 0.03,
+   "purpura": 0.01,
+   "nuque": 0.01,
+   "confus": 0.01,
+   "malaise": 0.02,
+   "abcescut": 0.95,
+   "peauchaude": 0.55,
+   "frissons": 0.12,
+   "progress": 0.45,
+   "debut": 0.2,
+   "eruption": 0.3,
+   "boutons": 0.35,
+   "recidive": 0.35,
+   "acne": 0.2,
+   "piqure": 0.1,
+   "vesicules": 0.05,
+   "demangeaisons": 0.1,
+   "diabeteconnu": 0.1,
+   "surpoids": 0.4,
+   "contact": 0.12,
+   "ganglionsaut": 0.2,
+   "collectivite": 0.2,
+   "immuno": 0.05,
+   "duree10": 0.3
+  },
+  "a": "Mets des compresses chaudes pour calmer la douleur. Ne perce pas et n'écrase pas la boule toi-même.",
+  "m": "Consulte un médecin dans les jours qui viennent : il faut souvent l'ouvrir proprement. Va plus vite si tu as de la fièvre, si la rougeur s'étend ou si c'est sur le visage.",
+  "src": "HAS ; NICE CKS skin abscess ; Ameli ; SPILF",
+  "age": [
+   [
+    0,
+    2,
+    0.8
+   ],
+   [
+    2,
+    15,
+    0.7
+   ],
+   [
+    15,
+    50,
+    1.4
+   ],
+   [
+    50,
+    120,
+    1
+   ]
+  ],
+  "risk": {
+   "diabete": 1.8,
+   "immunodep": 2,
+   "obesite": 1.5
+  }
+ },
+ "verrues": {
+  "s": {
+   "fievre": 0.01,
+   "toux": 0.05,
+   "gorge": 0.04,
+   "ventre": 0.05,
+   "nausee": 0.05,
+   "tete": 0.1,
+   "fatigue": 0.08,
+   "diarrhee": 0.03,
+   "purpura": 0.01,
+   "nuque": 0.01,
+   "confus": 0.01,
+   "malaise": 0.02,
+   "verrue": 0.95,
+   "demangeaisons": 0.1,
+   "progress": 0.5,
+   "debut": 0.03,
+   "duree10": 0.55,
+   "eruption": 0.1,
+   "boutons": 0.15,
+   "recidive": 0.3,
+   "collectivite": 0.4,
+   "contact": 0.15,
+   "peauchaude": 0.02,
+   "abcescut": 0.02,
+   "vesicules": 0.02,
+   "croutes": 0.03,
+   "squames": 0.03,
+   "plaquessec": 0.05,
+   "ulcerationgen": 0.1,
+   "immuno": 0.08,
+   "piqure": 0.02,
+   "mycoseplis": 0.08,
+   "saigne": 0.02,
+   "douleurarticul": 0.02,
+   "rapportrisque": 0.15
+  },
+  "a": "Les verrues sont dues à un virus bénin et partent souvent seules, parfois après des mois. Ne les arrache pas et ne partage pas tes serviettes ni tes chaussures.",
+  "m": "Pas d'urgence. Vois ton médecin ou un dermatologue si elle fait mal, grossit, saigne, ou si elle est dans les parties intimes.",
+  "src": "HAS ; NICE CKS warts and verrucae ; Ameli ; Société française de dermatologie",
+  "age": [
+   [
+    0,
+    4,
+    0.3
+   ],
+   [
+    4,
+    18,
+    3
+   ],
+   [
+    18,
+    45,
+    1
+   ],
+   [
+    45,
+    120,
+    0.5
+   ]
+  ],
+  "risk": {
+   "immunodep": 2
+  },
+  "note": "verrue très spécifique."
+ },
+ "molluscum": {
+  "s": {
+   "fievre": 0.01,
+   "toux": 0.05,
+   "gorge": 0.04,
+   "ventre": 0.05,
+   "nausee": 0.05,
+   "tete": 0.1,
+   "fatigue": 0.08,
+   "diarrhee": 0.03,
+   "purpura": 0.01,
+   "nuque": 0.01,
+   "confus": 0.01,
+   "malaise": 0.02,
+   "boutons": 0.65,
+   "eruption": 0.4,
+   "verrue": 0.3,
+   "demangeaisons": 0.4,
+   "collectivite": 0.4,
+   "contact": 0.15,
+   "progress": 0.5,
+   "duree10": 0.55,
+   "debut": 0.03,
+   "vesicules": 0.1,
+   "peauchaude": 0.04,
+   "abcescut": 0.03,
+   "ulcerationgen": 0.2,
+   "recidive": 0.1,
+   "plaquessec": 0.15,
+   "plisgratt": 0.1,
+   "croutes": 0.05,
+   "immuno": 0.06,
+   "voyage": 0.02,
+   "acne": 0.03,
+   "poux": 0.01,
+   "rapportrisque": 0.2
+  },
+  "a": "Ce sont de petits boutons ronds et fermes dus à un virus bénin qui partent seuls en quelques mois. Évite de gratter, ne partage pas serviettes ni éponges.",
+  "m": "Pas d'urgence. Parles-en à un médecin si ça s'infecte, si les boutons sont nombreux ou près des yeux ou des parties intimes.",
+  "src": "HAS ; NICE CKS molluscum contagiosum ; Ameli ; Société française de dermatologie",
+  "age": [
+   [
+    0,
+    2,
+    0.5
+   ],
+   [
+    2,
+    12,
+    4
+   ],
+   [
+    12,
+    30,
+    0.8
+   ],
+   [
+    30,
+    120,
+    0.4
+   ]
+  ],
+  "risk": {
+   "immunodep": 2
+  },
+  "note": "Pas de symptôme dédié aux perles ombiliquées ; boutons sans grattage marqué."
+ },
+ "dermcontact": {
+  "s": {
+   "fievre": 0.02,
+   "toux": 0.05,
+   "gorge": 0.04,
+   "ventre": 0.05,
+   "nausee": 0.05,
+   "tete": 0.1,
+   "fatigue": 0.08,
+   "diarrhee": 0.03,
+   "purpura": 0.01,
+   "nuque": 0.01,
+   "confus": 0.01,
+   "malaise": 0.02,
+   "eruption": 0.85,
+   "demangeaisons": 0.85,
+   "vesicules": 0.35,
+   "plaquessec": 0.55,
+   "boutons": 0.4,
+   "croutes": 0.1,
+   "debut": 0.4,
+   "progress": 0.5,
+   "recidive": 0.4,
+   "medocnew": 0.08,
+   "contact": 0.03,
+   "peauchaude": 0.05,
+   "urticaire": 0.12,
+   "plisgratt": 0.1,
+   "gonflevisage": 0.05,
+   "duree10": 0.35,
+   "stress": 0.15,
+   "squames": 0.1,
+   "yeuxgratte": 0.1,
+   "saison": 0.1,
+   "demangnuit": 0.05,
+   "collectivite": 0.1,
+   "chaleurext": 0.05,
+   "piqure": 0.04,
+   "brulurecut": 0.04,
+   "acne": 0.04
+  },
+  "a": "Repère et évite ce qui a touché la peau (bijou, produit, plante, gants). Rince à l'eau claire, sans frotter, et mets une crème apaisante sans parfum.",
+  "m": "Pas d'urgence. Consulte si ça dure plus d'une semaine, si c'est étendu ou sur le visage. Si le visage gonfle ou si tu as du mal à respirer, appelle le 15 (ou le 112).",
+  "src": "HAS ; NICE CKS contact dermatitis ; Ameli ; Société française de dermatologie",
+  "age": [
+   [
+    0,
+    2,
+    0.6
+   ],
+   [
+    2,
+    15,
+    0.9
+   ],
+   [
+    15,
+    65,
+    1.2
+   ],
+   [
+    65,
+    120,
+    1
+   ]
+  ],
+  "risk": {
+   "allergie": 1.8,
+   "fam_allergie": 1.2
+  }
+ },
+ "alopecie": {
+  "s": {
+   "fievre": 0.03,
+   "toux": 0.05,
+   "gorge": 0.04,
+   "ventre": 0.05,
+   "nausee": 0.05,
+   "tete": 0.1,
+   "fatigue": 0.3,
+   "diarrhee": 0.03,
+   "purpura": 0.01,
+   "nuque": 0.01,
+   "confus": 0.01,
+   "malaise": 0.02,
+   "cheveux": 0.97,
+   "progress": 0.5,
+   "duree10": 0.55,
+   "debut": 0.05,
+   "stress": 0.4,
+   "epuisement": 0.15,
+   "frilosite": 0.12,
+   "prisepoids": 0.1,
+   "chaleurmal": 0.04,
+   "goitre": 0.03,
+   "pale": 0.1,
+   "demangeaisons": 0.1,
+   "squames": 0.12,
+   "plaquessec": 0.08,
+   "eruption": 0.04,
+   "boutons": 0.02,
+   "amaigri": 0.05,
+   "insomnie": 0.12,
+   "humeur": 0.1,
+   "recidive": 0.2,
+   "medocnew": 0.1,
+   "poilsplus": 0.03,
+   "poux": 0.01,
+   "rondrouge": 0.03,
+   "voyage": 0.01,
+   "immuno": 0.04,
+   "grossesse": 0.03,
+   "retardregles": 0.05,
+   "cycleirr": 0.08
+  },
+  "a": "Perdre 50 à 100 cheveux par jour est normal. Mange varié et évite les coiffures qui tirent. Une chute après un stress, une maladie ou un accouchement revient souvent à la normale.",
+  "m": "Pas d'urgence. Consulte si la chute dure plus de 2 ou 3 mois, si des plaques se vident ou si tu as de la fatigue ou un autre signe.",
+  "src": "HAS ; NICE CKS alopecia ; Ameli ; Société française de dermatologie",
+  "age": [
+   [
+    0,
+    10,
+    0.1
+   ],
+   [
+    10,
+    20,
+    0.5
+   ],
+   [
+    20,
+    50,
+    1.3
+   ],
+   [
+    50,
+    120,
+    1.4
+   ]
+  ],
+  "sexe": {
+   "F": 1,
+   "M": 1
+  },
+  "risk": {
+   "thyroide": 2,
+   "depression_atcd": 1.1
+  },
+  "note": "Cause très hétérogène ; profil moyen."
+ },
+ "pityriasis": {
+  "s": {
+   "fievre": 0.05,
+   "toux": 0.05,
+   "gorge": 0.1,
+   "ventre": 0.05,
+   "nausee": 0.05,
+   "tete": 0.1,
+   "fatigue": 0.15,
+   "diarrhee": 0.03,
+   "purpura": 0.01,
+   "nuque": 0.01,
+   "confus": 0.01,
+   "malaise": 0.02,
+   "eruption": 0.95,
+   "rondrouge": 0.45,
+   "squames": 0.5,
+   "demangeaisons": 0.5,
+   "boutons": 0.3,
+   "plaquessec": 0.4,
+   "progress": 0.4,
+   "debut": 0.1,
+   "duree10": 0.45,
+   "nez": 0.12,
+   "contact": 0.08,
+   "vesicules": 0.02,
+   "urticaire": 0.04,
+   "medocnew": 0.04,
+   "recidive": 0.03,
+   "plisgratt": 0.08,
+   "mycoseplis": 0.06,
+   "ganglions": 0.08,
+   "courba": 0.08,
+   "peauchaude": 0.02,
+   "croutes": 0.03,
+   "stress": 0.15,
+   "collectivite": 0.1,
+   "voyage": 0.02,
+   "rougeolepro": 0.03,
+   "ulcerationgen": 0.01,
+   "rapportrisque": 0.05
+  },
+  "a": "C'est une éruption bénigne qui part seule en 6 à 8 semaines. Évite les douches très chaudes et les savons agressifs, et mets une crème hydratante.",
+  "m": "Pas d'urgence. Consulte pour être sûr de la piste, car d'autres maladies de peau lui ressemblent, ou si tu es enceinte ou si ça gratte beaucoup.",
+  "src": "HAS ; NICE CKS pityriasis rosea ; Ameli ; Société française de dermatologie",
+  "age": [
+   [
+    0,
+    5,
+    0.2
+   ],
+   [
+    5,
+    35,
+    2
+   ],
+   [
+    35,
+    60,
+    0.8
+   ],
+   [
+    60,
+    120,
+    0.3
+   ]
+  ],
+  "saison": {
+   "hiver": 1.1,
+   "printemps": 1.2,
+   "ete": 0.7,
+   "automne": 1.2
+  },
+  "note": "Plaque 'médaillon' initiale souvent confondue avec rondrouge ; mycose à distinguer."
+ },
+ "morsure": {
+  "s": {
+   "fievre": 0.08,
+   "toux": 0.05,
+   "gorge": 0.04,
+   "ventre": 0.05,
+   "nausee": 0.05,
+   "tete": 0.1,
+   "fatigue": 0.08,
+   "diarrhee": 0.03,
+   "purpura": 0.01,
+   "nuque": 0.01,
+   "confus": 0.01,
+   "malaise": 0.02,
+   "piqure": 0.95,
+   "peauchaude": 0.25,
+   "debut": 0.7,
+   "progress": 0.15,
+   "vesicules": 0.02,
+   "eruption": 0.15,
+   "saigne": 0.4,
+   "anticoag": 0.04,
+   "boutons": 0.02,
+   "demangeaisons": 0.1,
+   "abcescut": 0.05,
+   "choc": 0.15,
+   "tique": 0.02,
+   "voyage": 0.08,
+   "ganglionsaut": 0.05,
+   "immuno": 0.03,
+   "diabeteconnu": 0.07,
+   "effort": 0.1,
+   "gonflevisage": 0.02,
+   "contact": 0.02,
+   "duree10": 0.05,
+   "recidive": 0.05,
+   "saison": 0.02
+  },
+  "a": "Lave tout de suite la plaie à l'eau et au savon pendant plusieurs minutes, puis désinfecte. Si ça saigne beaucoup, appuie dessus avec un linge propre.",
+  "m": "Consulte un médecin dans la journée : rage, tétanos et antibiotiques sont à envisager, surtout pour une morsure de chat, à la main, profonde ou d'un animal inconnu ou étranger. Si ça saigne fort, appelle le 15.",
+  "src": "HAS ; Ameli ; Institut Pasteur (rage) ; Santé publique France ; NICE CKS bites",
+  "age": [
+   [
+    0,
+    5,
+    1
+   ],
+   [
+    5,
+    15,
+    2
+   ],
+   [
+    15,
+    65,
+    1
+   ],
+   [
+    65,
+    120,
+    0.7
+   ]
+  ],
+  "saison": {
+   "hiver": 0.7,
+   "printemps": 1,
+   "ete": 1.5,
+   "automne": 0.9
+  },
+  "risk": {
+   "diabete": 1.2,
+   "immunodep": 1.2
+  }
+ },
+ "tiquepiq": {
+  "s": {
+   "fievre": 0.05,
+   "toux": 0.05,
+   "gorge": 0.04,
+   "ventre": 0.05,
+   "nausee": 0.05,
+   "tete": 0.1,
+   "fatigue": 0.15,
+   "diarrhee": 0.03,
+   "purpura": 0.01,
+   "nuque": 0.01,
+   "confus": 0.01,
+   "malaise": 0.02,
+   "tique": 0.97,
+   "piqure": 0.6,
+   "erytheme": 0.15,
+   "demangeaisons": 0.15,
+   "peauchaude": 0.04,
+   "courba": 0.12,
+   "douleurarticul": 0.03,
+   "eruption": 0.08,
+   "boutons": 0.1,
+   "voyage": 0.03,
+   "debut": 0.1,
+   "progress": 0.15,
+   "effort": 0.15,
+   "gonflevisage": 0.01,
+   "visagetombe": 0.01,
+   "abcescut": 0.03,
+   "duree10": 0.1,
+   "ganglionsaut": 0.04
+  },
+  "a": "Retire la tique vite avec un tire-tique, en tournant doucement, sans l'écraser ni mettre d'huile ou d'alcool. Désinfecte puis note la date et dessine le contour de la zone.",
+  "m": "Consulte un médecin dans les jours qui viennent si la tique est restée accrochée longtemps ou si un morceau reste. Surveille 1 mois : si une tache rouge s'agrandit ou si de la fièvre apparaît, vois un médecin sans attendre.",
+  "src": "HAS (recommandation borréliose de Lyme) ; Santé publique France ; Ameli ; NICE CKS Lyme disease",
+  "age": [
+   [
+    0,
+    5,
+    0.8
+   ],
+   [
+    5,
+    15,
+    2
+   ],
+   [
+    15,
+    65,
+    1.2
+   ],
+   [
+    65,
+    120,
+    0.9
+   ]
+  ],
+  "saison": {
+   "hiver": 0.15,
+   "printemps": 2,
+   "ete": 2,
+   "automne": 1
+  },
+  "note": "Forêts et herbes hautes ; tique=oui quasi certain."
+ },
+ "panaris": {
+  "s": {
+   "fievre": 0.05,
+   "toux": 0.05,
+   "gorge": 0.04,
+   "ventre": 0.05,
+   "nausee": 0.05,
+   "tete": 0.1,
+   "fatigue": 0.08,
+   "diarrhee": 0.03,
+   "purpura": 0.01,
+   "nuque": 0.01,
+   "confus": 0.01,
+   "malaise": 0.02,
+   "peauchaude": 0.55,
+   "abcescut": 0.5,
+   "progress": 0.45,
+   "debut": 0.2,
+   "nuit": 0.3,
+   "recidive": 0.15,
+   "piqure": 0.12,
+   "diabeteconnu": 0.12,
+   "immuno": 0.04,
+   "eruption": 0.1,
+   "boutons": 0.05,
+   "vesicules": 0.1,
+   "ongles": 0.2,
+   "fourmill": 0.04,
+   "douleurarticul": 0.06,
+   "ganglionsaut": 0.05,
+   "demangeaisons": 0.05,
+   "contact": 0.03,
+   "duree10": 0.15,
+   "stress": 0.15,
+   "verrue": 0.03,
+   "mycoseplis": 0.04,
+   "frissons": 0.05,
+   "choc": 0.1,
+   "effort": 0.1
+  },
+  "a": "Trempe le doigt dans de l'eau tiède savonneuse, puis sèche-le bien et désinfecte. Ne perce pas et ne coupe pas la peau toi-même.",
+  "m": "Consulte un médecin dans les 1 à 2 jours si ça bat, si le pus se voit ou si ça ne s'améliore pas : il faut parfois l'ouvrir. Va plus vite si la rougeur remonte dans la main ou si tu as de la fièvre.",
+  "src": "HAS ; NICE CKS paronychia ; Ameli ; SPILF",
+  "age": [
+   [
+    0,
+    5,
+    0.5
+   ],
+   [
+    5,
+    15,
+    0.8
+   ],
+   [
+    15,
+    65,
+    1.3
+   ],
+   [
+    65,
+    120,
+    0.9
+   ]
+  ],
+  "risk": {
+   "diabete": 1.8,
+   "immunodep": 1.8
+  },
+  "sexe": {
+   "F": 1.3,
+   "M": 1
+  },
+  "note": "Pas de symptôme 'doigt' : peauchaude/abcescut utilisés."
+ }
+}

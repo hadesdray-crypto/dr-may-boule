@@ -1,0 +1,102 @@
+[
+ {
+  "id": "anxiete",
+  "n": "Anxiété",
+  "c": "",
+  "fam": "psy-sommeil",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.05,
+  "traumato": false
+ },
+ {
+  "id": "panique",
+  "n": "Crise de panique",
+  "c": "",
+  "fam": "psy-sommeil",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.02,
+  "traumato": false
+ },
+ {
+  "id": "depression",
+  "n": "Dépression",
+  "c": "",
+  "fam": "psy-sommeil",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.04,
+  "traumato": false
+ },
+ {
+  "id": "burnout",
+  "n": "Burn-out (épuisement)",
+  "c": "",
+  "fam": "psy-sommeil",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.02,
+  "traumato": false
+ },
+ {
+  "id": "insomnie",
+  "n": "Insomnie",
+  "c": "",
+  "fam": "psy-sommeil",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.04,
+  "traumato": false
+ },
+ {
+  "id": "apnee",
+  "n": "Apnée du sommeil",
+  "c": "",
+  "fam": "psy-sommeil",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.015,
+  "traumato": false
+ },
+ {
+  "id": "tdah",
+  "n": "Trouble de l'attention (TDAH)",
+  "c": "",
+  "fam": "psy-sommeil",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "detresse",
+  "n": "Détresse psychologique sévère",
+  "c": "",
+  "fam": "psy-sommeil",
+  "urg": "15",
+  "grave": true,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "jambesimp",
+  "n": "Jambes sans repos",
+  "c": "",
+  "fam": "psy-sommeil",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.008,
+  "traumato": false
+ },
+ {
+  "id": "alcoolabus",
+  "n": "Consommation d'alcool excessive",
+  "c": "",
+  "fam": "psy-sommeil",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ }
+]

@@ -1,0 +1,384 @@
+[
+ {
+  "id": "conj",
+  "nom": "Conjonctivite",
+  "cas": 4,
+  "top1": 3,
+  "top3": 4,
+  "prisPar": {
+   "conjallerg": 1
+  },
+  "echecs": [
+   {
+    "age": 40,
+    "sexe": "M",
+    "mois": 3,
+    "fact": [
+     "allergie"
+    ],
+    "oui": [
+     "yeuxrouges",
+     "yeuxgratte",
+     "eternue",
+     "saison"
+    ],
+    "classementObtenu": [
+     "conjallerg 92%",
+     "rhinite 4%",
+     "conj 2%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "saison (P dans ton profil: 0.10)"
+    ],
+    "signesAttendusMaisAbsents": [],
+    "signesDuGagnantQuiLeFavorisent": [
+     "eternue",
+     "saison"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "orgelet",
+  "nom": "Orgelet",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "chalazion",
+  "nom": "Chalazion",
+  "cas": 4,
+  "top1": 3,
+  "top3": 4,
+  "prisPar": {
+   "blepharite": 1
+  },
+  "echecs": [
+   {
+    "age": 38,
+    "sexe": "F",
+    "mois": 8,
+    "fact": [],
+    "oui": [
+     "oeilpaupiere",
+     "duree10",
+     "yeuxsecs",
+     "yeuxgratte"
+    ],
+    "classementObtenu": [
+     "blepharite 38%",
+     "chalazion 23%",
+     "yeuxsecs 22%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "progress (P=0.85)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "yeuxsecs",
+     "yeuxgratte"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "keratite",
+  "nom": "Kératite (cornée irritée)",
+  "cas": 4,
+  "top1": 3,
+  "top3": 4,
+  "prisPar": {
+   "corpsetoeil": 1
+  },
+  "echecs": [
+   {
+    "age": 40,
+    "sexe": "M",
+    "mois": 6,
+    "fact": [],
+    "oui": [
+     "oeildouleur",
+     "yeuxrouges",
+     "yeuxlarmes",
+     "corpsoeil"
+    ],
+    "classementObtenu": [
+     "corpsetoeil 80%",
+     "keratite 18%",
+     "uveite 1%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "lumiere (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "corpsoeil"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "glaucome",
+  "nom": "Glaucome aigu",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "uveite",
+  "nom": "Uvéite",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "corpsetoeil",
+  "nom": "Corps étranger dans l'œil",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "yeuxsecs",
+  "nom": "Yeux secs",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "blepharite",
+  "nom": "Blépharite",
+  "cas": 4,
+  "top1": 1,
+  "top3": 4,
+  "prisPar": {
+   "yeuxsecs": 3
+  },
+  "echecs": [
+   {
+    "age": 45,
+    "sexe": "F",
+    "mois": 1,
+    "fact": [],
+    "oui": [
+     "yeuxrouges",
+     "yeuxgratte",
+     "yeuxsecs",
+     "duree10"
+    ],
+    "classementObtenu": [
+     "yeuxsecs 87%",
+     "blepharite 9%",
+     "troublevue 2%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "progress (P=0.9)",
+     "recidive (P=0.65)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 35,
+    "sexe": "F",
+    "mois": 3,
+    "fact": [],
+    "oui": [
+     "yeuxrouges",
+     "yeuxgratte",
+     "yeuxsecs",
+     "recidive"
+    ],
+    "classementObtenu": [
+     "yeuxsecs 63%",
+     "conj 17%",
+     "blepharite 10%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "progress (P=0.9)",
+     "duree10 (P=0.8)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 28,
+    "sexe": "M",
+    "mois": 7,
+    "fact": [],
+    "oui": [
+     "yeuxgratte",
+     "yeuxsecs",
+     "duree10",
+     "progress"
+    ],
+    "classementObtenu": [
+     "yeuxsecs 78%",
+     "troublevue 12%",
+     "blepharite 7%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "yeuxrouges (P=0.6)",
+     "recidive (P=0.65)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "decolretine",
+  "nom": "Décollement de la rétine",
+  "cas": 4,
+  "top1": 2,
+  "top3": 2,
+  "prisPar": {
+   "troublevue": 2
+  },
+  "echecs": [
+   {
+    "age": 55,
+    "sexe": "F",
+    "mois": 10,
+    "fact": [],
+    "oui": [
+     "mouches",
+     "visionbaisse",
+     "progress"
+    ],
+    "classementObtenu": [
+     "troublevue 8%",
+     "panaris 5%",
+     "bouchon 4%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [],
+    "signesDuGagnantQuiLeFavorisent": [
+     "progress"
+    ]
+   },
+   {
+    "age": 45,
+    "sexe": "M",
+    "mois": 6,
+    "fact": [],
+    "oui": [
+     "mouches",
+     "progress",
+     "duree10",
+     "effort"
+    ],
+    "classementObtenu": [
+     "troublevue 28%",
+     "varices 6%",
+     "diabete2 4%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "duree10 (P dans ton profil: 0.10)",
+     "effort (P dans ton profil: 0.10, absent => bruit de fond)"
+    ],
+    "signesAttendusMaisAbsents": [
+     "visionbaisse (P=0.6)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "progress",
+     "duree10"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "conjallerg",
+  "nom": "Conjonctivite allergique",
+  "cas": 4,
+  "top1": 3,
+  "top3": 4,
+  "prisPar": {
+   "rhinite": 1
+  },
+  "echecs": [
+   {
+    "age": 35,
+    "sexe": "M",
+    "mois": 6,
+    "fact": [
+     "allergie"
+    ],
+    "oui": [
+     "yeuxgratte",
+     "yeuxlarmes",
+     "eternue",
+     "nez",
+     "saison",
+     "recidive"
+    ],
+    "classementObtenu": [
+     "rhinite 65%",
+     "conjallerg 35%",
+     "rhume 0%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "yeuxrouges (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "sousconj",
+  "nom": "Saignement sur le blanc de l'œil",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "troublevue",
+  "nom": "Trouble de la vue (lunettes)",
+  "cas": 4,
+  "top1": 3,
+  "top3": 4,
+  "prisPar": {
+   "yeuxsecs": 1
+  },
+  "echecs": [
+   {
+    "age": 45,
+    "sexe": "F",
+    "mois": 2,
+    "fact": [],
+    "oui": [
+     "tete",
+     "yeuxsecs",
+     "yeuxgratte",
+     "progress",
+     "duree10"
+    ],
+    "classementObtenu": [
+     "yeuxsecs 72%",
+     "troublevue 25%",
+     "blepharite 1%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [],
+    "signesDuGagnantQuiLeFavorisent": [
+     "yeuxsecs",
+     "yeuxgratte"
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,132 @@
+[
+ {
+  "id": "conj",
+  "n": "Conjonctivite",
+  "c": "9A60",
+  "fam": "yeux",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.03,
+  "traumato": false
+ },
+ {
+  "id": "orgelet",
+  "n": "Orgelet",
+  "c": "",
+  "fam": "yeux",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "chalazion",
+  "n": "Chalazion",
+  "c": "",
+  "fam": "yeux",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.004,
+  "traumato": false
+ },
+ {
+  "id": "keratite",
+  "n": "Kératite (cornée irritée)",
+  "c": "",
+  "fam": "yeux",
+  "urg": "urgences",
+  "grave": false,
+  "p": 0.003,
+  "traumato": false
+ },
+ {
+  "id": "glaucome",
+  "n": "Glaucome aigu",
+  "c": "",
+  "fam": "yeux",
+  "urg": "urgences",
+  "grave": true,
+  "p": 0.001,
+  "traumato": false
+ },
+ {
+  "id": "uveite",
+  "n": "Uvéite",
+  "c": "",
+  "fam": "yeux",
+  "urg": "urgences",
+  "grave": false,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "corpsetoeil",
+  "n": "Corps étranger dans l'œil",
+  "c": "",
+  "fam": "yeux",
+  "urg": "urgences",
+  "grave": false,
+  "p": 0.005,
+  "traumato": false
+ },
+ {
+  "id": "yeuxsecs",
+  "n": "Yeux secs",
+  "c": "",
+  "fam": "yeux",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.02,
+  "traumato": false
+ },
+ {
+  "id": "blepharite",
+  "n": "Blépharite",
+  "c": "",
+  "fam": "yeux",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "decolretine",
+  "n": "Décollement de la rétine",
+  "c": "",
+  "fam": "yeux",
+  "urg": "urgences",
+  "grave": true,
+  "p": 0.001,
+  "traumato": false
+ },
+ {
+  "id": "conjallerg",
+  "n": "Conjonctivite allergique",
+  "c": "",
+  "fam": "yeux",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.03,
+  "traumato": false
+ },
+ {
+  "id": "sousconj",
+  "n": "Saignement sur le blanc de l'œil",
+  "c": "",
+  "fam": "yeux",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.005,
+  "traumato": false
+ },
+ {
+  "id": "troublevue",
+  "n": "Trouble de la vue (lunettes)",
+  "c": "",
+  "fam": "yeux",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.03,
+  "traumato": false
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "id": "aphtes",
+  "n": "Aphtes",
+  "c": "",
+  "fam": "infectieux-orl",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.03,
+  "traumato": false
+ },
+ {
+  "id": "mono",
+  "n": "Mononucléose",
+  "c": "",
+  "fam": "infectieux-orl",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "scarlatine",
+  "n": "Scarlatine",
+  "c": "",
+  "fam": "infectieux-orl",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.004,
+  "traumato": false
+ },
+ {
+  "id": "oreillons",
+  "n": "Oreillons",
+  "c": "",
+  "fam": "infectieux-orl",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "rougeole",
+  "n": "Rougeole",
+  "c": "",
+  "fam": "infectieux-orl",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "rubeole",
+  "n": "Rubéole",
+  "c": "",
+  "fam": "infectieux-orl",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.001,
+  "traumato": false
+ },
+ {
+  "id": "epiglottite",
+  "n": "Épiglottite (gorge qui gonfle)",
+  "c": "",
+  "fam": "infectieux-orl",
+  "urg": "15",
+  "grave": true,
+  "p": 0.0005,
+  "traumato": false
+ },
+ {
+  "id": "candidose",
+  "n": "Muguet (mycose de la bouche)",
+  "c": "",
+  "fam": "infectieux-orl",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.004,
+  "traumato": false
+ },
+ {
+  "id": "lyme",
+  "n": "Maladie de Lyme (piqûre de tique)",
+  "c": "",
+  "fam": "infectieux-orl",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "purpurafulm",
+  "n": "Infection grave avec taches violettes",
+  "c": "",
+  "fam": "infectieux-orl",
+  "urg": "15",
+  "grave": true,
+  "p": 0.0005,
+  "traumato": false
+ },
+ {
+  "id": "septicemie",
+  "n": "Infection généralisée grave",
+  "c": "",
+  "fam": "infectieux-orl",
+  "urg": "15",
+  "grave": true,
+  "p": 0.001,
+  "traumato": false
+ },
+ {
+  "id": "paludisme",
+  "n": "Paludisme (après un voyage)",
+  "c": "",
+  "fam": "infectieux-orl",
+  "urg": "urgences",
+  "grave": true,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "dengue",
+  "n": "Dengue ou fièvre après voyage",
+  "c": "",
+  "fam": "infectieux-orl",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "hepatite",
+  "n": "Hépatite virale",
+  "c": "",
+  "fam": "infectieux-orl",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.002,
+  "traumato": false
+ }
+]

@@ -1,0 +1,1467 @@
+{
+ "fievre": {
+  "q": "Tu as de la fièvre (plus de 38 °C au thermomètre) ?",
+  "sys": "general",
+  "bg": 0.08,
+  "auto": "temp>=38"
+ },
+ "fievre39": {
+  "q": "La fièvre monte au-dessus de 39 °C ?",
+  "sys": "general",
+  "bg": 0.03,
+  "need": "fievre",
+  "auto": "temp>=39"
+ },
+ "debut": {
+  "q": "Ça a commencé d'un coup, en quelques heures ?",
+  "sys": "contexte",
+  "bg": 0.25
+ },
+ "courba": {
+  "q": "Tu as mal partout dans les muscles (courbatures) ?",
+  "sys": "general",
+  "bg": 0.08
+ },
+ "fatigue": {
+  "q": "Tu es tellement fatigué que tu veux rester au lit ?",
+  "sys": "general",
+  "bg": 0.2
+ },
+ "toux": {
+  "q": "Tu tousses ?",
+  "sys": "resp",
+  "bg": 0.12
+ },
+ "nez": {
+  "q": "Ton nez coule ou il est bouché ?",
+  "sys": "orl",
+  "bg": 0.15
+ },
+ "eternue": {
+  "q": "Tu éternues beaucoup ?",
+  "sys": "orl",
+  "bg": 0.08
+ },
+ "gorge": {
+  "q": "Tu as mal à la gorge, surtout en avalant ?",
+  "sys": "orl",
+  "bg": 0.08
+ },
+ "ganglions": {
+  "q": "Tu as des petites boules gonflées et douloureuses dans le cou ?",
+  "sys": "orl",
+  "bg": 0.04
+ },
+ "oreille": {
+  "q": "Tu as mal à l'oreille ?",
+  "sys": "orl",
+  "bg": 0.03
+ },
+ "visage": {
+  "q": "Tu as mal au visage, autour du nez ou sous les yeux, surtout en te penchant ?",
+  "sys": "orl",
+  "bg": 0.04
+ },
+ "odorat": {
+  "q": "Tu ne sens plus les odeurs ou le goût des aliments ?",
+  "sys": "orl",
+  "bg": 0.02
+ },
+ "souffle": {
+  "q": "Tu es essoufflé plus que d'habitude ?",
+  "sys": "resp",
+  "bg": 0.05
+ },
+ "siffle": {
+  "q": "Ta respiration siffle, comme un petit sifflet dans la poitrine ?",
+  "sys": "resp",
+  "bg": 0.03
+ },
+ "poitrine": {
+  "q": "Tu as mal à la poitrine quand tu respires fort ou que tu tousses ?",
+  "sys": "resp",
+  "bg": 0.04
+ },
+ "nausee": {
+  "q": "Tu as envie de vomir, ou tu as vomi ?",
+  "sys": "digestif",
+  "bg": 0.06
+ },
+ "diarrhee": {
+  "q": "Tu as la diarrhée (caca liquide plusieurs fois par jour) ?",
+  "sys": "digestif",
+  "bg": 0.05
+ },
+ "ventre": {
+  "q": "Tu as mal au ventre ?",
+  "sys": "digestif",
+  "bg": 0.1
+ },
+ "fid": {
+  "q": "La douleur est surtout en bas à droite du ventre ?",
+  "sys": "digestif",
+  "bg": 0.02,
+  "need": "ventre"
+ },
+ "pipi": {
+  "q": "Ça brûle ou ça pique quand tu fais pipi ?",
+  "sys": "uro",
+  "bg": 0.03
+ },
+ "pipifreq": {
+  "q": "Tu dois faire pipi très souvent, juste un petit peu à chaque fois ?",
+  "sys": "uro",
+  "bg": 0.04
+ },
+ "tete": {
+  "q": "Tu as mal à la tête ?",
+  "sys": "neuro",
+  "bg": 0.15
+ },
+ "lumiere": {
+  "q": "La lumière ou le bruit te dérangent beaucoup ?",
+  "sys": "neuro",
+  "bg": 0.05,
+  "need": "tete"
+ },
+ "yeuxrouges": {
+  "q": "Tes yeux sont rouges et collent le matin ?",
+  "sys": "yeux",
+  "bg": 0.03
+ },
+ "yeuxgratte": {
+  "q": "Tes yeux piquent ou grattent ?",
+  "sys": "yeux",
+  "bg": 0.06
+ },
+ "boutons": {
+  "q": "Tu as des petits boutons qui grattent sur le corps ?",
+  "sys": "peau",
+  "bg": 0.03
+ },
+ "contact": {
+  "q": "Quelqu'un autour de toi a été malade ces derniers jours ?",
+  "sys": "contexte",
+  "bg": 0.3
+ },
+ "frissons": {
+  "q": "Tu as des frissons, tu trembles de froid ?",
+  "sys": "general",
+  "bg": 0.05,
+  "need": "fievre"
+ },
+ "amaigri": {
+  "q": "Tu as perdu du poids sans faire de régime ?",
+  "sys": "general",
+  "bg": 0.04
+ },
+ "sueursnuit": {
+  "q": "Tu te réveilles la nuit trempé de sueur ?",
+  "sys": "general",
+  "bg": 0.04
+ },
+ "soif": {
+  "q": "Tu as très soif, tu bois beaucoup plus que d'habitude ?",
+  "sys": "endocrino",
+  "bg": 0.05
+ },
+ "malaise": {
+  "q": "Tu as eu un malaise, ou tu as failli t'évanouir ?",
+  "sys": "general",
+  "bg": 0.03
+ },
+ "perteconn": {
+  "q": "Tu as perdu connaissance quelques instants ?",
+  "sys": "neuro",
+  "bg": 0.01,
+  "need": "malaise"
+ },
+ "appetit": {
+  "q": "Tu n'as plus faim, tu manges beaucoup moins que d'habitude ?",
+  "sys": "general",
+  "bg": 0.06
+ },
+ "confus": {
+  "q": "Tu es confus : tu ne sais plus où tu es, ou tu dis des choses bizarres ?",
+  "sys": "neuro",
+  "bg": 0.02
+ },
+ "somnolent": {
+  "q": "Tu es très difficile à réveiller, ou anormalement endormi ?",
+  "sys": "general",
+  "bg": 0.02
+ },
+ "deshydrat": {
+  "q": "Tu as la bouche très sèche et tu fais très peu pipi ?",
+  "sys": "general",
+  "bg": 0.03
+ },
+ "hypotherm": {
+  "q": "Tu as très froid et tu grelottes sans arriver à te réchauffer ?",
+  "sys": "general",
+  "bg": 0.01,
+  "auto": "temp<35"
+ },
+ "tachy": {
+  "q": "Ton cœur bat très vite au repos (plus de 100 par minute) ?",
+  "sys": "cardio",
+  "bg": 0.05,
+  "auto": "fc>100"
+ },
+ "brady": {
+  "q": "Ton cœur bat très lentement au repos (moins de 50 par minute) ?",
+  "sys": "cardio",
+  "bg": 0.02,
+  "auto": "fc<50"
+ },
+ "spo2bas": {
+  "q": "Ton appareil indique peu d'oxygène dans le sang (moins de 94 %) ?",
+  "sys": "resp",
+  "bg": 0.01,
+  "auto": "spo2<94"
+ },
+ "frhaute": {
+  "q": "Tu respires très vite (plus de 25 fois par minute) ?",
+  "sys": "resp",
+  "bg": 0.03,
+  "auto": "fr>25"
+ },
+ "hta180": {
+  "q": "Ta tension est très élevée (14 ou plus, voire 18 en haut) ?",
+  "sys": "cardio",
+  "bg": 0.02,
+  "auto": "sys>=180"
+ },
+ "hta140": {
+  "q": "Ta tension est élevée (14 ou plus en haut) ?",
+  "sys": "cardio",
+  "bg": 0.12,
+  "auto": "sys>=140"
+ },
+ "hypotens": {
+  "q": "Ta tension est très basse (moins de 9 en haut) ?",
+  "sys": "cardio",
+  "bg": 0.02,
+  "auto": "sys<90"
+ },
+ "surpoids": {
+  "q": "Tu es en surpoids important (IMC 30 ou plus) ?",
+  "sys": "endocrino",
+  "bg": 0.3,
+  "auto": "imc>=30"
+ },
+ "maigre": {
+  "q": "Tu es très mince, en dessous du poids normal (IMC moins de 18,5) ?",
+  "sys": "endocrino",
+  "bg": 0.04,
+  "auto": "imc<18.5"
+ },
+ "sedentaire": {
+  "q": "Tu marches très peu dans la journée (moins de 3000 pas) ?",
+  "sys": "general",
+  "bg": 0.2,
+  "auto": "pas<3000"
+ },
+ "sommeilcourt": {
+  "q": "Tu dors moins de 6 heures par nuit ?",
+  "sys": "psy",
+  "bg": 0.2,
+  "auto": "sommeil<6"
+ },
+ "voixrauque": {
+  "q": "Ta voix est rauque, ou tu l'as perdue ?",
+  "sys": "orl",
+  "bg": 0.04
+ },
+ "avaler": {
+  "q": "Tu as du mal à avaler, même ta salive ?",
+  "sys": "orl",
+  "bg": 0.02,
+  "need": "gorge"
+ },
+ "plaquesgorge": {
+  "q": "Tu vois des points blancs ou du pus au fond de la gorge ?",
+  "sys": "orl",
+  "bg": 0.02,
+  "need": "gorge"
+ },
+ "otorrhee": {
+  "q": "Du liquide ou du pus coule de ton oreille ?",
+  "sys": "orl",
+  "bg": 0.01,
+  "need": "oreille"
+ },
+ "surdite": {
+  "q": "Tu entends moins bien d'un coup ?",
+  "sys": "orl",
+  "bg": 0.02
+ },
+ "acouphene": {
+  "q": "Tu entends des sifflements ou des bourdonnements dans l'oreille ?",
+  "sys": "orl",
+  "bg": 0.04
+ },
+ "epistaxis": {
+  "q": "Tu saignes du nez ?",
+  "sys": "orl",
+  "bg": 0.03
+ },
+ "nezpurulent": {
+  "q": "Ce qui sort de ton nez est jaune ou vert et épais ?",
+  "sys": "orl",
+  "bg": 0.03,
+  "need": "nez"
+ },
+ "dentmal": {
+  "q": "Tu as mal à une dent ou à une gencive ?",
+  "sys": "orl",
+  "bg": 0.04
+ },
+ "gonflejoue": {
+  "q": "Ta joue ou ta mâchoire est gonflée ?",
+  "sys": "orl",
+  "bg": 0.01
+ },
+ "aphtes": {
+  "q": "Tu as des petites plaies blanches douloureuses dans la bouche ?",
+  "sys": "orl",
+  "bg": 0.03
+ },
+ "ronfle": {
+  "q": "Tu ronfles fort, d'après les autres ?",
+  "sys": "orl",
+  "bg": 0.12
+ },
+ "apnees": {
+  "q": "On te dit que tu t'arrêtes de respirer pendant ton sommeil ?",
+  "sys": "orl",
+  "bg": 0.04
+ },
+ "touxaboie": {
+  "q": "Ta toux ressemble à un aboiement de chien ?",
+  "sys": "resp",
+  "bg": 0.01,
+  "need": "toux"
+ },
+ "oeilpaupiere": {
+  "q": "Tu as une petite boule rouge et douloureuse au bord de la paupière ?",
+  "sys": "yeux",
+  "bg": 0.01
+ },
+ "oeildouleur": {
+  "q": "Tu as très mal à un œil, qui est rouge ?",
+  "sys": "yeux",
+  "bg": 0.01
+ },
+ "visionbaisse": {
+  "q": "Tu vois beaucoup moins bien d'un œil, d'un coup ?",
+  "sys": "yeux",
+  "bg": 0.01
+ },
+ "halos": {
+  "q": "Tu vois des cercles colorés autour des lumières ?",
+  "sys": "yeux",
+  "bg": 0.01
+ },
+ "corpsoeil": {
+  "q": "Tu as quelque chose dans l'œil après un choc ou un bricolage ?",
+  "sys": "yeux",
+  "bg": 0.01
+ },
+ "mouches": {
+  "q": "Tu vois des taches noires ou des éclairs de lumière qui bougent ?",
+  "sys": "yeux",
+  "bg": 0.02
+ },
+ "vuedouble": {
+  "q": "Tu vois double ?",
+  "sys": "yeux",
+  "bg": 0.01
+ },
+ "yeuxsecs": {
+  "q": "Tes yeux sont secs et fatigués, surtout devant les écrans ?",
+  "sys": "yeux",
+  "bg": 0.05
+ },
+ "yeuxlarmes": {
+  "q": "Tes yeux pleurent beaucoup ?",
+  "sys": "yeux",
+  "bg": 0.03
+ },
+ "touxgrasse": {
+  "q": "Tu craches des glaires jaunes ou vertes ?",
+  "sys": "resp",
+  "bg": 0.04,
+  "need": "toux"
+ },
+ "touxsang": {
+  "q": "Tu craches du sang ?",
+  "sys": "resp",
+  "bg": 0.01
+ },
+ "touxsemaines": {
+  "q": "Tu tousses depuis plus de 3 semaines ?",
+  "sys": "resp",
+  "bg": 0.04,
+  "need": "toux"
+ },
+ "touxnuit": {
+  "q": "Ta toux est surtout la nuit ou à l'effort ?",
+  "sys": "resp",
+  "bg": 0.04,
+  "need": "toux"
+ },
+ "touxquintes": {
+  "q": "Tu as des quintes de toux, avec un bruit en reprenant ton souffle ?",
+  "sys": "resp",
+  "bg": 0.01,
+  "need": "toux"
+ },
+ "detresse": {
+  "q": "Tu manques tellement d'air que tu n'arrives presque pas à parler ?",
+  "sys": "resp",
+  "bg": 0.01,
+  "need": "souffle"
+ },
+ "souffleeffort": {
+  "q": "Tu es essoufflé quand tu marches ou montes un escalier ?",
+  "sys": "resp",
+  "bg": 0.04,
+  "need": "souffle"
+ },
+ "soufflerepos": {
+  "q": "Tu es essoufflé même au repos ?",
+  "sys": "resp",
+  "bg": 0.02,
+  "need": "souffle"
+ },
+ "soufflebrutal": {
+  "q": "Ton essoufflement est apparu brutalement ?",
+  "sys": "resp",
+  "bg": 0.01,
+  "need": "souffle"
+ },
+ "orthopnee": {
+  "q": "Tu es plus essoufflé allongé qu'assis ?",
+  "sys": "resp",
+  "bg": 0.02,
+  "need": "souffle"
+ },
+ "cyanose": {
+  "q": "Tes lèvres ou tes doigts sont bleus ?",
+  "sys": "resp",
+  "bg": 0.01
+ },
+ "fumeur": {
+  "q": "Tu fumes, ou tu as beaucoup fumé ?",
+  "sys": "contexte",
+  "bg": 0.25
+ },
+ "saison": {
+  "q": "Ça revient chaque année à la même saison ?",
+  "sys": "contexte",
+  "bg": 0.1
+ },
+ "fausseroute": {
+  "q": "Ça a commencé en avalant de travers ou après avoir avalé un petit objet ?",
+  "sys": "resp",
+  "bg": 0.01,
+  "need": "toux"
+ },
+ "douleurthor": {
+  "q": "Tu as une douleur au milieu de la poitrine (pas seulement en respirant) ?",
+  "sys": "cardio",
+  "bg": 0.03
+ },
+ "douleurecras": {
+  "q": "La douleur est comme un étau, un gros poids qui écrase ta poitrine ?",
+  "sys": "cardio",
+  "bg": 0.01,
+  "need": "douleurthor"
+ },
+ "douleurbras": {
+  "q": "La douleur part vers le bras gauche, la mâchoire ou le dos ?",
+  "sys": "cardio",
+  "bg": 0.01,
+  "need": "douleurthor"
+ },
+ "douleureffort": {
+  "q": "La douleur arrive à l'effort et passe au repos ?",
+  "sys": "cardio",
+  "bg": 0.02,
+  "need": "douleurthor"
+ },
+ "douleurpique": {
+  "q": "La douleur est un coup de poignard sur un tout petit point ?",
+  "sys": "cardio",
+  "bg": 0.02,
+  "need": "douleurthor"
+ },
+ "douleurpos": {
+  "q": "La douleur change selon la position, elle est mieux penché en avant ?",
+  "sys": "cardio",
+  "bg": 0.01,
+  "need": "douleurthor"
+ },
+ "douleurdechire": {
+  "q": "La douleur est comme une déchirure, qui va vers le dos ?",
+  "sys": "cardio",
+  "bg": 0.01,
+  "need": "douleurthor"
+ },
+ "palpit": {
+  "q": "Tu sens ton cœur battre très fort ou irrégulièrement (palpitations) ?",
+  "sys": "cardio",
+  "bg": 0.05
+ },
+ "oedemejambes": {
+  "q": "Tes chevilles ou tes jambes sont gonflées des deux côtés ?",
+  "sys": "cardio",
+  "bg": 0.04
+ },
+ "jambeunique": {
+  "q": "Un seul mollet est gonflé, chaud et douloureux ?",
+  "sys": "cardio",
+  "bg": 0.01
+ },
+ "vertigedebout": {
+  "q": "Tu as la tête qui tourne quand tu te lèves vite ?",
+  "sys": "cardio",
+  "bg": 0.05
+ },
+ "sueursfroides": {
+  "q": "Tu as des sueurs froides en même temps que la douleur ou le malaise ?",
+  "sys": "cardio",
+  "bg": 0.01
+ },
+ "claudication": {
+  "q": "Tes jambes font mal quand tu marches, et ça passe quand tu t'arrêtes ?",
+  "sys": "cardio",
+  "bg": 0.02
+ },
+ "atcdcoeur": {
+  "q": "Tu as déjà eu un problème de cœur (infarctus, rythme, valve) ?",
+  "sys": "contexte",
+  "bg": 0.08
+ },
+ "hypertens": {
+  "q": "On t'a déjà dit que tu as de l'hypertension (tension trop haute) ?",
+  "sys": "contexte",
+  "bg": 0.15
+ },
+ "vomis": {
+  "q": "Tu as vomi plusieurs fois ?",
+  "sys": "digestif",
+  "bg": 0.04,
+  "need": "nausee"
+ },
+ "vomisang": {
+  "q": "Tu as vomi du sang, ou quelque chose de noir comme du marc de café ?",
+  "sys": "digestif",
+  "bg": 0.01
+ },
+ "ventrehaut": {
+  "q": "La douleur est en haut du ventre, au milieu sous les côtes ?",
+  "sys": "digestif",
+  "bg": 0.03,
+  "need": "ventre"
+ },
+ "ventredroit": {
+  "q": "La douleur est en haut à droite du ventre, sous les côtes ?",
+  "sys": "digestif",
+  "bg": 0.02,
+  "need": "ventre"
+ },
+ "ventregauche": {
+  "q": "La douleur est en bas à gauche du ventre ?",
+  "sys": "digestif",
+  "bg": 0.02,
+  "need": "ventre"
+ },
+ "ventrebas": {
+  "q": "La douleur est tout en bas du ventre, au-dessus du pubis ?",
+  "sys": "digestif",
+  "bg": 0.02,
+  "need": "ventre"
+ },
+ "ventrecrampes": {
+  "q": "La douleur vient par vagues, comme des crampes ?",
+  "sys": "digestif",
+  "bg": 0.04,
+  "need": "ventre"
+ },
+ "ventredur": {
+  "q": "Ton ventre est dur comme du bois et tu ne supportes pas qu'on le touche ?",
+  "sys": "digestif",
+  "bg": 0.01,
+  "need": "ventre"
+ },
+ "ventregonfle": {
+  "q": "Tu as le ventre gonflé, plein de gaz ?",
+  "sys": "digestif",
+  "bg": 0.06
+ },
+ "reflux": {
+  "q": "Tu as des brûlures qui remontent de l'estomac vers la gorge (reflux) ?",
+  "sys": "digestif",
+  "bg": 0.07
+ },
+ "apresrepas": {
+  "q": "Ça arrive surtout après les repas ?",
+  "sys": "contexte",
+  "bg": 0.1
+ },
+ "apresgras": {
+  "q": "La douleur vient surtout après un repas gras ?",
+  "sys": "digestif",
+  "bg": 0.03,
+  "need": "ventre"
+ },
+ "constip": {
+  "q": "Tu es constipé, tu vas rarement à la selle ?",
+  "sys": "digestif",
+  "bg": 0.08
+ },
+ "sellesang": {
+  "q": "Tu as du sang rouge dans les selles ou sur le papier ?",
+  "sys": "digestif",
+  "bg": 0.02
+ },
+ "sellenoires": {
+  "q": "Tes selles sont noires et collantes comme du goudron ?",
+  "sys": "digestif",
+  "bg": 0.01
+ },
+ "sellepales": {
+  "q": "Tes selles sont très claires, presque blanches ?",
+  "sys": "digestif",
+  "bg": 0.01
+ },
+ "jaunisse": {
+  "q": "Ta peau ou le blanc de tes yeux est jaune ?",
+  "sys": "digestif",
+  "bg": 0.01
+ },
+ "anal": {
+  "q": "Tu as mal ou des démangeaisons à l'anus ?",
+  "sys": "digestif",
+  "bg": 0.03
+ },
+ "arretgaz": {
+  "q": "Tu n'arrives plus à faire caca ni à évacuer de gaz, avec le ventre gonflé ?",
+  "sys": "digestif",
+  "bg": 0.01,
+  "need": "ventre"
+ },
+ "bloque": {
+  "q": "Tu as l'impression que la nourriture reste bloquée quand tu avales ?",
+  "sys": "digestif",
+  "bg": 0.02
+ },
+ "intolait": {
+  "q": "Tu as mal au ventre ou des gaz après avoir bu du lait ?",
+  "sys": "digestif",
+  "bg": 0.03
+ },
+ "glutenmal": {
+  "q": "Tu as mal au ventre après du pain, des pâtes ou des gâteaux ?",
+  "sys": "digestif",
+  "bg": 0.03
+ },
+ "transitalt": {
+  "q": "Tu alternes diarrhée et constipation depuis des mois ?",
+  "sys": "digestif",
+  "bg": 0.04
+ },
+ "diarr2sem": {
+  "q": "Tu as la diarrhée depuis plus de 2 semaines ?",
+  "sys": "digestif",
+  "bg": 0.02,
+  "need": "diarrhee"
+ },
+ "alimsuspect": {
+  "q": "Tu as mangé quelque chose de louche avant (viande peu cuite, œufs, restaurant) ?",
+  "sys": "contexte",
+  "bg": 0.04
+ },
+ "repascollect": {
+  "q": "D'autres personnes qui ont mangé le même repas sont malades ?",
+  "sys": "contexte",
+  "bg": 0.02
+ },
+ "pipisang": {
+  "q": "Ton pipi est rouge, rose ou marron ?",
+  "sys": "uro",
+  "bg": 0.01
+ },
+ "douleurflanc": {
+  "q": "Tu as très mal dans le dos sur un côté, sous les côtes ?",
+  "sys": "uro",
+  "bg": 0.02
+ },
+ "flancaine": {
+  "q": "La douleur descend vers le bas du ventre ou l'aine ?",
+  "sys": "uro",
+  "bg": 0.01,
+  "need": "douleurflanc"
+ },
+ "pipitrouble": {
+  "q": "Ton pipi est trouble ou sent très fort ?",
+  "sys": "uro",
+  "bg": 0.02
+ },
+ "pipijet": {
+  "q": "Ton jet de pipi est faible, tu dois pousser pour uriner ?",
+  "sys": "uro",
+  "bg": 0.03
+ },
+ "retention": {
+  "q": "Tu n'arrives plus du tout à faire pipi alors que tu en as envie ?",
+  "sys": "uro",
+  "bg": 0.01
+ },
+ "incont": {
+  "q": "Tu as des fuites d'urine sans le vouloir ?",
+  "sys": "uro",
+  "bg": 0.03
+ },
+ "pipinuit": {
+  "q": "Tu te lèves plusieurs fois la nuit pour faire pipi ?",
+  "sys": "uro",
+  "bg": 0.04
+ },
+ "ecoulement": {
+  "q": "Tu as un écoulement inhabituel par le pénis ou le vagin ?",
+  "sys": "genital",
+  "bg": 0.02
+ },
+ "demangintime": {
+  "q": "Tu as des démangeaisons ou des brûlures dans les parties intimes ?",
+  "sys": "genital",
+  "bg": 0.04
+ },
+ "testicule": {
+  "q": "Tu as mal à un testicule, ou il est gonflé ?",
+  "sys": "genital",
+  "bg": 0.01
+ },
+ "testicbrutal": {
+  "q": "La douleur au testicule est arrivée d'un coup et elle est très forte ?",
+  "sys": "genital",
+  "bg": 0.01,
+  "need": "testicule"
+ },
+ "ulcerationgen": {
+  "q": "Tu as un bouton, une plaie ou des petites cloques sur les parties intimes ?",
+  "sys": "genital",
+  "bg": 0.01
+ },
+ "rapportrisque": {
+  "q": "Tu as eu un rapport sexuel sans préservatif récemment ?",
+  "sys": "genital",
+  "bg": 0.05
+ },
+ "retardregles": {
+  "q": "Tes règles ont du retard ou ont disparu ?",
+  "sys": "femme",
+  "bg": 0.05
+ },
+ "reglesdoul": {
+  "q": "Tu as très mal pendant tes règles ?",
+  "sys": "femme",
+  "bg": 0.08
+ },
+ "reglesabond": {
+  "q": "Tes règles sont très abondantes ?",
+  "sys": "femme",
+  "bg": 0.04
+ },
+ "cycleirr": {
+  "q": "Tes règles sont très irrégulières ?",
+  "sys": "femme",
+  "bg": 0.04
+ },
+ "saignementhors": {
+  "q": "Tu saignes en dehors de tes règles ?",
+  "sys": "femme",
+  "bg": 0.03
+ },
+ "douleurpelv": {
+  "q": "Tu as mal dans le bas du ventre sans lien avec tes règles ?",
+  "sys": "femme",
+  "bg": 0.04
+ },
+ "pertes": {
+  "q": "Tu as des pertes blanches épaisses avec des démangeaisons ?",
+  "sys": "femme",
+  "bg": 0.06
+ },
+ "pertesodeur": {
+  "q": "Tes pertes ont une forte odeur, comme du poisson ?",
+  "sys": "femme",
+  "bg": 0.03
+ },
+ "enceinte": {
+  "q": "Tu pourrais être enceinte ?",
+  "sys": "femme",
+  "bg": 0.03
+ },
+ "nauseematin": {
+  "q": "Tu as des nausées surtout le matin ?",
+  "sys": "femme",
+  "bg": 0.02,
+  "need": "enceinte"
+ },
+ "seinsdoul": {
+  "q": "Tes seins sont tendus ou douloureux ?",
+  "sys": "femme",
+  "bg": 0.04
+ },
+ "saigngross": {
+  "q": "Tu saignes avec une douleur d'un seul côté du bas du ventre ?",
+  "sys": "femme",
+  "bg": 0.01,
+  "need": "enceinte"
+ },
+ "grossesse": {
+  "q": "Tu es enceinte, c'est confirmé ?",
+  "sys": "femme",
+  "bg": 0.02
+ },
+ "bouffees": {
+  "q": "Tu as des bouffées de chaleur brutales ?",
+  "sys": "femme",
+  "bg": 0.03
+ },
+ "pilule": {
+  "q": "Tu prends la pilule ou un autre traitement hormonal ?",
+  "sys": "femme",
+  "bg": 0.1
+ },
+ "poilsplus": {
+  "q": "Tu as plus de poils que d'habitude (visage, ventre) ?",
+  "sys": "endocrino",
+  "bg": 0.02
+ },
+ "tetepulsat": {
+  "q": "La douleur de tête bat comme un cœur ?",
+  "sys": "neuro",
+  "bg": 0.04,
+  "need": "tete"
+ },
+ "tetecote": {
+  "q": "La douleur est d'un seul côté de la tête ?",
+  "sys": "neuro",
+  "bg": 0.05,
+  "need": "tete"
+ },
+ "tetecasque": {
+  "q": "La douleur serre la tête comme un casque ou un bandeau ?",
+  "sys": "neuro",
+  "bg": 0.05,
+  "need": "tete"
+ },
+ "tetegrappe": {
+  "q": "La douleur est atroce derrière un seul œil, par crises qui reviennent chaque jour ?",
+  "sys": "neuro",
+  "bg": 0.01,
+  "need": "tete"
+ },
+ "tetecoup": {
+  "q": "C'est la pire douleur de tête de ta vie, arrivée en quelques secondes ?",
+  "sys": "neuro",
+  "bg": 0.01,
+  "need": "tete"
+ },
+ "aura": {
+  "q": "Avant la douleur, tu vois des zigzags ou des lumières qui brillent ?",
+  "sys": "neuro",
+  "bg": 0.02,
+  "need": "tete"
+ },
+ "nuque": {
+  "q": "Ta nuque est raide : tu n'arrives plus à approcher le menton de ta poitrine ?",
+  "sys": "neuro",
+  "bg": 0.01
+ },
+ "purpura": {
+  "q": "Tu as des taches violettes qui ne s'effacent pas quand on appuie dessus ?",
+  "sys": "peau",
+  "bg": 0.01
+ },
+ "vertige": {
+  "q": "Tout tourne autour de toi (vertige) ?",
+  "sys": "neuro",
+  "bg": 0.06
+ },
+ "vertigepos": {
+  "q": "Le vertige arrive quand tu tournes la tête ou que tu te couches ?",
+  "sys": "neuro",
+  "bg": 0.02,
+  "need": "vertige"
+ },
+ "faiblessecote": {
+  "q": "Un bras ou une jambe est faible ou ne bouge plus, d'un seul côté ?",
+  "sys": "neuro",
+  "bg": 0.01
+ },
+ "visagetombe": {
+  "q": "Un côté de ton visage tombe, ou ta bouche est de travers ?",
+  "sys": "neuro",
+  "bg": 0.01
+ },
+ "parole": {
+  "q": "Tu as du mal à parler ou à trouver tes mots ?",
+  "sys": "neuro",
+  "bg": 0.01
+ },
+ "equilibre": {
+  "q": "Tu as du mal à marcher droit, tu perds l'équilibre ?",
+  "sys": "neuro",
+  "bg": 0.03
+ },
+ "convulsion": {
+  "q": "Tu as fait une convulsion (le corps qui tremble, avec perte de connaissance) ?",
+  "sys": "neuro",
+  "bg": 0.01
+ },
+ "absences": {
+  "q": "Tu as des moments où tu te figes quelques secondes sans réagir ?",
+  "sys": "neuro",
+  "bg": 0.01
+ },
+ "fourmill": {
+  "q": "Tu as des fourmillements ou un engourdissement ?",
+  "sys": "neuro",
+  "bg": 0.05
+ },
+ "fourmillmain": {
+  "q": "Ça fourmille dans les premiers doigts de la main, surtout la nuit ?",
+  "sys": "neuro",
+  "bg": 0.03,
+  "need": "fourmill"
+ },
+ "nevralgie": {
+  "q": "Tu as des douleurs comme des décharges électriques dans le visage ?",
+  "sys": "neuro",
+  "bg": 0.01
+ },
+ "tremblement": {
+  "q": "Tes mains tremblent quand elles sont au repos ?",
+  "sys": "neuro",
+  "bg": 0.03
+ },
+ "lenteur": {
+  "q": "Tes mouvements sont devenus lents et raides ?",
+  "sys": "neuro",
+  "bg": 0.02
+ },
+ "memoire": {
+  "q": "Tu oublies de plus en plus de choses récentes ?",
+  "sys": "neuro",
+  "bg": 0.03
+ },
+ "choccrane": {
+  "q": "Tu as reçu un coup sur la tête récemment ?",
+  "sys": "contexte",
+  "bg": 0.02
+ },
+ "eruption": {
+  "q": "Tu as des plaques rouges sur la peau ?",
+  "sys": "peau",
+  "bg": 0.05
+ },
+ "vesicules": {
+  "q": "Tu as des petites cloques remplies de liquide ?",
+  "sys": "peau",
+  "bg": 0.02
+ },
+ "vesiculesbande": {
+  "q": "Les cloques forment une bande d'un seul côté du corps, avec une douleur qui brûle ?",
+  "sys": "peau",
+  "bg": 0.01,
+  "need": "vesicules"
+ },
+ "demangeaisons": {
+  "q": "Tu te grattes beaucoup, ça démange partout ?",
+  "sys": "peau",
+  "bg": 0.1
+ },
+ "demangnuit": {
+  "q": "Ça gratte surtout la nuit, et des proches se grattent aussi ?",
+  "sys": "peau",
+  "bg": 0.02,
+  "need": "demangeaisons"
+ },
+ "urticaire": {
+  "q": "Tu as des plaques rouges gonflées qui grattent et qui bougent de place ?",
+  "sys": "peau",
+  "bg": 0.03
+ },
+ "plaquessec": {
+  "q": "Tu as des plaques sèches qui pèlent ou qui croûtent ?",
+  "sys": "peau",
+  "bg": 0.06
+ },
+ "plisgratt": {
+  "q": "Tu as des plaques rouges qui grattent dans les plis des coudes ou des genoux ?",
+  "sys": "peau",
+  "bg": 0.04
+ },
+ "squames": {
+  "q": "Tu as des plaques rouges couvertes de pellicules blanches (coudes, genoux, crâne) ?",
+  "sys": "peau",
+  "bg": 0.02
+ },
+ "acne": {
+  "q": "Tu as beaucoup de boutons sur le visage ou le dos (acné) ?",
+  "sys": "peau",
+  "bg": 0.08
+ },
+ "croutes": {
+  "q": "Tu as des croûtes jaune miel autour du nez ou de la bouche ?",
+  "sys": "peau",
+  "bg": 0.02
+ },
+ "rondrouge": {
+  "q": "Tu as une tache ronde avec un bord rouge qui s'agrandit et gratte ?",
+  "sys": "peau",
+  "bg": 0.02
+ },
+ "mycoseplis": {
+  "q": "Ta peau est rouge et gratte entre les orteils ou dans les plis ?",
+  "sys": "peau",
+  "bg": 0.04
+ },
+ "ongles": {
+  "q": "Un de tes ongles est épaissi, jaune ou abîmé ?",
+  "sys": "peau",
+  "bg": 0.03
+ },
+ "poux": {
+  "q": "Ta tête gratte et tu vois des poux ou des lentes (petits œufs) ?",
+  "sys": "peau",
+  "bg": 0.02
+ },
+ "piqure": {
+  "q": "Tu as été piqué ou mordu récemment (insecte, araignée, animal) ?",
+  "sys": "peau",
+  "bg": 0.05
+ },
+ "tique": {
+  "q": "Tu as été piqué par une tique ?",
+  "sys": "contexte",
+  "bg": 0.01
+ },
+ "erytheme": {
+  "q": "Une tache rouge qui s'agrandit en rond est apparue autour de la piqûre ?",
+  "sys": "peau",
+  "bg": 0.01,
+  "need": "tique"
+ },
+ "peauchaude": {
+  "q": "Une zone de peau est rouge vif, chaude, gonflée et douloureuse, et elle s'étend ?",
+  "sys": "peau",
+  "bg": 0.01
+ },
+ "brulurecut": {
+  "q": "Tu t'es brûlé la peau (soleil, eau chaude, feu) ?",
+  "sys": "peau",
+  "bg": 0.01
+ },
+ "gonflevisage": {
+  "q": "Ton visage, tes lèvres ou ta langue gonflent d'un coup ?",
+  "sys": "peau",
+  "bg": 0.01
+ },
+ "medocnew": {
+  "q": "Tu as commencé un nouveau médicament récemment ?",
+  "sys": "contexte",
+  "bg": 0.08
+ },
+ "cheveux": {
+  "q": "Tu perds beaucoup de cheveux ?",
+  "sys": "peau",
+  "bg": 0.03
+ },
+ "verrue": {
+  "q": "Tu as une petite bosse rugueuse sur la peau, comme une verrue ?",
+  "sys": "peau",
+  "bg": 0.03
+ },
+ "abcescut": {
+  "q": "Tu as une grosse boule rouge sur la peau, pleine de pus ?",
+  "sys": "peau",
+  "bg": 0.02
+ },
+ "joues": {
+  "q": "Tes joues sont très rouges, comme si on t'avait giflé ?",
+  "sys": "enfant",
+  "bg": 0.01
+ },
+ "rougeolepro": {
+  "q": "Les boutons ont commencé derrière les oreilles puis sont descendus sur le corps ?",
+  "sys": "peau",
+  "bg": 0.01,
+  "need": "eruption"
+ },
+ "bouchemainpied": {
+  "q": "Tu as des cloques dans la bouche et sur les mains ou les pieds ?",
+  "sys": "peau",
+  "bg": 0.01
+ },
+ "langueframb": {
+  "q": "Ta langue est rouge vif, comme une framboise ?",
+  "sys": "peau",
+  "bg": 0.01
+ },
+ "douleurdos": {
+  "q": "Tu as mal au dos ?",
+  "sys": "os",
+  "bg": 0.12
+ },
+ "dosbas": {
+  "q": "La douleur est dans le bas du dos ?",
+  "sys": "os",
+  "bg": 0.08,
+  "need": "douleurdos"
+ },
+ "dosjambe": {
+  "q": "La douleur descend dans la fesse et la jambe, jusqu'au pied ?",
+  "sys": "os",
+  "bg": 0.03,
+  "need": "douleurdos"
+ },
+ "dosmeca": {
+  "q": "La douleur du dos est pire quand tu bouges et mieux au repos ?",
+  "sys": "os",
+  "bg": 0.06,
+  "need": "douleurdos"
+ },
+ "dosinflam": {
+  "q": "La douleur du dos te réveille la nuit et reste présente au repos ?",
+  "sys": "os",
+  "bg": 0.02,
+  "need": "douleurdos"
+ },
+ "dosblocage": {
+  "q": "Ton dos s'est bloqué d'un coup après un faux mouvement ?",
+  "sys": "os",
+  "bg": 0.04,
+  "need": "douleurdos"
+ },
+ "douleurcou": {
+  "q": "Tu as mal à la nuque ou le cou bloqué, sans fièvre ?",
+  "sys": "os",
+  "bg": 0.05
+ },
+ "douleurarticul": {
+  "q": "Tu as mal à une articulation (genou, hanche, épaule, main) ?",
+  "sys": "os",
+  "bg": 0.08
+ },
+ "articgonfle": {
+  "q": "L'articulation est gonflée, chaude et rouge ?",
+  "sys": "os",
+  "bg": 0.03,
+  "need": "douleurarticul"
+ },
+ "articorteil": {
+  "q": "La douleur a commencé la nuit dans le gros orteil et elle est très forte ?",
+  "sys": "os",
+  "bg": 0.01,
+  "need": "douleurarticul"
+ },
+ "articmatin": {
+  "q": "Tes articulations sont raides plus de 30 minutes le matin ?",
+  "sys": "os",
+  "bg": 0.02,
+  "need": "douleurarticul"
+ },
+ "articsym": {
+  "q": "Plusieurs petites articulations des deux côtés (mains, poignets) font mal ?",
+  "sys": "os",
+  "bg": 0.02,
+  "need": "douleurarticul"
+ },
+ "articmeca": {
+  "q": "La douleur augmente avec l'effort et diminue au repos ?",
+  "sys": "os",
+  "bg": 0.05,
+  "need": "douleurarticul"
+ },
+ "douleurdiffuse": {
+  "q": "Tu as mal un peu partout depuis des mois, avec une grande fatigue ?",
+  "sys": "os",
+  "bg": 0.03
+ },
+ "crampes": {
+  "q": "Tu as des crampes dans les muscles ?",
+  "sys": "os",
+  "bg": 0.04
+ },
+ "tendon": {
+  "q": "Tu as mal à un tendon après un geste répété ou du sport (coude, épaule, talon) ?",
+  "sys": "os",
+  "bg": 0.04
+ },
+ "torsion": {
+  "q": "Tu t'es tordu une cheville ou une autre articulation récemment ?",
+  "sys": "os",
+  "bg": 0.03
+ },
+ "choc": {
+  "q": "Tu as reçu un coup ou fait une chute récemment ?",
+  "sys": "os",
+  "bg": 0.04
+ },
+ "impotence": {
+  "q": "Tu n'arrives plus à poser le pied ou à bouger le membre depuis le choc ?",
+  "sys": "os",
+  "bg": 0.01,
+  "need": "choc"
+ },
+ "deformation": {
+  "q": "Le membre est déformé, ou tu as entendu un craquement ?",
+  "sys": "os",
+  "bg": 0.01,
+  "need": "choc"
+ },
+ "effort": {
+  "q": "Tu as fait un gros effort ou du sport juste avant ?",
+  "sys": "contexte",
+  "bg": 0.1
+ },
+ "humeur": {
+  "q": "Tu es triste ou tu n'as plus envie de rien depuis plus de 2 semaines ?",
+  "sys": "psy",
+  "bg": 0.06
+ },
+ "anxiete": {
+  "q": "Tu te sens très angoissé, inquiet, tendu presque tout le temps ?",
+  "sys": "psy",
+  "bg": 0.08
+ },
+ "panique": {
+  "q": "Tu as des crises soudaines avec le cœur qui bat vite, une grande peur et du mal à respirer ?",
+  "sys": "psy",
+  "bg": 0.02
+ },
+ "insomnie": {
+  "q": "Tu dors mal depuis plusieurs semaines ?",
+  "sys": "psy",
+  "bg": 0.08
+ },
+ "sommeiltrop": {
+  "q": "Tu t'endors dans la journée sans le vouloir ?",
+  "sys": "psy",
+  "bg": 0.04
+ },
+ "epuisement": {
+  "q": "Tu te sens vidé, épuisé par le travail ou les études ?",
+  "sys": "psy",
+  "bg": 0.04
+ },
+ "concentr": {
+  "q": "Tu n'arrives pas à te concentrer ni à rester en place ?",
+  "sys": "psy",
+  "bg": 0.05
+ },
+ "idees": {
+  "q": "Tu as parfois envie de disparaître ou de te faire du mal ?",
+  "sys": "psy",
+  "bg": 0.01,
+  "need": "humeur"
+ },
+ "stress": {
+  "q": "Tu vis une période de stress ou un gros souci en ce moment ?",
+  "sys": "psy",
+  "bg": 0.15
+ },
+ "jambesagit": {
+  "q": "Le soir, tu ressens le besoin de bouger tes jambes pour les soulager ?",
+  "sys": "psy",
+  "bg": 0.03
+ },
+ "alcool": {
+  "q": "Tu bois de l'alcool tous les jours ou en grande quantité ?",
+  "sys": "contexte",
+  "bg": 0.08
+ },
+ "diabeteconnu": {
+  "q": "On t'a déjà dit que tu as du diabète ?",
+  "sys": "contexte",
+  "bg": 0.07
+ },
+ "hypogly": {
+  "q": "Tu as des tremblements, des sueurs et très faim, et ça passe si tu manges du sucre ?",
+  "sys": "endocrino",
+  "bg": 0.02
+ },
+ "goitre": {
+  "q": "Le devant de ton cou est gonflé ?",
+  "sys": "endocrino",
+  "bg": 0.01
+ },
+ "jeun": {
+  "q": "Tu n'as pas mangé depuis très longtemps ?",
+  "sys": "contexte",
+  "bg": 0.05
+ },
+ "chaleurext": {
+  "q": "Tu as passé du temps au soleil ou dans un endroit très chaud ?",
+  "sys": "contexte",
+  "bg": 0.03
+ },
+ "froidext": {
+  "q": "Tu as passé longtemps dehors dans le froid ?",
+  "sys": "contexte",
+  "bg": 0.01
+ },
+ "cohabit": {
+  "q": "Des personnes avec toi ont aussi mal à la tête ou des malaises dans une pièce chauffée ?",
+  "sys": "contexte",
+  "bg": 0.01
+ },
+ "chaleurmal": {
+  "q": "Tu supportes très mal la chaleur et tu transpires beaucoup ?",
+  "sys": "endocrino",
+  "bg": 0.04
+ },
+ "frilosite": {
+  "q": "Tu as toujours froid, plus que les autres ?",
+  "sys": "endocrino",
+  "bg": 0.04
+ },
+ "prisepoids": {
+  "q": "Tu as pris du poids sans raison ?",
+  "sys": "endocrino",
+  "bg": 0.05
+ },
+ "pale": {
+  "q": "Tu es très pâle, ou on te dit que tu as le teint blanc ?",
+  "sys": "sang",
+  "bg": 0.04
+ },
+ "saigne": {
+  "q": "Tu as des bleus ou des saignements sans raison ?",
+  "sys": "sang",
+  "bg": 0.03
+ },
+ "ganglionsaut": {
+  "q": "Tu as des boules (ganglions) dans l'aine ou sous les bras ?",
+  "sys": "sang",
+  "bg": 0.02
+ },
+ "pleurs": {
+  "q": "Le bébé pleure plus de 3 heures par jour sans raison ?",
+  "sys": "enfant",
+  "bg": 0.02
+ },
+ "pleursoir": {
+  "q": "Il pleure surtout le soir, en tirant les jambes vers le ventre ?",
+  "sys": "enfant",
+  "bg": 0.02
+ },
+ "refusbib": {
+  "q": "Le bébé refuse le biberon ou le sein ?",
+  "sys": "enfant",
+  "bg": 0.02
+ },
+ "regurg": {
+  "q": "Le bébé régurgite souvent après les repas ?",
+  "sys": "enfant",
+  "bg": 0.03
+ },
+ "bebeeruption": {
+  "q": "Le bébé a des boutons ou des rougeurs sur le corps ?",
+  "sys": "enfant",
+  "bg": 0.02
+ },
+ "fievrebebe": {
+  "q": "Le bébé a moins de 3 mois ?",
+  "sys": "enfant",
+  "bg": 0.01,
+  "need": "fievre"
+ },
+ "bebepoumon": {
+  "q": "Le bébé respire très vite et ses côtes se creusent ?",
+  "sys": "enfant",
+  "bg": 0.01
+ },
+ "bebemou": {
+  "q": "Le bébé est mou, gémit, ou on a du mal à le réveiller ?",
+  "sys": "enfant",
+  "bg": 0.01
+ },
+ "dentsbebe": {
+  "q": "Le bébé bave, mord tout et a les joues rouges ?",
+  "sys": "enfant",
+  "bg": 0.02
+ },
+ "couches": {
+  "q": "Le bébé a moins de couches mouillées que d'habitude ?",
+  "sys": "enfant",
+  "bg": 0.02
+ },
+ "fessier": {
+  "q": "Les fesses du bébé sont rouges et irritées ?",
+  "sys": "enfant",
+  "bg": 0.02
+ },
+ "collectivite": {
+  "q": "Tu vas à l'école ou à la crèche, ou tu vis en collectivité ?",
+  "sys": "contexte",
+  "bg": 0.1
+ },
+ "voyage": {
+  "q": "Tu reviens d'un voyage à l'étranger depuis moins de 3 semaines ?",
+  "sys": "contexte",
+  "bg": 0.03
+ },
+ "duree10": {
+  "q": "Ça dure depuis plus de 10 jours ?",
+  "sys": "contexte",
+  "bg": 0.15
+ },
+ "progress": {
+  "q": "Ça s'est installé petit à petit, sur plusieurs jours ?",
+  "sys": "contexte",
+  "bg": 0.25
+ },
+ "aggeffort": {
+  "q": "Ça empire quand tu fais un effort ?",
+  "sys": "contexte",
+  "bg": 0.04
+ },
+ "nuit": {
+  "q": "Ça te réveille la nuit ?",
+  "sys": "contexte",
+  "bg": 0.05
+ },
+ "recidive": {
+  "q": "Tu as déjà eu exactement la même chose avant ?",
+  "sys": "contexte",
+  "bg": 0.12
+ },
+ "apresaliment": {
+  "q": "Ça a commencé juste après avoir mangé un aliment précis ?",
+  "sys": "contexte",
+  "bg": 0.02
+ },
+ "immuno": {
+  "q": "Tu prends un traitement qui baisse les défenses (cortisone, chimiothérapie) ?",
+  "sys": "contexte",
+  "bg": 0.03
+ },
+ "anticoag": {
+  "q": "Tu prends un médicament pour fluidifier le sang ?",
+  "sys": "contexte",
+  "bg": 0.04
+ },
+ "immobil": {
+  "q": "Tu as été immobilisé longtemps (opération, plâtre, long voyage) ?",
+  "sys": "contexte",
+  "bg": 0.02
+ }
+}

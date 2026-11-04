@@ -1,0 +1,122 @@
+[
+ {
+  "id": "varicelle",
+  "n": "Varicelle",
+  "c": "1E90",
+  "fam": "peau",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "eczema",
+  "n": "Eczéma",
+  "c": "",
+  "fam": "peau",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.04,
+  "traumato": false
+ },
+ {
+  "id": "urticaire",
+  "n": "Urticaire",
+  "c": "",
+  "fam": "peau",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.03,
+  "traumato": false
+ },
+ {
+  "id": "psoriasis",
+  "n": "Psoriasis",
+  "c": "",
+  "fam": "peau",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.015,
+  "traumato": false
+ },
+ {
+  "id": "acne",
+  "n": "Acné",
+  "c": "",
+  "fam": "peau",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.04,
+  "traumato": false
+ },
+ {
+  "id": "impetigo",
+  "n": "Impétigo",
+  "c": "",
+  "fam": "peau",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "mycosepeau",
+  "n": "Mycose de la peau",
+  "c": "",
+  "fam": "peau",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.03,
+  "traumato": false
+ },
+ {
+  "id": "mycoseongle",
+  "n": "Mycose des ongles",
+  "c": "",
+  "fam": "peau",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.015,
+  "traumato": false
+ },
+ {
+  "id": "zona",
+  "n": "Zona",
+  "c": "",
+  "fam": "peau",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.008,
+  "traumato": false
+ },
+ {
+  "id": "herpeslab",
+  "n": "Herpès labial (bouton de fièvre)",
+  "c": "",
+  "fam": "peau",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "gale",
+  "n": "Gale",
+  "c": "",
+  "fam": "peau",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.006,
+  "traumato": false
+ },
+ {
+  "id": "poux",
+  "n": "Poux",
+  "c": "",
+  "fam": "peau",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.008,
+  "traumato": false
+ }
+]

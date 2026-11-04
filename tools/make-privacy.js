@@ -1,0 +1,4 @@
+const fs=require('fs');global.window={};require('../www/js/legal-text.js');
+const cfg=fs.readFileSync('www/js/legal-config.js','utf8');global.window.MB_LEGAL_CFG=eval('('+cfg.slice(cfg.indexOf('{'),cfg.lastIndexOf('}')+1)+')');
+const body=window.MB_LEGAL.confidentialite(window.MB_LEGAL_CFG);
+fs.writeFileSync('www/privacypolicy.html',`<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dr May-Boule - Politique de confidentialité</title><style>body{margin:0;background:#070b16;color:#eef2fb;font:17px/1.55 system-ui,sans-serif}main{max-width:44em;margin:0 auto;padding:20px 16px 40px}h2{color:#f6c453}h3{color:#f6c453;margin-top:1.2em}.todo{border:2px dashed #f6c453;border-radius:12px;padding:10px;color:#f6c453}.muted{color:#9aa7c7}a{color:#f6c453}</style></head><body><main>${body}</main></body></html>`);

@@ -1,0 +1,112 @@
+[
+ {
+  "id": "trijumeau",
+  "n": "Névralgie du trijumeau",
+  "c": "",
+  "fam": "neuro",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "epilepsie",
+  "n": "Crise d'épilepsie",
+  "c": "",
+  "fam": "neuro",
+  "urg": "urgences",
+  "grave": true,
+  "p": 0.004,
+  "traumato": false
+ },
+ {
+  "id": "convfebrile",
+  "n": "Convulsion de la fièvre",
+  "c": "",
+  "fam": "neuro",
+  "urg": "urgences",
+  "grave": true,
+  "p": 0.004,
+  "traumato": false
+ },
+ {
+  "id": "sciatique",
+  "n": "Sciatique",
+  "c": "",
+  "fam": "neuro",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.02,
+  "traumato": false
+ },
+ {
+  "id": "cervicobrach",
+  "n": "Névralgie cervico-brachiale",
+  "c": "",
+  "fam": "neuro",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "canalcarpien",
+  "n": "Syndrome du canal carpien",
+  "c": "",
+  "fam": "neuro",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.012,
+  "traumato": false
+ },
+ {
+  "id": "parkinson",
+  "n": "Maladie de Parkinson débutante",
+  "c": "",
+  "fam": "neuro",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "neuropathie",
+  "n": "Neuropathie (nerfs abîmés)",
+  "c": "",
+  "fam": "neuro",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "paralysiefac",
+  "n": "Paralysie faciale",
+  "c": "",
+  "fam": "neuro",
+  "urg": "urgences",
+  "grave": false,
+  "p": 0.003,
+  "traumato": false
+ },
+ {
+  "id": "cephmedoc",
+  "n": "Maux de tête dus aux médicaments",
+  "c": "",
+  "fam": "neuro",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "sep",
+  "n": "Sclérose en plaques",
+  "c": "",
+  "fam": "neuro",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.001,
+  "traumato": false
+ }
+]

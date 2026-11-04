@@ -1,0 +1,550 @@
+[
+ {
+  "id": "rhume",
+  "nom": "Rhume",
+  "cas": 4,
+  "top1": 3,
+  "top3": 4,
+  "prisPar": {
+   "bronchite": 1
+  },
+  "echecs": [
+   {
+    "age": 6,
+    "sexe": "M",
+    "mois": 1,
+    "fact": [],
+    "oui": [
+     "nez",
+     "toux",
+     "contact",
+     "collectivite",
+     "fievre",
+     "fatigue"
+    ],
+    "classementObtenu": [
+     "bronchite 39%",
+     "rhume 34%",
+     "covid 12%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "eternue (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "grippe",
+  "nom": "Grippe",
+  "cas": 4,
+  "top1": 3,
+  "top3": 4,
+  "prisPar": {
+   "covid": 1
+  },
+  "echecs": [
+   {
+    "age": 24,
+    "sexe": "F",
+    "mois": 12,
+    "fact": [],
+    "oui": [
+     "fievre",
+     "toux",
+     "fatigue",
+     "courba",
+     "gorge"
+    ],
+    "classementObtenu": [
+     "covid 35%",
+     "angv 29%",
+     "grippe 22%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "fievre39 (P=0.6)",
+     "debut (P=0.8)",
+     "tete (P=0.75)",
+     "frissons (P=0.7)",
+     "contact (P=0.6)",
+     "appetit (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "covid",
+  "nom": "Covid-19",
+  "cas": 4,
+  "top1": 2,
+  "top3": 4,
+  "prisPar": {
+   "rhume": 2
+  },
+  "echecs": [
+   {
+    "age": 29,
+    "sexe": "M",
+    "mois": 12,
+    "fact": [],
+    "oui": [
+     "toux",
+     "odorat",
+     "tete",
+     "fatigue",
+     "nez",
+     "contact"
+    ],
+    "classementObtenu": [
+     "rhume 52%",
+     "covid 40%",
+     "sinus 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "fievre (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 22,
+    "sexe": "F",
+    "mois": 10,
+    "fact": [],
+    "oui": [
+     "odorat",
+     "nez",
+     "gorge",
+     "fatigue"
+    ],
+    "classementObtenu": [
+     "rhume 69%",
+     "angv 16%",
+     "covid 8%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "fievre (P=0.7)",
+     "toux (P=0.65)",
+     "tete (P=0.6)",
+     "contact (P=0.6)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "angv",
+  "nom": "Angine virale",
+  "cas": 4,
+  "top1": 2,
+  "top3": 4,
+  "prisPar": {
+   "laryngite": 1,
+   "rhume": 1
+  },
+  "echecs": [
+   {
+    "age": 35,
+    "sexe": "M",
+    "mois": 12,
+    "fact": [],
+    "oui": [
+     "gorge",
+     "nez",
+     "toux",
+     "voixrauque"
+    ],
+    "classementObtenu": [
+     "laryngite 56%",
+     "angv 21%",
+     "rhume 16%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [],
+    "signesDuGagnantQuiLeFavorisent": [
+     "voixrauque"
+    ]
+   },
+   {
+    "age": 50,
+    "sexe": "F",
+    "mois": 4,
+    "fact": [],
+    "oui": [
+     "gorge",
+     "nez",
+     "eternue"
+    ],
+    "classementObtenu": [
+     "rhume 81%",
+     "angv 10%",
+     "rhinite 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [],
+    "signesDuGagnantQuiLeFavorisent": [
+     "eternue"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "angs",
+  "nom": "Angine à streptocoque",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "otite",
+  "nom": "Otite moyenne aiguë",
+  "cas": 4,
+  "top1": 3,
+  "top3": 3,
+  "prisPar": {
+   "dentition": 1
+  },
+  "echecs": [
+   {
+    "age": 1,
+    "sexe": "M",
+    "mois": 11,
+    "fact": [],
+    "oui": [
+     "fievre",
+     "nez",
+     "pleurs",
+     "refusbib",
+     "collectivite"
+    ],
+    "classementObtenu": [
+     "dentition 43%",
+     "roseole 29%",
+     "invagination 8%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "pleurs (P dans ton profil: 0.02, absent => bruit de fond)",
+     "refusbib (P dans ton profil: 0.10)"
+    ],
+    "signesAttendusMaisAbsents": [
+     "oreille (P=0.97)",
+     "nuit (P=0.6)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "pleurs",
+     "refusbib"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sinus",
+  "nom": "Sinusite",
+  "cas": 4,
+  "top1": 3,
+  "top3": 3,
+  "prisPar": {
+   "rhume": 1
+  },
+  "echecs": [
+   {
+    "age": 10,
+    "sexe": "M",
+    "mois": 1,
+    "fact": [],
+    "oui": [
+     "nez",
+     "nezpurulent",
+     "toux",
+     "duree10"
+    ],
+    "classementObtenu": [
+     "rhume 52%",
+     "touxpost 14%",
+     "bronchite 9%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "visage (P=0.95)",
+     "tete (P=0.6)",
+     "progress (P=0.6)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "rhinite",
+  "nom": "Rhinite allergique",
+  "cas": 4,
+  "top1": 3,
+  "top3": 3,
+  "prisPar": {
+   "rhume": 1
+  },
+  "echecs": [
+   {
+    "age": 28,
+    "sexe": "F",
+    "mois": 3,
+    "fact": [],
+    "oui": [
+     "nez",
+     "toux",
+     "gorge",
+     "saison"
+    ],
+    "classementObtenu": [
+     "rhume 42%",
+     "angv 39%",
+     "bronchite 6%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "eternue (P=0.9)",
+     "yeuxgratte (P=0.75)",
+     "recidive (P=0.6)",
+     "duree10 (P=0.6)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "laryngite",
+  "nom": "Laryngite (voix rauque)",
+  "cas": 4,
+  "top1": 3,
+  "top3": 4,
+  "prisPar": {
+   "croup": 1
+  },
+  "echecs": [
+   {
+    "age": 4,
+    "sexe": "M",
+    "mois": 1,
+    "fact": [],
+    "oui": [
+     "touxaboie",
+     "toux",
+     "voixrauque",
+     "nuit",
+     "fievre",
+     "nez"
+    ],
+    "classementObtenu": [
+     "croup 87%",
+     "laryngite 7%",
+     "bronchite 1%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [],
+    "signesDuGagnantQuiLeFavorisent": [
+     "touxaboie",
+     "nuit"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "oteext",
+  "nom": "Otite externe (oreille de nageur)",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "bouchon",
+  "nom": "Bouchon de cérumen",
+  "cas": 4,
+  "top1": 2,
+  "top3": 3,
+  "prisPar": {
+   "oteext": 1,
+   "cystite": 1
+  },
+  "echecs": [
+   {
+    "age": 40,
+    "sexe": "F",
+    "mois": 10,
+    "fact": [],
+    "oui": [
+     "surdite",
+     "oreille",
+     "acouphene"
+    ],
+    "classementObtenu": [
+     "oteext 52%",
+     "bouchon 45%",
+     "otite 2%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [],
+    "signesDuGagnantQuiLeFavorisent": [
+     "oreille"
+    ]
+   },
+   {
+    "age": 30,
+    "sexe": "F",
+    "mois": 6,
+    "fact": [],
+    "oui": [
+     "acouphene",
+     "vertige",
+     "surdite"
+    ],
+    "classementObtenu": [
+     "cystite 4%",
+     "anxiete 4%",
+     "piqinsecte 4%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "vertige (P dans ton profil: 0.10)"
+    ],
+    "signesAttendusMaisAbsents": [],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "epistaxis",
+  "nom": "Saignement de nez",
+  "cas": 4,
+  "top1": 1,
+  "top3": 1,
+  "prisPar": {
+   "hta": 1,
+   "rhume": 1,
+   "reflux": 1
+  },
+  "echecs": [
+   {
+    "age": 60,
+    "sexe": "M",
+    "mois": 12,
+    "fact": [
+     "hta",
+     "anticoag"
+    ],
+    "oui": [
+     "epistaxis",
+     "hta140",
+     "hypertens",
+     "anticoag"
+    ],
+    "classementObtenu": [
+     "hta 84%",
+     "diabete2 3%",
+     "htasevere 2%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "debut (P=0.8)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "hta140",
+     "hypertens"
+    ]
+   },
+   {
+    "age": 25,
+    "sexe": "F",
+    "mois": 2,
+    "fact": [],
+    "oui": [
+     "epistaxis",
+     "nez",
+     "eternue"
+    ],
+    "classementObtenu": [
+     "rhume 84%",
+     "rhinite 2%",
+     "bronchite 2%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "debut (P=0.8)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "nez",
+     "eternue"
+    ]
+   },
+   {
+    "age": 72,
+    "sexe": "F",
+    "mois": 7,
+    "fact": [
+     "anticoag"
+    ],
+    "oui": [
+     "epistaxis",
+     "anticoag",
+     "hypertens"
+    ],
+    "classementObtenu": [
+     "reflux 4%",
+     "bouchon 4%",
+     "hta 4%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "debut (P=0.8)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "abcesdent",
+  "nom": "Abcès dentaire",
+  "cas": 4,
+  "top1": 3,
+  "top3": 4,
+  "prisPar": {
+   "dentaire": 1
+  },
+  "echecs": [
+   {
+    "age": 40,
+    "sexe": "F",
+    "mois": 11,
+    "fact": [],
+    "oui": [
+     "dentmal",
+     "gonflejoue",
+     "nuit",
+     "progress"
+    ],
+    "classementObtenu": [
+     "dentaire 62%",
+     "abcesdent 38%",
+     "oteext 0%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "dentaire",
+  "nom": "Carie ou rage de dent",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ }
+]

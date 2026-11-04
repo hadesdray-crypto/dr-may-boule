@@ -1,0 +1,26 @@
+{
+  "name": "dr-may-boule",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dr May-Boule - orientation santé façon Akinator (Capacitor, Android)",
+  "scripts": {
+    "sync": "cap sync android",
+    "test": "node tests/run-all.js"
+  },
+  "dependencies": {
+    "@capacitor-community/bluetooth-le": "^8.3.0",
+    "@capacitor-community/text-to-speech": "^8.0.2",
+    "@capacitor/android": "^8.6.0",
+    "@capacitor/app": "^8.1.2",
+    "@capacitor/core": "^8.6.0",
+    "@capacitor/filesystem": "^8.1.5",
+    "@capacitor/network": "^8.0.1",
+    "@capacitor/preferences": "^8.0.1",
+    "@capacitor/splash-screen": "^8.0.2",
+    "@capacitor/status-bar": "^8.0.4",
+    "@capgo/capacitor-health": "^8.11.14"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.6.0"
+  }
+}

@@ -1,0 +1,997 @@
+{
+"bronchite": {
+"s": {
+"toux": 0.97,
+"touxgrasse": 0.55,
+"fievre": 0.3,
+"fievre39": 0.08,
+"fatigue": 0.5,
+"courba": 0.3,
+"nez": 0.5,
+"gorge": 0.4,
+"voixrauque": 0.2,
+"poitrine": 0.45,
+"souffle": 0.2,
+"souffleeffort": 0.4,
+"soufflerepos": 0.08,
+"siffle": 0.2,
+"detresse": 0.02,
+"spo2bas": 0.03,
+"frhaute": 0.05,
+"touxsang": 0.03,
+"touxsemaines": 0.08,
+"touxnuit": 0.3,
+"touxquintes": 0.05,
+"touxaboie": 0.02,
+"contact": 0.55,
+"progress": 0.5,
+"debut": 0.15,
+"duree10": 0.35,
+"cyanose": 0.01,
+"amaigri": 0.03,
+"sueursnuit": 0.04,
+"orthopnee": 0.03,
+"oedemejambes": 0.03,
+"fausseroute": 0.01,
+"fumeur": 0.35,
+"douleurthor": 0.1,
+"appetit": 0.2,
+"frissons": 0.2
+},
+"a": "Bois beaucoup d'eau, repose-toi et aère ta chambre. Ne fume pas et évite la fumée des autres, ça aide la toux à passer.",
+"m": "Consulte si la toux dure plus de 3 semaines, si tu as de la fièvre qui ne baisse pas ou si tu es essoufflé. Les antibiotiques ne servent presque jamais, c'est un virus.",
+"src": "HAS ; Ameli ; NICE CKS (Cough - acute with chest signs) ; Santé publique France ; Vidal",
+"age": [
+[
+0,
+2,
+1.2
+],
+[
+2,
+15,
+1.3
+],
+[
+15,
+60,
+1.0
+],
+[
+60,
+120,
+0.9
+]
+],
+"saison": {
+"hiver": 1.8,
+"printemps": 0.8,
+"ete": 0.3,
+"automne": 1.2
+},
+"risk": {
+"fumeur": 1.5,
+"tabacmaison": 1.3,
+"bpco": 2,
+"asthme": 1.2
+},
+"inc": [
+1,
+4
+]
+},
+"pneumo": {
+"s": {
+"toux": 0.88,
+"touxgrasse": 0.55,
+"fievre": 0.9,
+"fievre39": 0.55,
+"frissons": 0.65,
+"fatigue": 0.8,
+"courba": 0.35,
+"poitrine": 0.55,
+"souffle": 0.5,
+"souffleeffort": 0.55,
+"soufflerepos": 0.35,
+"detresse": 0.1,
+"spo2bas": 0.3,
+"frhaute": 0.4,
+"tachy": 0.4,
+"cyanose": 0.05,
+"touxsang": 0.07,
+"debut": 0.5,
+"progress": 0.4,
+"appetit": 0.5,
+"confus": 0.12,
+"somnolent": 0.08,
+"nez": 0.35,
+"gorge": 0.2,
+"tete": 0.35,
+"nausee": 0.2,
+"diarrhee": 0.1,
+"ventre": 0.1,
+"contact": 0.35,
+"siffle": 0.12,
+"sueursnuit": 0.12,
+"amaigri": 0.04,
+"touxsemaines": 0.04,
+"bebepoumon": 0.1,
+"douleurthor": 0.15,
+"douleurecras": 0.02,
+"orthopnee": 0.05,
+"oedemejambes": 0.03,
+"jambeunique": 0.01,
+"fumeur": 0.4,
+"duree10": 0.2,
+"deshydrat": 0.15,
+"hypotens": 0.05,
+"touxquintes": 0.02,
+"fausseroute": 0.03
+},
+"a": "Reste au repos, bois régulièrement et prends ta température. Ne fais pas de sport et ne reste pas seul si tu te sens très faible.",
+"m": "Vois un médecin dans la journée : une radio des poumons est souvent utile. Si tu respires mal, as les lèvres bleues ou es confus, va aux urgences ou appelle le 15.",
+"src": "HAS (pneumonie aiguë communautaire) ; NICE CKS (Pneumonia - adults) ; Société de pathologie infectieuse de langue française ; Ameli ; Vidal",
+"age": [
+[
+0,
+2,
+1.0
+],
+[
+2,
+15,
+0.8
+],
+[
+15,
+50,
+0.7
+],
+[
+50,
+65,
+1.5
+],
+[
+65,
+120,
+3.0
+]
+],
+"saison": {
+"hiver": 1.6,
+"printemps": 1,
+"ete": 0.6,
+"automne": 1
+},
+"risk": {
+"fumeur": 1.6,
+"gros_fumeur": 1.5,
+"bpco": 2.5,
+"immunodep": 3,
+"diabete": 1.5,
+"cardiopathie": 1.8,
+"alcool": 1.5,
+"vaccgrippe": 0.8
+},
+"inc": [
+1,
+4
+]
+},
+"asthme": {
+"s": {
+"siffle": 0.92,
+"souffle": 0.95,
+"souffleeffort": 0.7,
+"soufflerepos": 0.45,
+"detresse": 0.12,
+"toux": 0.85,
+"touxnuit": 0.8,
+"touxgrasse": 0.1,
+"touxquintes": 0.04,
+"poitrine": 0.5,
+"fievre": 0.07,
+"fievre39": 0.02,
+"fatigue": 0.3,
+"nez": 0.45,
+"eternue": 0.35,
+"yeuxgratte": 0.3,
+"spo2bas": 0.15,
+"frhaute": 0.25,
+"tachy": 0.3,
+"cyanose": 0.03,
+"recidive": 0.8,
+"saison": 0.5,
+"aggeffort": 0.6,
+"nuit": 0.6,
+"debut": 0.5,
+"progress": 0.4,
+"touxsang": 0.01,
+"touxsemaines": 0.3,
+"contact": 0.3,
+"fumeur": 0.25,
+"sueursnuit": 0.03,
+"amaigri": 0.02,
+"oedemejambes": 0.02,
+"orthopnee": 0.15,
+"douleurthor": 0.1,
+"courba": 0.1,
+"gorge": 0.15,
+"anxiete": 0.2,
+"panique": 0.1,
+"confus": 0.03,
+"fausseroute": 0.01,
+"stress": 0.3,
+"effort": 0.35
+},
+"a": "Assieds-toi, reste calme et prends ton traitement de crise s'il t'a été prescrit, comme ton médecin te l'a expliqué. Éloigne-toi de la fumée, de la poussière et des animaux.",
+"m": "Si ça ne passe pas vite, si tu n'arrives plus à parler ou si tes lèvres bleuissent, appelle le 15 (ou le 112). Sinon fais voir ton asthme à ton médecin pour ajuster le traitement.",
+"src": "HAS ; GINA (Global Initiative for Asthma) ; NICE CKS (Asthma) ; Société de pneumologie de langue française ; Ameli",
+"age": [
+[
+0,
+2,
+0.8
+],
+[
+2,
+15,
+2.0
+],
+[
+15,
+40,
+1.2
+],
+[
+40,
+65,
+0.8
+],
+[
+65,
+120,
+0.6
+]
+],
+"saison": {
+"hiver": 1.3,
+"printemps": 1.5,
+"ete": 0.8,
+"automne": 1.3
+},
+"risk": {
+"asthme": 15,
+"allergie": 2.5,
+"fam_asthme": 2,
+"fam_allergie": 1.5,
+"fumeur": 1.2,
+"tabacmaison": 1.5
+}
+},
+"coqueluche": {
+"s": {
+"toux": 0.99,
+"touxquintes": 0.85,
+"touxnuit": 0.6,
+"touxsemaines": 0.55,
+"duree10": 0.7,
+"nausee": 0.4,
+"vomis": 0.3,
+"fievre": 0.1,
+"fievre39": 0.02,
+"fatigue": 0.5,
+"nez": 0.55,
+"gorge": 0.1,
+"souffle": 0.2,
+"detresse": 0.03,
+"cyanose": 0.05,
+"siffle": 0.05,
+"poitrine": 0.2,
+"touxgrasse": 0.15,
+"contact": 0.5,
+"collectivite": 0.5,
+"progress": 0.5,
+"debut": 0.05,
+"courba": 0.1,
+"appetit": 0.3,
+"spo2bas": 0.03,
+"frhaute": 0.04,
+"touxaboie": 0.05,
+"touxsang": 0.01,
+"epistaxis": 0.05,
+"yeuxrouges": 0.05,
+"fausseroute": 0.02,
+"bebepoumon": 0.05,
+"nuit": 0.3,
+"recidive": 0.1
+},
+"a": "Aère la pièce, fais boire souvent et garde le calme pendant les quintes. Évite de tousser près de bébés, de femmes enceintes et de personnes fragiles.",
+"m": "Vois un médecin rapidement, surtout si c'est un bébé ou s'il y a des bébés autour. Chez un bébé qui s'arrête de respirer ou devient bleu, appelle le 15.",
+"src": "HAS ; Santé publique France (Coqueluche) ; Ameli ; Vidal ; Haut Conseil de la santé publique",
+"age": [
+[
+0,
+1,
+4.0
+],
+[
+1,
+5,
+1.0
+],
+[
+5,
+15,
+1.5
+],
+[
+15,
+40,
+1.0
+],
+[
+40,
+120,
+0.8
+]
+],
+"saison": {
+"hiver": 1,
+"printemps": 1,
+"ete": 1.2,
+"automne": 1
+},
+"risk": {
+"immunodep": 1.3
+},
+"inc": [
+7,
+20
+],
+"note": "Ado/adulte avec toux prolongée : cause fréquente de toux >3 semaines."
+},
+"tuberculose": {
+"s": {
+"toux": 0.9,
+"touxsemaines": 0.8,
+"duree10": 0.8,
+"touxgrasse": 0.45,
+"touxsang": 0.3,
+"fievre": 0.55,
+"fievre39": 0.12,
+"sueursnuit": 0.55,
+"amaigri": 0.6,
+"appetit": 0.5,
+"fatigue": 0.65,
+"poitrine": 0.3,
+"souffle": 0.3,
+"souffleeffort": 0.4,
+"soufflerepos": 0.15,
+"detresse": 0.03,
+"ganglions": 0.15,
+"progress": 0.6,
+"debut": 0.03,
+"contact": 0.35,
+"voyage": 0.12,
+"immuno": 0.1,
+"frissons": 0.25,
+"nez": 0.1,
+"gorge": 0.08,
+"siffle": 0.05,
+"spo2bas": 0.08,
+"cyanose": 0.02,
+"fumeur": 0.4,
+"alcool": 0.2,
+"maigre": 0.25,
+"voixrauque": 0.1,
+"nuit": 0.4,
+"courba": 0.1,
+"tete": 0.1,
+"eternue": 0.03
+},
+"a": "Couvre ta bouche quand tu tousses, aère les pièces et évite de rester près de personnes fragiles en attendant l'avis du médecin.",
+"m": "Vois un médecin cette semaine : une toux de plus de 3 semaines avec fièvre, sueurs la nuit et amaigrissement mérite une radio des poumons. Si tu craches du sang en quantité, appelle le 15.",
+"src": "HAS ; Santé publique France (Tuberculose) ; OMS ; Ameli ; Haut Conseil de la santé publique",
+"age": [
+[
+0,
+5,
+0.6
+],
+[
+5,
+15,
+0.4
+],
+[
+15,
+45,
+1.5
+],
+[
+45,
+65,
+1.0
+],
+[
+65,
+120,
+1.2
+]
+],
+"risk": {
+"immunodep": 5,
+"diabete": 1.8,
+"alcool": 1.5,
+"fumeur": 1.5
+},
+"inc": [
+14,
+90
+],
+"note": "Très rare en médecine générale en France ; risque lié à voyage/pays à forte incidence/précarité."
+},
+"bpco": {
+"s": {
+"toux": 0.9,
+"touxgrasse": 0.7,
+"touxsemaines": 0.6,
+"duree10": 0.65,
+"souffle": 0.8,
+"souffleeffort": 0.75,
+"soufflerepos": 0.35,
+"detresse": 0.1,
+"siffle": 0.55,
+"fumeur": 0.95,
+"fievre": 0.12,
+"fievre39": 0.03,
+"fatigue": 0.5,
+"poitrine": 0.2,
+"touxsang": 0.03,
+"spo2bas": 0.2,
+"cyanose": 0.05,
+"frhaute": 0.15,
+"tachy": 0.15,
+"oedemejambes": 0.15,
+"amaigri": 0.15,
+"progress": 0.55,
+"debut": 0.05,
+"recidive": 0.4,
+"aggeffort": 0.5,
+"nez": 0.25,
+"gorge": 0.08,
+"orthopnee": 0.1,
+"surpoids": 0.25,
+"maigre": 0.12,
+"contact": 0.15,
+"sueursnuit": 0.05,
+"touxnuit": 0.3,
+"touxquintes": 0.03,
+"atcdcoeur": 0.2,
+"hypertens": 0.3,
+"douleurthor": 0.08,
+"confus": 0.04,
+"eternue": 0.04,
+"saison": 0.3,
+"tete": 0.1
+},
+"a": "Arrête de fumer, c'est le plus important, et évite les fumées et la pollution. Marche doucement chaque jour et fais-toi vacciner contre la grippe.",
+"m": "Prends rendez-vous avec ton médecin pour un test de souffle (spirométrie). Si tu t'essouffles d'un coup, que tes crachats changent ou que tu as de la fièvre, consulte vite.",
+"src": "HAS (BPCO, guide parcours de soins) ; GOLD ; NICE CKS (COPD) ; Société de pneumologie de langue française ; Ameli",
+"age": [
+[
+0,
+35,
+0.02
+],
+[
+35,
+45,
+0.3
+],
+[
+45,
+60,
+1.5
+],
+[
+60,
+120,
+3.0
+]
+],
+"sexe": {
+"F": 0.8,
+"M": 1.2
+},
+"risk": {
+"fumeur": 6,
+"gros_fumeur": 4,
+"bpco": 30,
+"asthme": 1.3,
+"tabacmaison": 1.3
+}
+},
+"embolie": {
+"s": {
+"souffle": 0.85,
+"soufflebrutal": 0.65,
+"soufflerepos": 0.5,
+"souffleeffort": 0.7,
+"detresse": 0.2,
+"poitrine": 0.55,
+"douleurthor": 0.3,
+"douleurpique": 0.35,
+"douleurecras": 0.08,
+"douleurbras": 0.05,
+"toux": 0.4,
+"touxsang": 0.12,
+"touxgrasse": 0.05,
+"fievre": 0.15,
+"fievre39": 0.03,
+"tachy": 0.55,
+"frhaute": 0.45,
+"spo2bas": 0.35,
+"malaise": 0.25,
+"perteconn": 0.1,
+"sueursfroides": 0.2,
+"palpit": 0.25,
+"jambeunique": 0.3,
+"oedemejambes": 0.15,
+"immobil": 0.35,
+"debut": 0.6,
+"cyanose": 0.08,
+"hypotens": 0.1,
+"anxiete": 0.3,
+"siffle": 0.08,
+"nez": 0.05,
+"gorge": 0.04,
+"courba": 0.05,
+"contact": 0.05,
+"orthopnee": 0.05,
+"atcdcoeur": 0.12,
+"fumeur": 0.3,
+"pilule": 0.25,
+"enceinte": 0.05,
+"grossesse": 0.05,
+"surpoids": 0.4,
+"touxnuit": 0.05,
+"effort": 0.1,
+"anticoag": 0.03,
+"progress": 0.25
+},
+"a": "Reste assis ou allongé sans bouger, ne marche pas et ne mange pas. Desserre tes vêtements et attends les secours en restant calme.",
+"m": "Appelle le 15 (ou le 112) tout de suite : un essoufflement brutal, surtout avec un mollet gonflé ou après une immobilisation, peut être un caillot dans le poumon.",
+"src": "HAS ; Société européenne de cardiologie (ESC) ; Société française de médecine vasculaire ; NICE CKS (Pulmonary embolism) ; Ameli",
+"age": [
+[
+0,
+15,
+0.05
+],
+[
+15,
+40,
+0.6
+],
+[
+40,
+65,
+1.2
+],
+[
+65,
+120,
+2.5
+]
+],
+"sexe": {
+"F": 1.0,
+"M": 1.0
+},
+"risk": {
+"tvp_atcd": 10,
+"grossesse": 3,
+"obesite": 1.8,
+"fumeur": 1.2,
+"anticoag": 0.5,
+"cardiopathie": 1.5
+},
+"note": "Pas de facteur immobilisation dans la liste risk ; capté par le symptôme immobil. Estimations cliniques."
+},
+"pneumothorax": {
+"s": {
+"poitrine": 0.85,
+"douleurpique": 0.5,
+"douleurthor": 0.45,
+"douleurecras": 0.05,
+"douleurbras": 0.1,
+"douleurpos": 0.03,
+"souffle": 0.8,
+"soufflebrutal": 0.6,
+"soufflerepos": 0.4,
+"souffleeffort": 0.45,
+"detresse": 0.15,
+"debut": 0.65,
+"toux": 0.4,
+"touxsang": 0.03,
+"touxgrasse": 0.03,
+"fievre": 0.04,
+"fievre39": 0.01,
+"fumeur": 0.5,
+"maigre": 0.3,
+"tachy": 0.35,
+"frhaute": 0.3,
+"spo2bas": 0.2,
+"cyanose": 0.05,
+"hypotens": 0.05,
+"sueursfroides": 0.1,
+"malaise": 0.08,
+"choc": 0.15,
+"effort": 0.25,
+"fatigue": 0.2,
+"siffle": 0.05,
+"nez": 0.04,
+"gorge": 0.03,
+"courba": 0.03,
+"contact": 0.03,
+"progress": 0.1,
+"recidive": 0.2,
+"anxiete": 0.25,
+"orthopnee": 0.03,
+"douleurdos": 0.2,
+"palpit": 0.15
+},
+"a": "Reste assis ou à demi allongé, sans bouger ni faire d'effort. Ne mange pas et attends les secours.",
+"m": "Appelle le 15 (ou le 112) tout de suite : une douleur en coup de poignard d'un côté avec un essoufflement brutal peut venir d'un poumon décollé.",
+"src": "HAS ; British Thoracic Society (Pleural disease guideline) ; Société de pneumologie de langue française ; Merck Manual ; Ameli",
+"age": [
+[
+0,
+12,
+0.1
+],
+[
+12,
+40,
+2.5
+],
+[
+40,
+60,
+0.6
+],
+[
+60,
+120,
+0.8
+]
+],
+"sexe": {
+"F": 0.3,
+"M": 1.0
+},
+"risk": {
+"fumeur": 4,
+"gros_fumeur": 2,
+"bpco": 3,
+"asthme": 1.5
+},
+"note": "Pic chez le jeune homme grand et mince fumeur (pneumothorax spontané primaire)."
+},
+"oedemepulm": {
+"s": {
+"souffle": 0.97,
+"soufflerepos": 0.65,
+"detresse": 0.5,
+"soufflebrutal": 0.5,
+"orthopnee": 0.8,
+"nuit": 0.65,
+"toux": 0.7,
+"touxgrasse": 0.15,
+"touxsang": 0.1,
+"siffle": 0.4,
+"cyanose": 0.2,
+"spo2bas": 0.5,
+"frhaute": 0.5,
+"tachy": 0.5,
+"hta180": 0.25,
+"hta140": 0.55,
+"hypotens": 0.1,
+"douleurthor": 0.3,
+"douleurecras": 0.15,
+"sueursfroides": 0.4,
+"anxiete": 0.55,
+"confus": 0.12,
+"oedemejambes": 0.55,
+"prisepoids": 0.35,
+"atcdcoeur": 0.7,
+"hypertens": 0.45,
+"palpit": 0.4,
+"fatigue": 0.55,
+"fievre": 0.05,
+"fievre39": 0.01,
+"debut": 0.5,
+"progress": 0.45,
+"poitrine": 0.2,
+"surpoids": 0.4,
+"diabeteconnu": 0.3,
+"nez": 0.05,
+"gorge": 0.03,
+"contact": 0.04,
+"malaise": 0.2,
+"touxsemaines": 0.2,
+"aggeffort": 0.55,
+"somnolent": 0.08,
+"jambeunique": 0.02,
+"souffleeffort": 0.55
+},
+"a": "Reste assis, jambes pendantes, ne t'allonge pas à plat. Ne bois et ne mange rien en attendant les secours.",
+"m": "Appelle le 15 (ou le 112) tout de suite : un essoufflement fort, pire allongé et avec des crachats rosés, peut être de l'eau dans les poumons.",
+"src": "HAS (insuffisance cardiaque aiguë) ; Société européenne de cardiologie (ESC) ; Société française de cardiologie ; Merck Manual ; Ameli",
+"age": [
+[
+0,
+40,
+0.03
+],
+[
+40,
+60,
+0.5
+],
+[
+60,
+75,
+2.5
+],
+[
+75,
+120,
+5.0
+]
+],
+"risk": {
+"cardiopathie": 10,
+"hta": 2.5,
+"diabete": 1.8,
+"cholesterol": 1.2,
+"fumeur": 1.3,
+"obesite": 1.4,
+"fam_coeur": 1.3
+}
+},
+"pleuresie": {
+"s": {
+"poitrine": 0.9,
+"douleurpique": 0.45,
+"douleurthor": 0.35,
+"douleurpos": 0.1,
+"douleurecras": 0.04,
+"douleurbras": 0.06,
+"souffle": 0.55,
+"souffleeffort": 0.45,
+"soufflerepos": 0.25,
+"detresse": 0.05,
+"toux": 0.7,
+"touxgrasse": 0.2,
+"touxsang": 0.05,
+"fievre": 0.5,
+"fievre39": 0.2,
+"frissons": 0.3,
+"fatigue": 0.55,
+"appetit": 0.5,
+"amaigri": 0.25,
+"sueursnuit": 0.25,
+"spo2bas": 0.2,
+"frhaute": 0.2,
+"tachy": 0.25,
+"cyanose": 0.02,
+"debut": 0.3,
+"progress": 0.55,
+"duree10": 0.4,
+"douleurdos": 0.25,
+"oedemejambes": 0.1,
+"orthopnee": 0.1,
+"contact": 0.15,
+"fumeur": 0.35,
+"nez": 0.15,
+"gorge": 0.1,
+"courba": 0.2,
+"siffle": 0.05,
+"jambeunique": 0.02,
+"immobil": 0.05,
+"confus": 0.03,
+"touxsemaines": 0.2
+},
+"a": "Reste au calme et respire doucement. Dors à moitié assis si tu respires mieux ainsi, et ne fais pas d'effort.",
+"m": "Va aux urgences ou vois vite un médecin : une douleur qui gêne la respiration avec de la fièvre demande une radio et parfois une analyse du liquide. Si tu manques d'air, appelle le 15.",
+"src": "HAS ; British Thoracic Society (Pleural infection) ; Société de pneumologie de langue française ; Merck Manual ; NICE CKS",
+"age": [
+[
+0,
+15,
+0.3
+],
+[
+15,
+40,
+0.8
+],
+[
+40,
+65,
+1.3
+],
+[
+65,
+120,
+2.0
+]
+],
+"risk": {
+"cardiopathie": 1.5,
+"immunodep": 1.5,
+"fumeur": 1.3
+},
+"note": "Cause très variable (infectieuse, cardiaque, cancer) ; profil moyen."
+},
+"fausseroute": {
+"s": {
+"fausseroute": 0.97,
+"toux": 0.95,
+"debut": 0.95,
+"progress": 0.03,
+"souffle": 0.7,
+"soufflebrutal": 0.7,
+"soufflerepos": 0.5,
+"detresse": 0.25,
+"cyanose": 0.15,
+"siffle": 0.5,
+"voixrauque": 0.3,
+"gorge": 0.25,
+"avaler": 0.2,
+"poitrine": 0.25,
+"spo2bas": 0.2,
+"frhaute": 0.3,
+"tachy": 0.3,
+"touxaboie": 0.05,
+"touxgrasse": 0.05,
+"touxsang": 0.01,
+"fievre": 0.06,
+"fievre39": 0.01,
+"nez": 0.08,
+"contact": 0.03,
+"collectivite": 0.2,
+"nausee": 0.15,
+"vomis": 0.1,
+"malaise": 0.1,
+"perteconn": 0.05,
+"confus": 0.05,
+"touxquintes": 0.03,
+"touxsemaines": 0.04,
+"courba": 0.02,
+"fatigue": 0.2,
+"anxiete": 0.35,
+"bloque": 0.2,
+"alcool": 0.1,
+"eternue": 0.03
+},
+"a": "Si la personne tousse fort, laisse-la tousser et ne tape pas dans son dos sans raison. Ne lui donne ni à boire ni à manger, et ne mets pas tes doigts dans sa bouche.",
+"m": "Appelle le 15 (ou le 112) tout de suite si ça ne passe pas, si la voix ou la respiration est gênée ou si les lèvres bleuissent. Même si ça passe, fais vérifier par un médecin un objet avalé.",
+"src": "HAS ; Croix-Rouge française (obstruction des voies aériennes) ; Ameli ; Société française de médecine d'urgence ; Merck Manual",
+"age": [
+[
+0,
+1,
+1.5
+],
+[
+1,
+5,
+5.0
+],
+[
+5,
+15,
+0.8
+],
+[
+15,
+60,
+0.3
+],
+[
+60,
+120,
+1.5
+]
+],
+"risk": {
+"alcool": 2
+},
+"note": "Les enfants de 1 à 4 ans sont le pic ; âgés aussi (troubles de déglutition)."
+},
+"touxpost": {
+"s": {
+"toux": 0.99,
+"touxsemaines": 0.55,
+"duree10": 0.9,
+"touxgrasse": 0.15,
+"touxnuit": 0.4,
+"fievre": 0.03,
+"fievre39": 0.01,
+"fatigue": 0.2,
+"nez": 0.3,
+"gorge": 0.3,
+"voixrauque": 0.15,
+"souffle": 0.1,
+"souffleeffort": 0.2,
+"soufflerepos": 0.03,
+"siffle": 0.12,
+"poitrine": 0.1,
+"detresse": 0.01,
+"spo2bas": 0.01,
+"frhaute": 0.02,
+"tachy": 0.04,
+"cyanose": 0.005,
+"touxsang": 0.01,
+"touxquintes": 0.08,
+"touxaboie": 0.02,
+"amaigri": 0.02,
+"sueursnuit": 0.03,
+"appetit": 0.05,
+"contact": 0.15,
+"progress": 0.4,
+"debut": 0.05,
+"recidive": 0.2,
+"reflux": 0.2,
+"apresrepas": 0.1,
+"fumeur": 0.3,
+"orthopnee": 0.01,
+"oedemejambes": 0.02,
+"courba": 0.04,
+"fausseroute": 0.01,
+"medocnew": 0.05
+},
+"a": "Bois de l'eau, aère et évite fumée, poussière et air trop sec. Un peu de miel peut calmer la toux (pas avant 1 an).",
+"m": "Si la toux dure plus de 3 semaines ou si apparaissent fièvre, sang dans les crachats, essoufflement ou perte de poids, vois ton médecin.",
+"src": "HAS ; NICE CKS (Cough - acute, persistent) ; Ameli ; Société de pneumologie de langue française",
+"age": [
+[
+0,
+2,
+0.7
+],
+[
+2,
+15,
+1.3
+],
+[
+15,
+60,
+1.0
+],
+[
+60,
+120,
+0.9
+]
+],
+"saison": {
+"hiver": 1.5,
+"printemps": 1,
+"ete": 0.5,
+"automne": 1.1
+},
+"risk": {
+"fumeur": 1.3,
+"asthme": 1.5,
+"allergie": 1.2,
+"tabacmaison": 1.2
+}
+}
+}

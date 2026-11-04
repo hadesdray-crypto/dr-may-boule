@@ -1,0 +1,583 @@
+[
+ {
+  "id": "allergiemedoc",
+  "nom": "Allergie à un médicament",
+  "cas": 4,
+  "top1": 2,
+  "top3": 3,
+  "prisPar": {
+   "urticaire": 1,
+   "angv": 1
+  },
+  "echecs": [
+   {
+    "age": 30,
+    "sexe": "M",
+    "mois": 6,
+    "fact": [],
+    "oui": [
+     "eruption",
+     "medocnew",
+     "urticaire",
+     "demangeaisons"
+    ],
+    "classementObtenu": [
+     "urticaire 50%",
+     "allergiemedoc 47%",
+     "dermcontact 2%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "boutons (P=0.6)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "urticaire"
+    ]
+   },
+   {
+    "age": 8,
+    "sexe": "F",
+    "mois": 11,
+    "fact": [],
+    "oui": [
+     "eruption",
+     "medocnew",
+     "fievre",
+     "gorge"
+    ],
+    "classementObtenu": [
+     "angv 29%",
+     "angs 13%",
+     "scarlatine 4%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "gorge (P dans ton profil: 0.04)"
+    ],
+    "signesAttendusMaisAbsents": [
+     "demangeaisons (P=0.7)",
+     "boutons (P=0.6)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "gorge"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "piqinsecte",
+  "nom": "Piqûres d'insectes",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "erysipele",
+  "nom": "Érysipèle (infection de la peau)",
+  "cas": 4,
+  "top1": 3,
+  "top3": 3,
+  "prisPar": {
+   "reflux": 1
+  },
+  "echecs": [
+   {
+    "age": 60,
+    "sexe": "F",
+    "mois": 7,
+    "fact": [],
+    "oui": [
+     "peauchaude",
+     "oedemejambes"
+    ],
+    "classementObtenu": [
+     "reflux 5%",
+     "tendinite 3%",
+     "hta 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "oedemejambes (P dans ton profil: 0.10)"
+    ],
+    "signesAttendusMaisAbsents": [
+     "fievre (P=0.8)",
+     "frissons (P=0.6)",
+     "debut (P=0.6)",
+     "eruption (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "abces",
+  "nom": "Abcès de la peau",
+  "cas": 4,
+  "top1": 2,
+  "top3": 2,
+  "prisPar": {
+   "contracture": 1,
+   "herpeslab": 1
+  },
+  "echecs": [
+   {
+    "age": 25,
+    "sexe": "F",
+    "mois": 6,
+    "fact": [],
+    "oui": [
+     "abcescut",
+     "peauchaude",
+     "recidive"
+    ],
+    "classementObtenu": [
+     "contracture 5%",
+     "mycosevag 5%",
+     "herpeslab 4%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "progress (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 35,
+    "sexe": "F",
+    "mois": 4,
+    "fact": [],
+    "oui": [
+     "abcescut",
+     "recidive"
+    ],
+    "classementObtenu": [
+     "herpeslab 4%",
+     "contracture 4%",
+     "reflux 4%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "progress (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "recidive"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "verrues",
+  "nom": "Verrues",
+  "cas": 4,
+  "top1": 1,
+  "top3": 1,
+  "prisPar": {
+   "panaris": 1,
+   "reflux": 1,
+   "varices": 1
+  },
+  "echecs": [
+   {
+    "age": 14,
+    "sexe": "F",
+    "mois": 9,
+    "fact": [],
+    "oui": [
+     "verrue",
+     "collectivite"
+    ],
+    "classementObtenu": [
+     "panaris 3%",
+     "anxiete 3%",
+     "tendinite 2%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "progress (P=0.9)",
+     "duree10 (P=0.9)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 35,
+    "sexe": "M",
+    "mois": 3,
+    "fact": [],
+    "oui": [
+     "verrue",
+     "recidive"
+    ],
+    "classementObtenu": [
+     "reflux 7%",
+     "bouchon 4%",
+     "anxiete 4%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "progress (P=0.9)",
+     "duree10 (P=0.9)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 45,
+    "sexe": "F",
+    "mois": 11,
+    "fact": [],
+    "oui": [
+     "ulcerationgen",
+     "rapportrisque",
+     "duree10"
+    ],
+    "classementObtenu": [
+     "varices 5%",
+     "diabete2 4%",
+     "bouchon 4%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "ulcerationgen (P dans ton profil: 0.06)",
+     "rapportrisque (P dans ton profil: 0.05, absent => bruit de fond)"
+    ],
+    "signesAttendusMaisAbsents": [
+     "verrue (P=0.97)",
+     "progress (P=0.9)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "molluscum",
+  "nom": "Molluscum contagiosum",
+  "cas": 4,
+  "top1": 2,
+  "top3": 3,
+  "prisPar": {
+   "mycosepeau": 1,
+   "coupsoleil": 1
+  },
+  "echecs": [
+   {
+    "age": 6,
+    "sexe": "M",
+    "mois": 9,
+    "fact": [],
+    "oui": [
+     "eruption",
+     "collectivite",
+     "demangeaisons",
+     "duree10"
+    ],
+    "classementObtenu": [
+     "mycosepeau 39%",
+     "dermcontact 15%",
+     "molluscum 9%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "boutons (P=0.8)",
+     "progress (P=0.9)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "eruption",
+     "demangeaisons"
+    ]
+   },
+   {
+    "age": 25,
+    "sexe": "M",
+    "mois": 4,
+    "fact": [],
+    "oui": [
+     "eruption",
+     "rapportrisque",
+     "ulcerationgen"
+    ],
+    "classementObtenu": [
+     "coupsoleil 5%",
+     "allergiemedoc 5%",
+     "pityriasis 5%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "rapportrisque (P dans ton profil: 0.05, absent => bruit de fond)",
+     "ulcerationgen (P dans ton profil: 0.10)"
+    ],
+    "signesAttendusMaisAbsents": [
+     "boutons (P=0.8)",
+     "collectivite (P=0.6)",
+     "progress (P=0.9)",
+     "duree10 (P=0.85)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "eruption"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dermcontact",
+  "nom": "Eczéma de contact",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "alopecie",
+  "nom": "Chute de cheveux",
+  "cas": 4,
+  "top1": 2,
+  "top3": 3,
+  "prisPar": {
+   "anemiefer": 1,
+   "diabete2": 1
+  },
+  "echecs": [
+   {
+    "age": 45,
+    "sexe": "F",
+    "mois": 10,
+    "fact": [],
+    "oui": [
+     "cheveux",
+     "progress",
+     "fatigue",
+     "stress",
+     "frilosite"
+    ],
+    "classementObtenu": [
+     "anemiefer 43%",
+     "hypothyroidie 35%",
+     "alopecie 5%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "frilosite (P dans ton profil: 0.10)"
+    ],
+    "signesAttendusMaisAbsents": [
+     "duree10 (P=0.85)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "fatigue",
+     "frilosite"
+    ]
+   },
+   {
+    "age": 30,
+    "sexe": "F",
+    "mois": 11,
+    "fact": [],
+    "oui": [
+     "cheveux",
+     "fatigue",
+     "stress"
+    ],
+    "classementObtenu": [
+     "diabete2 4%",
+     "obesite 3%",
+     "anemiefer 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "progress (P=0.8)",
+     "duree10 (P=0.85)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "fatigue"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pityriasis",
+  "nom": "Pityriasis rosé",
+  "cas": 4,
+  "top1": 3,
+  "top3": 4,
+  "prisPar": {
+   "mycosepeau": 1
+  },
+  "echecs": [
+   {
+    "age": 18,
+    "sexe": "F",
+    "mois": 3,
+    "fact": [],
+    "oui": [
+     "eruption",
+     "progress",
+     "duree10"
+    ],
+    "classementObtenu": [
+     "mycosepeau 6%",
+     "molluscum 5%",
+     "pityriasis 5%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "morsure",
+  "nom": "Morsure d'animal",
+  "cas": 4,
+  "top1": 2,
+  "top3": 3,
+  "prisPar": {
+   "panaris": 1,
+   "piqinsecte": 1
+  },
+  "echecs": [
+   {
+    "age": 35,
+    "sexe": "F",
+    "mois": 5,
+    "fact": [],
+    "oui": [
+     "piqure",
+     "peauchaude",
+     "progress"
+    ],
+    "classementObtenu": [
+     "panaris 7%",
+     "hta 7%",
+     "reflux 5%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "progress (P dans ton profil: 0.05)"
+    ],
+    "signesAttendusMaisAbsents": [
+     "debut (P=0.9)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "peauchaude",
+     "progress"
+    ]
+   },
+   {
+    "age": 25,
+    "sexe": "M",
+    "mois": 8,
+    "fact": [],
+    "oui": [
+     "piqure",
+     "choc"
+    ],
+    "classementObtenu": [
+     "piqinsecte 41%",
+     "morsure 19%",
+     "tiquepiq 7%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "choc (P dans ton profil: 0.10)"
+    ],
+    "signesAttendusMaisAbsents": [
+     "debut (P=0.9)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "tiquepiq",
+  "nom": "Piqûre de tique",
+  "cas": 4,
+  "top1": 3,
+  "top3": 3,
+  "prisPar": {
+   "diabete2": 1
+  },
+  "echecs": [
+   {
+    "age": 55,
+    "sexe": "F",
+    "mois": 8,
+    "fact": [],
+    "oui": [
+     "tique",
+     "erytheme",
+     "fatigue",
+     "courba"
+    ],
+    "classementObtenu": [
+     "diabete2 5%",
+     "anxiete 3%",
+     "depression 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "fatigue (P dans ton profil: 0.08)",
+     "courba (P dans ton profil: 0.05)"
+    ],
+    "signesAttendusMaisAbsents": [
+     "piqure (P=0.8)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "fatigue"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "panaris",
+  "nom": "Panaris (infection du doigt)",
+  "cas": 4,
+  "top1": 2,
+  "top3": 3,
+  "prisPar": {
+   "diabete2": 1,
+   "istbact": 1
+  },
+  "echecs": [
+   {
+    "age": 50,
+    "sexe": "F",
+    "mois": 2,
+    "fact": [
+     "diabete"
+    ],
+    "oui": [
+     "peauchaude",
+     "abcescut",
+     "diabeteconnu",
+     "nuit"
+    ],
+    "classementObtenu": [
+     "diabete2 12%",
+     "panaris 5%",
+     "hta 4%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "diabeteconnu (P dans ton profil: 0.08)"
+    ],
+    "signesAttendusMaisAbsents": [
+     "progress (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "diabeteconnu"
+    ]
+   },
+   {
+    "age": 25,
+    "sexe": "M",
+    "mois": 11,
+    "fact": [],
+    "oui": [
+     "peauchaude",
+     "nuit"
+    ],
+    "classementObtenu": [
+     "istbact 4%",
+     "hta 4%",
+     "contracture 2%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "progress (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ }
+]

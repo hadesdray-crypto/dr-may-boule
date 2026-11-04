@@ -1,0 +1,629 @@
+[
+ {
+  "id": "trijumeau",
+  "nom": "Névralgie du trijumeau",
+  "cas": 4,
+  "top1": 1,
+  "top3": 2,
+  "prisPar": {
+   "sousconj": 2,
+   "troublevue": 1
+  },
+  "echecs": [
+   {
+    "age": 58,
+    "sexe": "M",
+    "mois": 11,
+    "fact": [],
+    "oui": [
+     "nevralgie",
+     "recidive",
+     "debut",
+     "stress"
+    ],
+    "classementObtenu": [
+     "sousconj 6%",
+     "contracture 6%",
+     "urticaire 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "tetecote (P=0.6)",
+     "duree10 (P=0.6)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 72,
+    "sexe": "F",
+    "mois": 4,
+    "fact": [],
+    "oui": [
+     "nevralgie",
+     "recidive",
+     "debut",
+     "appetit",
+     "amaigri"
+    ],
+    "classementObtenu": [
+     "sousconj 7%",
+     "hta 3%",
+     "trijumeau 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "appetit (P dans ton profil: 0.06, absent => bruit de fond)",
+     "amaigri (P dans ton profil: 0.04, absent => bruit de fond)"
+    ],
+    "signesAttendusMaisAbsents": [
+     "tetecote (P=0.6)",
+     "duree10 (P=0.6)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 50,
+    "sexe": "M",
+    "mois": 8,
+    "fact": [],
+    "oui": [
+     "nevralgie",
+     "progress",
+     "tete"
+    ],
+    "classementObtenu": [
+     "troublevue 24%",
+     "diabete2 4%",
+     "tension 4%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "tetecote (P=0.6)",
+     "debut (P=0.7)",
+     "recidive (P=0.6)",
+     "duree10 (P=0.6)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "progress"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "epilepsie",
+  "nom": "Crise d'épilepsie",
+  "cas": 4,
+  "top1": 3,
+  "top3": 3,
+  "prisPar": {
+   "contracture": 1
+  },
+  "echecs": [
+   {
+    "age": 30,
+    "sexe": "F",
+    "mois": 5,
+    "fact": [
+     "epilepsie"
+    ],
+    "oui": [
+     "absences",
+     "recidive",
+     "concentr"
+    ],
+    "classementObtenu": [
+     "contracture 6%",
+     "vaginose 6%",
+     "reflux 5%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "concentr (P dans ton profil: 0.05, absent => bruit de fond)"
+    ],
+    "signesAttendusMaisAbsents": [
+     "convulsion (P=0.7)",
+     "perteconn (P=0.65)",
+     "malaise (P=0.75)",
+     "confus (P=0.6)",
+     "debut (P=0.9)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "convfebrile",
+  "nom": "Convulsion de la fièvre",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "sciatique",
+  "nom": "Sciatique",
+  "cas": 4,
+  "top1": 3,
+  "top3": 4,
+  "prisPar": {
+   "lombalgie": 1
+  },
+  "echecs": [
+   {
+    "age": 38,
+    "sexe": "M",
+    "mois": 6,
+    "fact": [],
+    "oui": [
+     "douleurdos",
+     "dosbas",
+     "dosjambe",
+     "dosblocage",
+     "effort"
+    ],
+    "classementObtenu": [
+     "lombalgie 62%",
+     "sciatique 37%",
+     "contracture 0%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "cervicobrach",
+  "nom": "Névralgie cervico-brachiale",
+  "cas": 4,
+  "top1": 2,
+  "top3": 4,
+  "prisPar": {
+   "torticolis": 2
+  },
+  "echecs": [
+   {
+    "age": 38,
+    "sexe": "F",
+    "mois": 10,
+    "fact": [
+     "sedentaire"
+    ],
+    "oui": [
+     "douleurcou",
+     "fourmill",
+     "nuit",
+     "stress"
+    ],
+    "classementObtenu": [
+     "torticolis 55%",
+     "cervicobrach 27%",
+     "sciatique 4%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 35,
+    "sexe": "M",
+    "mois": 5,
+    "fact": [],
+    "oui": [
+     "douleurcou",
+     "douleurarticul",
+     "progress"
+    ],
+    "classementObtenu": [
+     "torticolis 24%",
+     "contracture 14%",
+     "cervicobrach 8%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "fourmill (P=0.75)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "canalcarpien",
+  "nom": "Syndrome du canal carpien",
+  "cas": 4,
+  "top1": 2,
+  "top3": 3,
+  "prisPar": {
+   "panaris": 1,
+   "neuropathie": 1
+  },
+  "echecs": [
+   {
+    "age": 32,
+    "sexe": "F",
+    "mois": 6,
+    "fact": [
+     "grossesse"
+    ],
+    "oui": [
+     "fourmill",
+     "fourmillmain",
+     "nuit",
+     "progress",
+     "grossesse"
+    ],
+    "classementObtenu": [
+     "panaris 5%",
+     "anemiefer 4%",
+     "varices 4%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "duree10 (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 62,
+    "sexe": "F",
+    "mois": 10,
+    "fact": [
+     "thyroide"
+    ],
+    "oui": [
+     "fourmill",
+     "progress",
+     "nuit"
+    ],
+    "classementObtenu": [
+     "neuropathie 31%",
+     "varices 14%",
+     "canalcarpien 6%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "fourmillmain (P=0.95)",
+     "duree10 (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "parkinson",
+  "nom": "Maladie de Parkinson débutante",
+  "cas": 4,
+  "top1": 0,
+  "top3": 0,
+  "prisPar": {
+   "diabete2": 1,
+   "constipation": 2,
+   "bouchon": 1
+  },
+  "echecs": [
+   {
+    "age": 68,
+    "sexe": "M",
+    "mois": 4,
+    "fact": [],
+    "oui": [
+     "tremblement",
+     "lenteur",
+     "progress",
+     "fatigue"
+    ],
+    "classementObtenu": [
+     "diabete2 12%",
+     "constipation 4%",
+     "troublevue 4%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "duree10 (P=0.9)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 72,
+    "sexe": "M",
+    "mois": 11,
+    "fact": [],
+    "oui": [
+     "tremblement",
+     "lenteur",
+     "progress",
+     "constip",
+     "insomnie"
+    ],
+    "classementObtenu": [
+     "constipation 55%",
+     "bouchon 2%",
+     "panaris 2%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "duree10 (P=0.9)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "constip"
+    ]
+   },
+   {
+    "age": 65,
+    "sexe": "F",
+    "mois": 2,
+    "fact": [],
+    "oui": [
+     "tremblement",
+     "lenteur",
+     "progress",
+     "voixrauque"
+    ],
+    "classementObtenu": [
+     "bouchon 7%",
+     "candidose 4%",
+     "hta 4%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "duree10 (P=0.9)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 62,
+    "sexe": "M",
+    "mois": 8,
+    "fact": [],
+    "oui": [
+     "lenteur",
+     "progress",
+     "constip",
+     "insomnie",
+     "odorat"
+    ],
+    "classementObtenu": [
+     "constipation 54%",
+     "bouchon 2%",
+     "troublevue 2%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "tremblement (P=0.7)",
+     "duree10 (P=0.9)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "constip"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "neuropathie",
+  "nom": "Neuropathie (nerfs abîmés)",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "paralysiefac",
+  "nom": "Paralysie faciale",
+  "cas": 4,
+  "top1": 1,
+  "top3": 1,
+  "prisPar": {
+   "rhume": 1,
+   "sousconj": 1,
+   "istbact": 1
+  },
+  "echecs": [
+   {
+    "age": 35,
+    "sexe": "F",
+    "mois": 12,
+    "fact": [],
+    "oui": [
+     "visagetombe",
+     "debut",
+     "nez",
+     "froidext",
+     "yeuxsecs"
+    ],
+    "classementObtenu": [
+     "rhume 19%",
+     "torticolis 4%",
+     "brulure 4%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "froidext (P dans ton profil: 0.10)"
+    ],
+    "signesAttendusMaisAbsents": [],
+    "signesDuGagnantQuiLeFavorisent": [
+     "nez"
+    ]
+   },
+   {
+    "age": 55,
+    "sexe": "F",
+    "mois": 3,
+    "fact": [],
+    "oui": [
+     "visagetombe",
+     "debut",
+     "oreille",
+     "fatigue"
+    ],
+    "classementObtenu": [
+     "sousconj 7%",
+     "fracture 4%",
+     "hypoglycemie 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 30,
+    "sexe": "M",
+    "mois": 10,
+    "fact": [],
+    "oui": [
+     "visagetombe",
+     "yeuxlarmes"
+    ],
+    "classementObtenu": [
+     "istbact 4%",
+     "hta 3%",
+     "reflux 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "debut (P=0.8)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "cephmedoc",
+  "nom": "Maux de tête dus aux médicaments",
+  "cas": 4,
+  "top1": 3,
+  "top3": 4,
+  "prisPar": {
+   "tension": 1
+  },
+  "echecs": [
+   {
+    "age": 50,
+    "sexe": "M",
+    "mois": 5,
+    "fact": [],
+    "oui": [
+     "tete",
+     "tetecasque",
+     "duree10",
+     "recidive",
+     "stress"
+    ],
+    "classementObtenu": [
+     "tension 74%",
+     "cephmedoc 16%",
+     "troublevue 1%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "progress (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "sep",
+  "nom": "Sclérose en plaques",
+  "cas": 4,
+  "top1": 0,
+  "top3": 0,
+  "prisPar": {
+   "anemiefer": 3,
+   "diabete2": 1
+  },
+  "echecs": [
+   {
+    "age": 28,
+    "sexe": "F",
+    "mois": 4,
+    "fact": [],
+    "oui": [
+     "visionbaisse",
+     "oeildouleur",
+     "fourmill",
+     "fatigue",
+     "progress"
+    ],
+    "classementObtenu": [
+     "anemiefer 13%",
+     "obesite 5%",
+     "troublevue 5%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "oeildouleur (P dans ton profil: 0.10)"
+    ],
+    "signesAttendusMaisAbsents": [
+     "duree10 (P=0.8)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 35,
+    "sexe": "F",
+    "mois": 10,
+    "fact": [],
+    "oui": [
+     "fourmill",
+     "equilibre",
+     "fatigue",
+     "progress",
+     "vuedouble"
+    ],
+    "classementObtenu": [
+     "anemiefer 9%",
+     "diabete2 5%",
+     "hypothyroidie 4%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "duree10 (P=0.8)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 32,
+    "sexe": "M",
+    "mois": 2,
+    "fact": [],
+    "oui": [
+     "faiblessecote",
+     "fourmill",
+     "equilibre",
+     "progress",
+     "fatigue"
+    ],
+    "classementObtenu": [
+     "anemiefer 8%",
+     "tendinite 3%",
+     "apnee 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "duree10 (P=0.8)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 40,
+    "sexe": "F",
+    "mois": 7,
+    "fact": [],
+    "oui": [
+     "fatigue",
+     "fourmill",
+     "recidive"
+    ],
+    "classementObtenu": [
+     "diabete2 5%",
+     "anxiete 3%",
+     "vaginose 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "progress (P=0.6)",
+     "duree10 (P=0.8)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ }
+]

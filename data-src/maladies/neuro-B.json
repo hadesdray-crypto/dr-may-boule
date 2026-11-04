@@ -1,0 +1,907 @@
+{
+ "trijumeau": {
+  "s": {
+   "nevralgie": 0.95,
+   "tete": 0.3,
+   "tetecote": 0.25,
+   "dentmal": 0.35,
+   "visage": 0.2,
+   "debut": 0.45,
+   "recidive": 0.45,
+   "nuit": 0.15,
+   "fievre": 0.03,
+   "nuque": 0.02,
+   "visagetombe": 0.03,
+   "faiblessecote": 0.02,
+   "parole": 0.02,
+   "vertige": 0.04,
+   "nausee": 0.05,
+   "lumiere": 0.08,
+   "aura": 0.02,
+   "tetepulsat": 0.08,
+   "tetecasque": 0.03,
+   "tetegrappe": 0.05,
+   "tetecoup": 0.02,
+   "oeildouleur": 0.03,
+   "yeuxlarmes": 0.1,
+   "fourmill": 0.12,
+   "nez": 0.05,
+   "gonflejoue": 0.03,
+   "fatigue": 0.15,
+   "vuedouble": 0.02,
+   "duree10": 0.4,
+   "progress": 0.2,
+   "stress": 0.2,
+   "vesicules": 0.02,
+   "surdite": 0.02,
+   "acouphene": 0.04
+  },
+  "a": "Évite le froid et le vent sur la joue, mange mâché doucement de l'autre côté. Note quand les crises arrivent (toucher, mâcher, se laver).",
+  "m": "Va voir ton médecin dans les jours qui viennent : il existe des traitements efficaces. Si le visage tombe ou si tu as de la fièvre, consulte plus vite.",
+  "src": "HAS ; NICE CKS Trigeminal neuralgia ; Ameli ; Orphanet ; Société française d'étude des migraines et céphalées",
+  "age": [
+   [
+    0,
+    18,
+    0.05
+   ],
+   [
+    18,
+    40,
+    0.3
+   ],
+   [
+    40,
+    60,
+    1.5
+   ],
+   [
+    60,
+    120,
+    2.5
+   ]
+  ],
+  "sexe": {
+   "F": 1.3,
+   "M": 0.8
+  },
+  "risk": {
+   "hta": 1.4,
+   "migraine_atcd": 0.9
+  },
+  "note": "Décharges brèves en éclair, déclenchées par toucher/mâcher; fourmill modéré (variante SEP)"
+ },
+ "epilepsie": {
+  "s": {
+   "convulsion": 0.6,
+   "perteconn": 0.55,
+   "malaise": 0.65,
+   "confus": 0.5,
+   "somnolent": 0.45,
+   "absences": 0.4,
+   "debut": 0.8,
+   "recidive": 0.45,
+   "fievre": 0.07,
+   "fievre39": 0.02,
+   "tete": 0.4,
+   "nuque": 0.03,
+   "faiblessecote": 0.12,
+   "parole": 0.15,
+   "visagetombe": 0.05,
+   "fatigue": 0.5,
+   "equilibre": 0.15,
+   "choccrane": 0.08,
+   "alcool": 0.12,
+   "sommeilcourt": 0.3,
+   "insomnie": 0.15,
+   "stress": 0.2,
+   "medocnew": 0.1,
+   "nausee": 0.2,
+   "vomis": 0.1,
+   "brady": 0.02,
+   "tachy": 0.2,
+   "palpit": 0.08,
+   "douleurthor": 0.04,
+   "vertige": 0.08,
+   "fourmill": 0.1,
+   "memoire": 0.15,
+   "jeun": 0.03,
+   "hypogly": 0.03,
+   "cyanose": 0.1,
+   "incont": 0.3,
+   "vuedouble": 0.03,
+   "contact": 0.1,
+   "progress": 0.03,
+   "duree10": 0.1,
+   "purpura": 0.01,
+   "hta180": 0.04,
+   "concentr": 0.15
+  },
+  "a": "Reste à côté de la personne, éloigne les objets durs, mets-la sur le côté quand les secousses s'arrêtent. Ne mets rien dans sa bouche et ne la retiens pas.",
+  "m": "Appelle le 15 (ou le 112) si la crise dure plus de 5 minutes, si elle recommence, si c'est la première fois ou s'il y a eu un choc. Ensuite, médecin pour faire le point.",
+  "src": "HAS ; NICE CKS Epilepsy ; Ameli ; Ligue française contre l'épilepsie ; OMS",
+  "age": [
+   [
+    0,
+    1,
+    0.8
+   ],
+   [
+    1,
+    5,
+    0.6
+   ],
+   [
+    5,
+    20,
+    0.8
+   ],
+   [
+    20,
+    60,
+    0.8
+   ],
+   [
+    60,
+    75,
+    1.2
+   ],
+   [
+    75,
+    120,
+    2
+   ]
+  ],
+  "risk": {
+   "epilepsie": 15,
+   "alcool": 2,
+   "depression_atcd": 1.2
+  },
+  "note": "Crise tonico-clonique et focale mélangées; épilepsie connue très discriminante"
+ },
+ "convfebrile": {
+  "s": {
+   "convulsion": 0.9,
+   "fievre": 0.97,
+   "fievre39": 0.6,
+   "debut": 0.8,
+   "perteconn": 0.5,
+   "somnolent": 0.45,
+   "confus": 0.3,
+   "malaise": 0.5,
+   "nez": 0.55,
+   "toux": 0.45,
+   "gorge": 0.25,
+   "oreille": 0.2,
+   "diarrhee": 0.15,
+   "nausee": 0.2,
+   "eruption": 0.15,
+   "boutons": 0.1,
+   "contact": 0.65,
+   "collectivite": 0.6,
+   "recidive": 0.3,
+   "nuque": 0.02,
+   "purpura": 0.01,
+   "bebemou": 0.1,
+   "lumiere": 0.03,
+   "tetecoup": 0.01,
+   "faiblessecote": 0.03,
+   "parole": 0.02,
+   "visagetombe": 0.01,
+   "cyanose": 0.1,
+   "frissons": 0.35,
+   "fatigue": 0.6,
+   "appetit": 0.5,
+   "absences": 0.03,
+   "choccrane": 0.03,
+   "duree10": 0.03,
+   "progress": 0.15,
+   "fievrebebe": 0.01,
+   "bouchemainpied": 0.05,
+   "vesicules": 0.05,
+   "deshydrat": 0.1,
+   "vomis": 0.1,
+   "incont": 0.15
+  },
+  "a": "Mets l'enfant sur le côté, ne lui mets rien dans la bouche, note l'heure et la durée de la crise. Desserre ses vêtements et reste près de lui.",
+  "m": "Appelle le 15 (ou le 112) si la crise dure plus de 5 minutes ou si l'enfant est mou ou a des taches violettes. Même si la crise s'arrête vite, fais voir l'enfant par un médecin le jour même.",
+  "src": "HAS ; NICE CKS Febrile seizure ; Ameli ; Société française de pédiatrie ; Vidal",
+  "age": [
+   [
+    0,
+    0.5,
+    0.2
+   ],
+   [
+    0.5,
+    1,
+    3
+   ],
+   [
+    1,
+    3,
+    6
+   ],
+   [
+    3,
+    6,
+    2.5
+   ],
+   [
+    6,
+    8,
+    0.3
+   ],
+   [
+    8,
+    120,
+    0.005
+   ]
+  ],
+  "saison": {
+   "hiver": 1.6,
+   "printemps": 1,
+   "ete": 0.6,
+   "automne": 1.2
+  },
+  "risk": {
+   "epilepsie": 1.5
+  },
+  "note": "Enfant 6 mois - 5 ans; âge en années"
+ },
+ "sciatique": {
+  "s": {
+   "dosjambe": 0.95,
+   "douleurdos": 0.85,
+   "dosbas": 0.8,
+   "dosmeca": 0.5,
+   "dosinflam": 0.15,
+   "nuit": 0.35,
+   "dosblocage": 0.2,
+   "fourmill": 0.5,
+   "effort": 0.25,
+   "faiblessecote": 0.08,
+   "aggeffort": 0.4,
+   "progress": 0.4,
+   "debut": 0.3,
+   "duree10": 0.4,
+   "fievre": 0.03,
+   "amaigri": 0.03,
+   "retention": 0.02,
+   "incont": 0.04,
+   "pipijet": 0.04,
+   "douleurarticul": 0.1,
+   "claudication": 0.1,
+   "oedemejambes": 0.03,
+   "jambeunique": 0.03,
+   "choc": 0.1,
+   "deformation": 0.01,
+   "impotence": 0.03,
+   "articgonfle": 0.02,
+   "sedentaire": 0.3,
+   "stress": 0.25,
+   "tete": 0.1,
+   "toux": 0.05,
+   "nausee": 0.04,
+   "ventre": 0.06,
+   "recidive": 0.35,
+   "douleurcou": 0.05,
+   "crampes": 0.15,
+   "pipisang": 0.01,
+   "douleurflanc": 0.08,
+   "immuno": 0.02
+  },
+  "a": "Reste actif doucement, évite le repos complet au lit. De la chaleur sur le dos peut soulager ; évite de porter lourd.",
+  "m": "Consulte ton médecin si ça dure plus de quelques jours. Va aux urgences si ta jambe devient faible, si tu as des fuites d'urine ou de selles, ou si tu ne sens plus l'entrejambe.",
+  "src": "HAS ; NICE CKS Sciatica ; Ameli ; Société française de rhumatologie",
+  "age": [
+   [
+    0,
+    15,
+    0.05
+   ],
+   [
+    15,
+    30,
+    0.5
+   ],
+   [
+    30,
+    50,
+    1.8
+   ],
+   [
+    50,
+    65,
+    1.3
+   ],
+   [
+    65,
+    120,
+    0.8
+   ]
+  ],
+  "risk": {
+   "surpoids": 1.2,
+   "obesite": 1.4,
+   "sedentaire": 1.3,
+   "fumeur": 1.2
+  },
+  "note": "Les signes de queue de cheval (incont, retention) restent bas mais à surveiller"
+ },
+ "cervicobrach": {
+  "s": {
+   "douleurcou": 0.8,
+   "fourmill": 0.65,
+   "douleurarticul": 0.4,
+   "tendon": 0.1,
+   "dosmeca": 0.2,
+   "nuit": 0.3,
+   "faiblessecote": 0.12,
+   "progress": 0.4,
+   "debut": 0.25,
+   "duree10": 0.3,
+   "aggeffort": 0.3,
+   "tete": 0.35,
+   "vertige": 0.1,
+   "fourmillmain": 0.35,
+   "douleurbras": 0.3,
+   "douleurthor": 0.05,
+   "sueursfroides": 0.01,
+   "douleureffort": 0.04,
+   "palpit": 0.03,
+   "fievre": 0.03,
+   "nuque": 0.03,
+   "amaigri": 0.03,
+   "choc": 0.1,
+   "torsion": 0.03,
+   "sedentaire": 0.3,
+   "stress": 0.25,
+   "dosjambe": 0.04,
+   "douleurdos": 0.35,
+   "dosbas": 0.08,
+   "recidive": 0.3,
+   "effort": 0.2,
+   "articgonfle": 0.03,
+   "articsym": 0.04,
+   "articmatin": 0.08,
+   "parole": 0.01,
+   "visagetombe": 0.01,
+   "memoire": 0.01,
+   "equilibre": 0.04,
+   "claudication": 0.02,
+   "sommeilcourt": 0.3,
+   "insomnie": 0.35
+  },
+  "a": "Évite les mouvements qui déclenchent la douleur, garde la nuque au chaud et change souvent de position devant l'écran.",
+  "m": "Consulte ton médecin si ça dure plus d'une semaine ou si ton bras devient faible. Si la douleur serre la poitrine avec des sueurs, appelle le 15.",
+  "src": "HAS ; NICE CKS Neck pain – cervical radiculopathy ; Ameli ; Société française de rhumatologie",
+  "age": [
+   [
+    0,
+    20,
+    0.1
+   ],
+   [
+    20,
+    40,
+    0.7
+   ],
+   [
+    40,
+    60,
+    1.8
+   ],
+   [
+    60,
+    120,
+    1.2
+   ]
+  ],
+  "risk": {
+   "sedentaire": 1.2,
+   "fumeur": 1.2
+  },
+  "note": "Douleur du bras à gauche: éliminer cœur, d'où douleurbras et douleurthor bas"
+ },
+ "canalcarpien": {
+  "s": {
+   "fourmillmain": 0.85,
+   "fourmill": 0.95,
+   "nuit": 0.8,
+   "douleurarticul": 0.4,
+   "douleurcou": 0.15,
+   "progress": 0.6,
+   "debut": 0.1,
+   "duree10": 0.5,
+   "tendon": 0.2,
+   "faiblessecote": 0.08,
+   "effort": 0.2,
+   "crampes": 0.15,
+   "recidive": 0.25,
+   "fievre": 0.02,
+   "douleurthor": 0.02,
+   "douleurbras": 0.1,
+   "tete": 0.1,
+   "articgonfle": 0.05,
+   "articsym": 0.15,
+   "articmatin": 0.15,
+   "articmeca": 0.25,
+   "choc": 0.04,
+   "torsion": 0.03,
+   "deformation": 0.01,
+   "soif": 0.1,
+   "diabeteconnu": 0.15,
+   "prisepoids": 0.1,
+   "frilosite": 0.1,
+   "parole": 0.01,
+   "visagetombe": 0.01,
+   "equilibre": 0.03,
+   "vertige": 0.03,
+   "sommeilcourt": 0.3,
+   "insomnie": 0.3,
+   "stress": 0.2,
+   "grossesse": 0.12,
+   "enceinte": 0.08
+  },
+  "a": "Évite de garder le poignet plié, secoue la main quand ça fourmille. Une petite attelle de nuit peut aider (demande conseil en pharmacie).",
+  "m": "Consulte ton médecin si ça dure plus de quelques semaines ou si tu perds de la force dans la main. Il pourra proposer un examen des nerfs.",
+  "src": "HAS ; NICE CKS Carpal tunnel syndrome ; Ameli ; Société française de chirurgie de la main",
+  "age": [
+   [
+    0,
+    20,
+    0.05
+   ],
+   [
+    20,
+    40,
+    0.6
+   ],
+   [
+    40,
+    60,
+    1.8
+   ],
+   [
+    60,
+    120,
+    1.5
+   ]
+  ],
+  "sexe": {
+   "F": 1,
+   "M": 0.35
+  },
+  "risk": {
+   "diabete": 1.6,
+   "obesite": 1.5,
+   "thyroide": 1.6,
+   "grossesse": 2,
+   "sedentaire": 1
+  },
+  "note": "Valeur surpoids retirée ensuite"
+ },
+ "parkinson": {
+  "s": {
+   "tremblement": 0.6,
+   "lenteur": 0.8,
+   "equilibre": 0.35,
+   "memoire": 0.15,
+   "progress": 0.7,
+   "debut": 0.03,
+   "duree10": 0.6,
+   "fatigue": 0.4,
+   "humeur": 0.3,
+   "anxiete": 0.25,
+   "insomnie": 0.3,
+   "constip": 0.35,
+   "voixrauque": 0.15,
+   "vertigedebout": 0.2,
+   "douleurarticul": 0.25,
+   "douleurdos": 0.25,
+   "crampes": 0.15,
+   "odorat": 0.35,
+   "parole": 0.2,
+   "avaler": 0.05,
+   "fievre": 0.02,
+   "tete": 0.1,
+   "faiblessecote": 0.05,
+   "visagetombe": 0.02,
+   "fourmill": 0.1,
+   "hypotens": 0.05,
+   "sommeiltrop": 0.15,
+   "concentr": 0.15,
+   "amaigri": 0.12,
+   "incont": 0.1,
+   "pipinuit": 0.25,
+   "medocnew": 0.1,
+   "cheveux": 0.01,
+   "appetit": 0.12,
+   "surdite": 0.02,
+   "vuedouble": 0.02,
+   "epuisement": 0.15,
+   "stress": 0.2
+  },
+  "a": "Continue à bouger : marche, étirements et activité physique ralentissent la gêne. Parle-en à ton entourage pour être aidé.",
+  "m": "Prends rendez-vous avec ton médecin pour une orientation vers un neurologue. Si tu tombes souvent ou si tu as du mal à avaler, ne tarde pas.",
+  "src": "HAS ; NICE CKS Parkinson's disease ; Ameli ; France Parkinson ; Orphanet",
+  "age": [
+   [
+    0,
+    40,
+    0.02
+   ],
+   [
+    40,
+    50,
+    0.3
+   ],
+   [
+    50,
+    60,
+    1.3
+   ],
+   [
+    60,
+    70,
+    4
+   ],
+   [
+    70,
+    120,
+    6
+   ]
+  ],
+  "sexe": {
+   "F": 0.7,
+   "M": 1.3
+  },
+  "risk": {
+   "fumeur": 0.7,
+   "depression_atcd": 1.3
+  },
+  "note": "Fumeur: effet protecteur statistique"
+ },
+ "neuropathie": {
+  "s": {
+   "fourmill": 0.97,
+   "douleurarticul": 0.1,
+   "nuit": 0.4,
+   "progress": 0.85,
+   "debut": 0.05,
+   "duree10": 0.8,
+   "crampes": 0.4,
+   "equilibre": 0.3,
+   "faiblessecote": 0.12,
+   "soif": 0.25,
+   "diabeteconnu": 0.35,
+   "alcool": 0.25,
+   "amaigri": 0.12,
+   "fatigue": 0.4,
+   "claudication": 0.08,
+   "oedemejambes": 0.08,
+   "fievre": 0.03,
+   "tete": 0.1,
+   "vertigedebout": 0.15,
+   "constip": 0.2,
+   "diarrhee": 0.08,
+   "impotence": 0.02,
+   "medocnew": 0.15,
+   "immuno": 0.05,
+   "fourmillmain": 0.15,
+   "douleurdos": 0.2,
+   "dosjambe": 0.08,
+   "pipijet": 0.08,
+   "incont": 0.08,
+   "parole": 0.02,
+   "visagetombe": 0.02,
+   "vuedouble": 0.03,
+   "tremblement": 0.08,
+   "lenteur": 0.06,
+   "douleurcou": 0.05,
+   "hypotens": 0.04,
+   "prisepoids": 0.1,
+   "frilosite": 0.1,
+   "insomnie": 0.35,
+   "anxiete": 0.15,
+   "humeur": 0.15,
+   "tique": 0.02,
+   "sedentaire": 0.3
+  },
+  "a": "Regarde tes pieds chaque jour pour voir une plaie, porte des chaussures confortables et évite l'alcool. Marche un peu tous les jours.",
+  "m": "Consulte ton médecin : une prise de sang et un examen des nerfs sont utiles pour chercher la cause. Plus vite si tu as une plaie au pied ou si la faiblesse augmente.",
+  "src": "HAS ; NICE CKS Peripheral neuropathy ; Ameli ; Société française de neurologie",
+  "age": [
+   [
+    0,
+    20,
+    0.08
+   ],
+   [
+    20,
+    40,
+    0.4
+   ],
+   [
+    40,
+    60,
+    1.2
+   ],
+   [
+    60,
+    75,
+    2
+   ],
+   [
+    75,
+    120,
+    2.5
+   ]
+  ],
+  "risk": {
+   "diabete": 4,
+   "alcool": 3,
+   "obesite": 1.3,
+   "cholesterol": 1.2,
+   "thyroide": 1.3
+  },
+  "note": "Cause principale: diabète et alcool"
+ },
+ "paralysiefac": {
+  "s": {
+   "visagetombe": 0.97,
+   "debut": 0.7,
+   "oreille": 0.4,
+   "surdite": 0.1,
+   "acouphene": 0.1,
+   "yeuxlarmes": 0.5,
+   "yeuxsecs": 0.25,
+   "nevralgie": 0.04,
+   "fourmill": 0.25,
+   "tete": 0.3,
+   "faiblessecote": 0.08,
+   "parole": 0.15,
+   "avaler": 0.05,
+   "odorat": 0.03,
+   "fievre": 0.1,
+   "vertige": 0.06,
+   "vesicules": 0.05,
+   "vesiculesbande": 0.03,
+   "tique": 0.05,
+   "erytheme": 0.03,
+   "nuque": 0.02,
+   "confus": 0.01,
+   "perteconn": 0.01,
+   "convulsion": 0.01,
+   "equilibre": 0.03,
+   "vuedouble": 0.03,
+   "nez": 0.25,
+   "gorge": 0.1,
+   "gonflevisage": 0.03,
+   "choccrane": 0.03,
+   "diabeteconnu": 0.1,
+   "stress": 0.25,
+   "froidext": 0.2,
+   "grossesse": 0.03,
+   "douleurcou": 0.1,
+   "progress": 0.15,
+   "duree10": 0.1,
+   "voyage": 0.03,
+   "hta180": 0.02,
+   "palpit": 0.03,
+   "douleurthor": 0.01,
+   "contact": 0.2
+  },
+  "a": "Protège l'œil du côté touché : lunettes en journée, larmes artificielles et fermer la paupière la nuit. Ne perds pas de temps pour consulter.",
+  "m": "Va aux urgences ou chez ton médecin dans la journée : un traitement donné tôt aide. Si le bras ou la jambe est faible ou si tu parles mal, appelle le 15 (c'est peut-être un AVC).",
+  "src": "HAS ; NICE CKS Bell's palsy ; Ameli ; Société française de neurologie ; Société française d'ORL",
+  "age": [
+   [
+    0,
+    10,
+    0.15
+   ],
+   [
+    10,
+    20,
+    0.6
+   ],
+   [
+    20,
+    60,
+    1.2
+   ],
+   [
+    60,
+    120,
+    1
+   ]
+  ],
+  "risk": {
+   "diabete": 1.8,
+   "grossesse": 2.5,
+   "hta": 1.1
+  },
+  "note": "Distinguer de l'AVC: faiblesse bras/jambe et trouble de la parole doivent rester bas"
+ },
+ "cephmedoc": {
+  "s": {
+   "tete": 0.99,
+   "tetecasque": 0.6,
+   "tetecote": 0.2,
+   "tetepulsat": 0.25,
+   "nausee": 0.35,
+   "vomis": 0.1,
+   "lumiere": 0.3,
+   "aura": 0.04,
+   "fievre": 0.02,
+   "progress": 0.5,
+   "debut": 0.05,
+   "duree10": 0.8,
+   "recidive": 0.7,
+   "medocnew": 0.15,
+   "nuit": 0.15,
+   "fatigue": 0.35,
+   "insomnie": 0.35,
+   "anxiete": 0.3,
+   "humeur": 0.25,
+   "stress": 0.3,
+   "sommeilcourt": 0.3,
+   "concentr": 0.25,
+   "nuque": 0.01,
+   "tetecoup": 0.01,
+   "tetegrappe": 0.01,
+   "faiblessecote": 0.01,
+   "visagetombe": 0.01,
+   "parole": 0.01,
+   "vertige": 0.12,
+   "confus": 0.01,
+   "perteconn": 0.01,
+   "convulsion": 0.01,
+   "choccrane": 0.02,
+   "purpura": 0.01,
+   "nez": 0.08,
+   "visage": 0.05,
+   "gorge": 0.03,
+   "toux": 0.05,
+   "contact": 0.05,
+   "alcool": 0.12,
+   "hta140": 0.15,
+   "vuedouble": 0.01,
+   "douleurcou": 0.3,
+   "nevralgie": 0.01,
+   "constip": 0.1,
+   "reflux": 0.12,
+   "douleurarticul": 0.25
+  },
+  "a": "Note les jours où tu prends des médicaments contre la douleur de tête. Ne les arrête pas d'un coup sans l'avis de ton médecin ; essaie de les espacer.",
+  "m": "Parle-en à ton médecin : arrêter la cause demande un accompagnement. Si la douleur est soudaine et violente ou avec fièvre et nuque raide, appelle le 15.",
+  "src": "HAS (Migraine : diagnostic et prise en charge) ; NICE CKS Headaches ; Ameli ; Société française d'étude des migraines et céphalées ; Vidal",
+  "age": [
+   [
+    0,
+    15,
+    0.1
+   ],
+   [
+    15,
+    30,
+    0.8
+   ],
+   [
+    30,
+    60,
+    1.5
+   ],
+   [
+    60,
+    120,
+    0.9
+   ]
+  ],
+  "sexe": {
+   "F": 1,
+   "M": 0.35
+  },
+  "risk": {
+   "migraine_atcd": 4,
+   "fam_migraine": 1.5,
+   "depression_atcd": 1.5,
+   "sedentaire": 1.1
+  },
+  "note": "Cause: usage d'antalgiques plus de 10-15 jours/mois; medocnew bas car usage ancien"
+ },
+ "sep": {
+  "s": {
+   "fourmill": 0.75,
+   "vuedouble": 0.25,
+   "visionbaisse": 0.3,
+   "oeildouleur": 0.2,
+   "equilibre": 0.4,
+   "fatigue": 0.6,
+   "faiblessecote": 0.35,
+   "vertige": 0.25,
+   "lenteur": 0.1,
+   "tremblement": 0.08,
+   "parole": 0.1,
+   "visagetombe": 0.04,
+   "pipifreq": 0.25,
+   "incont": 0.25,
+   "retention": 0.04,
+   "constip": 0.3,
+   "humeur": 0.3,
+   "anxiete": 0.2,
+   "memoire": 0.2,
+   "concentr": 0.3,
+   "nevralgie": 0.08,
+   "chaleurmal": 0.2,
+   "progress": 0.5,
+   "debut": 0.1,
+   "duree10": 0.5,
+   "recidive": 0.4,
+   "fievre": 0.03,
+   "tete": 0.2,
+   "nuque": 0.02,
+   "douleurdos": 0.2,
+   "douleurcou": 0.1,
+   "crampes": 0.25,
+   "amaigri": 0.05,
+   "sueursnuit": 0.04,
+   "contact": 0.05,
+   "tique": 0.01,
+   "insomnie": 0.3,
+   "sommeiltrop": 0.1,
+   "surdite": 0.03,
+   "acouphene": 0.05,
+   "vertigepos": 0.05,
+   "perteconn": 0.02,
+   "convulsion": 0.02,
+   "hta180": 0.01,
+   "douleurthor": 0.02,
+   "avaler": 0.08,
+   "stress": 0.3,
+   "gonflevisage": 0.01
+  },
+  "a": "Ménage-toi, dors bien et évite la grosse chaleur qui peut aggraver les signes. Note quand les troubles apparaissent et combien de temps ils durent.",
+  "m": "Prends rendez-vous avec ton médecin pour être adressé à un neurologue. Si tu vois mal d'un coup ou si un membre devient faible, consulte dans la journée.",
+  "src": "HAS ; NICE CKS Multiple sclerosis ; Ameli ; Société française de neurologie ; Orphanet ; Ligue française contre la sclérose en plaques",
+  "age": [
+   [
+    0,
+    15,
+    0.05
+   ],
+   [
+    15,
+    20,
+    0.5
+   ],
+   [
+    20,
+    45,
+    3.5
+   ],
+   [
+    45,
+    55,
+    1.5
+   ],
+   [
+    55,
+    120,
+    0.25
+   ]
+  ],
+  "sexe": {
+   "F": 1,
+   "M": 0.45
+  },
+  "risk": {
+   "fumeur": 1.4,
+   "thyroide": 1.2,
+   "obesite": 1.2
+  },
+  "note": "Début le plus fréquent 20-40 ans, femmes ~2-3x; tableau très variable"
+ }
+}

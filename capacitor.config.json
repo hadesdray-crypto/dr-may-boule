@@ -1,0 +1,17 @@
+{
+  "appId": "fr.drmayboule.app",
+  "appName": "Dr May-Boule",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  },
+  "plugins": {
+    "CapacitorHttp": { "enabled": true },
+    "SplashScreen": {
+      "launchShowDuration": 1500,
+      "launchAutoHide": true,
+      "backgroundColor": "#070b16",
+      "showSpinner": false
+    }
+  }
+}

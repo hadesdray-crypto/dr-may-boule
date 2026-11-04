@@ -1,0 +1,754 @@
+{
+ "cystite": {
+  "s": {
+   "pipi": 0.9,
+   "pipifreq": 0.85,
+   "pipitrouble": 0.5,
+   "pipisang": 0.2,
+   "ventrebas": 0.45,
+   "ventre": 0.5,
+   "fievre": 0.07,
+   "fievre39": 0.05,
+   "frissons": 0.04,
+   "douleurflanc": 0.05,
+   "nausee": 0.06,
+   "vomis": 0.1,
+   "debut": 0.45,
+   "progress": 0.4,
+   "recidive": 0.5,
+   "ecoulement": 0.04,
+   "pertes": 0.08,
+   "testicule": 0.01,
+   "retention": 0.03,
+   "pipijet": 0.08,
+   "rapportrisque": 0.25,
+   "douleurdos": 0.1,
+   "dosbas": 0.4,
+   "fatigue": 0.2,
+   "tachy": 0.03,
+   "confus": 0.02,
+   "diabeteconnu": 0.08,
+   "pipinuit": 0.3,
+   "incont": 0.1,
+   "toux": 0.08,
+   "gorge": 0.06,
+   "diarrhee": 0.05,
+   "demangintime": 0.15
+  },
+  "a": "Bois beaucoup d'eau et ne te retiens pas d'uriner. Une bouillotte sur le bas du ventre peut soulager.",
+  "m": "Vois un médecin ou un pharmacien dans les 24 à 48 heures pour confirmer la piste. Si fièvre, mal au dos d'un côté ou vomissements, consulte vite.",
+  "src": "HAS ; NICE CKS ; Ameli ; SPILF ; Vidal",
+  "age": [
+   [
+    0,
+    2,
+    0.3
+   ],
+   [
+    2,
+    12,
+    0.4
+   ],
+   [
+    12,
+    50,
+    1.3
+   ],
+   [
+    50,
+    120,
+    1.0
+   ]
+  ],
+  "sexe": {
+   "F": 1.0,
+   "M": 0.08
+  },
+  "risk": {
+   "diabete": 1.5,
+   "grossesse": 1.5,
+   "immunodep": 1.3
+  },
+  "note": "Surtout la femme ; chez l'homme, plutôt prostatite."
+ },
+ "colique_rein": {
+  "s": {
+   "douleurflanc": 0.95,
+   "flancaine": 0.65,
+   "debut": 0.8,
+   "pipisang": 0.5,
+   "nausee": 0.6,
+   "vomis": 0.4,
+   "fievre": 0.07,
+   "fievre39": 0.05,
+   "frissons": 0.05,
+   "pipi": 0.15,
+   "pipifreq": 0.25,
+   "pipitrouble": 0.1,
+   "douleurdos": 0.6,
+   "dosbas": 0.5,
+   "ventre": 0.55,
+   "ventrecrampes": 0.6,
+   "ventredur": 0.03,
+   "fid": 0.1,
+   "ventrebas": 0.25,
+   "testicule": 0.08,
+   "recidive": 0.35,
+   "progress": 0.15,
+   "nuit": 0.4,
+   "aggeffort": 0.05,
+   "sueursfroides": 0.25,
+   "tachy": 0.15,
+   "malaise": 0.1,
+   "diarrhee": 0.05,
+   "toux": 0.03,
+   "gorge": 0.02,
+   "fatigue": 0.3,
+   "rapportrisque": 0.05,
+   "retention": 0.03
+  },
+  "a": "Bois de l'eau sans forcer, reste au chaud et garde la position qui te soulage. Ne mange pas trop en attendant.",
+  "m": "Va aux urgences : la douleur est très forte. Si tu as de la fièvre, des frissons ou si tu n'arrives plus à uriner, c'est encore plus pressé.",
+  "src": "HAS ; NICE CKS ; Association française d'urologie ; Ameli ; Vidal",
+  "age": [
+   [
+    0,
+    15,
+    0.05
+   ],
+   [
+    15,
+    25,
+    0.5
+   ],
+   [
+    25,
+    60,
+    1.4
+   ],
+   [
+    60,
+    120,
+    0.9
+   ]
+  ],
+  "sexe": {
+   "F": 0.6,
+   "M": 1.2
+  },
+  "risk": {
+   "calculs_atcd": 6,
+   "obesite": 1.3,
+   "diabete": 1.2
+  },
+  "note": "Retirer la clé agit=0 si invalide."
+ },
+ "pyelo": {
+  "s": {
+   "fievre": 0.92,
+   "fievre39": 0.6,
+   "frissons": 0.7,
+   "douleurflanc": 0.8,
+   "douleurdos": 0.7,
+   "dosbas": 0.5,
+   "pipi": 0.6,
+   "pipifreq": 0.55,
+   "pipitrouble": 0.45,
+   "pipisang": 0.2,
+   "nausee": 0.5,
+   "vomis": 0.35,
+   "fatigue": 0.7,
+   "courba": 0.3,
+   "debut": 0.5,
+   "progress": 0.4,
+   "ventre": 0.4,
+   "ventrebas": 0.2,
+   "flancaine": 0.2,
+   "tachy": 0.3,
+   "confus": 0.06,
+   "hypotens": 0.05,
+   "malaise": 0.12,
+   "recidive": 0.3,
+   "toux": 0.06,
+   "gorge": 0.04,
+   "nez": 0.04,
+   "diarrhee": 0.08,
+   "tete": 0.25,
+   "appetit": 0.5,
+   "deshydrat": 0.15,
+   "diabeteconnu": 0.12,
+   "immuno": 0.08,
+   "testicule": 0.02,
+   "fid": 0.08
+  },
+  "a": "Bois de l'eau, repose-toi et ne prends pas de nouveaux médicaments sans avis. Prends ta température.",
+  "m": "Consulte un médecin aujourd'hui : une infection du rein doit être soignée vite. Va aux urgences si tu vomis tout, as très mal, es confus ou si tu es enceinte.",
+  "src": "HAS ; SPILF ; NICE CKS ; Ameli ; Vidal",
+  "age": [
+   [
+    0,
+    2,
+    1.0
+   ],
+   [
+    2,
+    12,
+    0.5
+   ],
+   [
+    12,
+    50,
+    1.2
+   ],
+   [
+    50,
+    120,
+    1.0
+   ]
+  ],
+  "sexe": {
+   "F": 1.0,
+   "M": 0.35
+  },
+  "risk": {
+   "diabete": 1.8,
+   "grossesse": 2.5,
+   "immunodep": 1.8,
+   "calculs_atcd": 2.5
+  },
+  "note": "Chez l'homme, souvent associée à un obstacle."
+ },
+ "prostatite": {
+  "s": {
+   "pipi": 0.85,
+   "pipifreq": 0.7,
+   "pipijet": 0.65,
+   "pipinuit": 0.45,
+   "retention": 0.12,
+   "pipitrouble": 0.3,
+   "pipisang": 0.15,
+   "fievre": 0.7,
+   "fievre39": 0.35,
+   "frissons": 0.55,
+   "ventrebas": 0.5,
+   "ventre": 0.45,
+   "dosbas": 0.45,
+   "douleurdos": 0.4,
+   "douleurflanc": 0.1,
+   "ecoulement": 0.2,
+   "testicule": 0.15,
+   "anal": 0.4,
+   "fatigue": 0.5,
+   "courba": 0.3,
+   "debut": 0.55,
+   "progress": 0.4,
+   "recidive": 0.2,
+   "nausee": 0.1,
+   "rapportrisque": 0.25,
+   "tachy": 0.15,
+   "confus": 0.03,
+   "constip": 0.2,
+   "diabeteconnu": 0.1,
+   "toux": 0.04,
+   "gorge": 0.03
+  },
+  "a": "Bois de l'eau et repose-toi. Évite le vélo, l'alcool et les efforts en attendant.",
+  "m": "Consulte un médecin aujourd'hui ou demain. Va aux urgences si tu n'arrives plus du tout à uriner, ou si tu as de la fièvre forte avec frissons.",
+  "src": "HAS ; SPILF ; Association française d'urologie ; NICE CKS ; Ameli",
+  "age": [
+   [
+    0,
+    15,
+    0.01
+   ],
+   [
+    15,
+    30,
+    0.5
+   ],
+   [
+    30,
+    70,
+    1.3
+   ],
+   [
+    70,
+    120,
+    1.0
+   ]
+  ],
+  "sexe": {
+   "F": 0.001,
+   "M": 1.0
+  },
+  "risk": {
+   "diabete": 1.5,
+   "immunodep": 1.5
+  }
+ },
+ "epididymite": {
+  "s": {
+   "testicule": 0.97,
+   "testicbrutal": 0.2,
+   "fievre": 0.4,
+   "fievre39": 0.1,
+   "frissons": 0.2,
+   "pipi": 0.5,
+   "ecoulement": 0.35,
+   "pipifreq": 0.3,
+   "pipitrouble": 0.15,
+   "rapportrisque": 0.4,
+   "ventrebas": 0.2,
+   "douleurflanc": 0.04,
+   "nausee": 0.1,
+   "vomis": 0.04,
+   "debut": 0.3,
+   "progress": 0.7,
+   "fatigue": 0.25,
+   "ulcerationgen": 0.05,
+   "demangintime": 0.15,
+   "ganglionsaut": 0.1,
+   "recidive": 0.1,
+   "pipijet": 0.15,
+   "tachy": 0.07,
+   "toux": 0.03,
+   "gorge": 0.02
+  },
+  "a": "Reste au repos, soutiens le testicule avec un slip bien ajusté et mets du froid enveloppé dans un linge. Évite les rapports en attendant.",
+  "m": "Consulte un médecin dans la journée : il faut éliminer une torsion. Si la douleur est arrivée d'un coup et très forte, va aux urgences.",
+  "src": "HAS ; NICE CKS ; Association française d'urologie ; Santé publique France ; Ameli",
+  "age": [
+   [
+    0,
+    12,
+    0.2
+   ],
+   [
+    12,
+    18,
+    0.5
+   ],
+   [
+    18,
+    40,
+    1.4
+   ],
+   [
+    40,
+    120,
+    0.9
+   ]
+  ],
+  "sexe": {
+   "F": 0.001,
+   "M": 1.0
+  },
+  "risk": {
+   "immunodep": 1.3
+  }
+ },
+ "torsion": {
+  "s": {
+   "testicule": 0.99,
+   "testicbrutal": 0.9,
+   "debut": 0.9,
+   "nausee": 0.7,
+   "vomis": 0.5,
+   "ventrebas": 0.3,
+   "ventre": 0.35,
+   "fievre": 0.1,
+   "fievre39": 0.05,
+   "pipi": 0.05,
+   "ecoulement": 0.02,
+   "rapportrisque": 0.1,
+   "progress": 0.05,
+   "pipifreq": 0.04,
+   "pipitrouble": 0.03,
+   "pipisang": 0.02,
+   "nuit": 0.45,
+   "douleurflanc": 0.04,
+   "ulcerationgen": 0.02,
+   "recidive": 0.2,
+   "choc": 0.1,
+   "effort": 0.15,
+   "sueursfroides": 0.2,
+   "tachy": 0.15,
+   "malaise": 0.1,
+   "toux": 0.02,
+   "gorge": 0.02,
+   "diarrhee": 0.03,
+   "ganglionsaut": 0.03
+  },
+  "a": "Ne mange et ne bois rien en attendant, reste allongé et ne touche pas le testicule. Ne prends pas de médicament sans avis.",
+  "m": "Appelle le 15 (ou le 112) tout de suite ou va aux urgences : il faut opérer en quelques heures pour sauver le testicule.",
+  "src": "Association française d'urologie ; HAS ; NICE CKS ; Merck Manual",
+  "age": [
+   [
+    0,
+    1,
+    3.0
+   ],
+   [
+    1,
+    10,
+    0.6
+   ],
+   [
+    10,
+    25,
+    3.0
+   ],
+   [
+    25,
+    40,
+    0.4
+   ],
+   [
+    40,
+    120,
+    0.1
+   ]
+  ],
+  "sexe": {
+   "F": 0.001,
+   "M": 1.0
+  },
+  "note": "Pic à l'adolescence ; la douleur peut descendre dans le ventre."
+ },
+ "istbact": {
+  "s": {
+   "rapportrisque": 0.8,
+   "ecoulement": 0.65,
+   "pipi": 0.55,
+   "demangintime": 0.3,
+   "testicule": 0.12,
+   "pertes": 0.25,
+   "pertesodeur": 0.1,
+   "douleurpelv": 0.3,
+   "ventrebas": 0.25,
+   "saignementhors": 0.2,
+   "ulcerationgen": 0.05,
+   "fievre": 0.1,
+   "fievre39": 0.02,
+   "frissons": 0.04,
+   "ganglionsaut": 0.1,
+   "anal": 0.15,
+   "gorge": 0.08,
+   "pipifreq": 0.2,
+   "pipitrouble": 0.1,
+   "progress": 0.6,
+   "debut": 0.2,
+   "recidive": 0.15,
+   "fatigue": 0.12,
+   "contact": 0.08,
+   "dosbas": 0.1,
+   "toux": 0.04,
+   "eruption": 0.05,
+   "boutons": 0.03,
+   "douleurdos": 0.08,
+   "nausee": 0.06,
+   "pipisang": 0.05
+  },
+  "a": "Évite tout rapport sexuel tant que tu n'as pas vu un médecin, et prévient ton ou tes partenaires. Ne prends pas d'anciens médicaments.",
+  "m": "Consulte un médecin, un centre de santé sexuelle ou un CeGIDD (gratuit) dans les jours qui viennent pour un test et un traitement. Les infections non soignées peuvent rendre stérile.",
+  "src": "HAS ; Santé publique France ; OMS ; CNR IST ; Ameli",
+  "age": [
+   [
+    0,
+    15,
+    0.02
+   ],
+   [
+    15,
+    25,
+    2.5
+   ],
+   [
+    25,
+    40,
+    1.3
+   ],
+   [
+    40,
+    60,
+    0.4
+   ],
+   [
+    60,
+    120,
+    0.1
+   ]
+  ],
+  "risk": {
+   "immunodep": 1.2
+  },
+  "note": "Souvent sans symptôme ; fréquences cliniques approximatives."
+ },
+ "herpesgen": {
+  "s": {
+   "ulcerationgen": 0.9,
+   "vesicules": 0.7,
+   "pipi": 0.4,
+   "demangintime": 0.7,
+   "rapportrisque": 0.55,
+   "fievre": 0.25,
+   "fievre39": 0.05,
+   "courba": 0.2,
+   "fatigue": 0.3,
+   "tete": 0.2,
+   "ganglionsaut": 0.4,
+   "ecoulement": 0.15,
+   "recidive": 0.5,
+   "debut": 0.3,
+   "progress": 0.45,
+   "douleurpelv": 0.1,
+   "pipijet": 0.05,
+   "retention": 0.04,
+   "testicule": 0.02,
+   "eruption": 0.2,
+   "boutons": 0.15,
+   "anal": 0.15,
+   "frissons": 0.1,
+   "pertes": 0.1,
+   "toux": 0.03,
+   "gorge": 0.04,
+   "immuno": 0.06,
+   "stress": 0.35,
+   "aphtes": 0.05
+  },
+  "a": "Garde la zone propre et sèche, évite de gratter et les rapports tant qu'il y a des lésions. Lave-toi les mains après chaque contact.",
+  "m": "Consulte un médecin dans les 2 à 3 jours : un traitement existe, surtout au début. Va vite voir si tu es enceinte ou si tu n'arrives plus à uriner.",
+  "src": "HAS ; Santé publique France ; NICE CKS ; OMS ; Vidal",
+  "age": [
+   [
+    0,
+    15,
+    0.05
+   ],
+   [
+    15,
+    50,
+    1.4
+   ],
+   [
+    50,
+    120,
+    0.7
+   ]
+  ],
+  "risk": {
+   "immunodep": 1.8,
+   "grossesse": 1.3
+  },
+  "inc": [
+   2,
+   12
+  ]
+ },
+ "balanite": {
+  "s": {
+   "demangintime": 0.9,
+   "ulcerationgen": 0.35,
+   "eruption": 0.45,
+   "ecoulement": 0.2,
+   "pipi": 0.3,
+   "rapportrisque": 0.2,
+   "fievre": 0.03,
+   "fievre39": 0.01,
+   "testicule": 0.04,
+   "pipijet": 0.08,
+   "diabeteconnu": 0.2,
+   "soif": 0.1,
+   "progress": 0.6,
+   "debut": 0.15,
+   "recidive": 0.4,
+   "ganglionsaut": 0.08,
+   "vesicules": 0.05,
+   "fatigue": 0.05,
+   "ventre": 0.04,
+   "frissons": 0.01,
+   "douleurflanc": 0.01,
+   "pipifreq": 0.08,
+   "pertes": 0.1,
+   "plaquessec": 0.1,
+   "mycoseplis": 0.2
+  },
+  "a": "Lave doucement avec de l'eau tiède, sèche bien, évite savons parfumés et vêtements serrés. Tire délicatement la peau pour nettoyer.",
+  "m": "Consulte un médecin ou un pharmacien dans la semaine. Consulte plus vite si le gland gonfle, si tu as de la fièvre ou si ça revient souvent (surtout si tu as du diabète).",
+  "src": "NICE CKS ; HAS ; Ameli ; Vidal ; Association française d'urologie",
+  "age": [
+   [
+    0,
+    2,
+    1.0
+   ],
+   [
+    2,
+    12,
+    1.3
+   ],
+   [
+    12,
+    50,
+    0.8
+   ],
+   [
+    50,
+    120,
+    1.2
+   ]
+  ],
+  "sexe": {
+   "F": 0.05,
+   "M": 1.0
+  },
+  "risk": {
+   "diabete": 3.0,
+   "obesite": 1.5,
+   "immunodep": 1.5
+  },
+  "note": "Chez la femme on parlerait plutôt de mycose vulvaire (autre fiche)."
+ },
+ "retenturine": {
+  "s": {
+   "retention": 0.97,
+   "ventrebas": 0.7,
+   "ventre": 0.7,
+   "pipijet": 0.7,
+   "pipinuit": 0.55,
+   "pipifreq": 0.35,
+   "pipi": 0.2,
+   "pipitrouble": 0.1,
+   "pipisang": 0.1,
+   "incont": 0.25,
+   "confus": 0.15,
+   "fievre": 0.12,
+   "fievre39": 0.04,
+   "nausee": 0.25,
+   "vomis": 0.1,
+   "constip": 0.35,
+   "debut": 0.5,
+   "progress": 0.4,
+   "tachy": 0.15,
+   "hta140": 0.3,
+   "sueursfroides": 0.1,
+   "douleurflanc": 0.1,
+   "douleurdos": 0.15,
+   "medocnew": 0.25,
+   "anal": 0.1,
+   "testicule": 0.03,
+   "ventregonfle": 0.15,
+   "ventredur": 0.03,
+   "diarrhee": 0.02
+  },
+  "a": "Ne force pas pour uriner, ne bois pas davantage et reste calme. Un bain tiède peut aider un peu en attendant.",
+  "m": "Va aux urgences maintenant : il faut vider la vessie avec une sonde. Appelle le 15 si tu as de la fièvre, es confus ou as très mal.",
+  "src": "Association française d'urologie ; HAS ; NICE CKS ; Merck Manual",
+  "age": [
+   [
+    0,
+    40,
+    0.1
+   ],
+   [
+    40,
+    60,
+    0.8
+   ],
+   [
+    60,
+    75,
+    2.0
+   ],
+   [
+    75,
+    120,
+    3.0
+   ]
+  ],
+  "sexe": {
+   "F": 0.1,
+   "M": 1.0
+  },
+  "risk": {
+   "diabete": 1.5,
+   "hta": 1.0
+  },
+  "note": "Surtout l'homme âgé (prostate), parfois médicaments ou constipation."
+ },
+ "incontinence": {
+  "s": {
+   "incont": 0.97,
+   "pipifreq": 0.5,
+   "pipinuit": 0.45,
+   "pipijet": 0.2,
+   "pipi": 0.1,
+   "pipitrouble": 0.05,
+   "pipisang": 0.03,
+   "retention": 0.02,
+   "aggeffort": 0.4,
+   "toux": 0.15,
+   "effort": 0.35,
+   "ventrebas": 0.07,
+   "ventre": 0.07,
+   "fievre": 0.02,
+   "fievre39": 0.01,
+   "douleurflanc": 0.01,
+   "testicule": 0.01,
+   "progress": 0.8,
+   "debut": 0.03,
+   "duree10": 0.8,
+   "recidive": 0.3,
+   "constip": 0.2,
+   "diabeteconnu": 0.15,
+   "soif": 0.1,
+   "fatigue": 0.1,
+   "medocnew": 0.1,
+   "sommeilcourt": 0.1,
+   "ecoulement": 0.03,
+   "demangintime": 0.08,
+   "faiblessecote": 0.03,
+   "memoire": 0.1,
+   "nuit": 0.35
+  },
+  "a": "Va aux toilettes à heures régulières, bois normalement (pas moins) et évite excitants comme le café. Des exercices du plancher pelvien aident souvent.",
+  "m": "Parles-en à ton médecin dans les semaines qui viennent : il existe de vraies solutions. Consulte plus vite si tu as de la fièvre, du sang dans le pipi ou une faiblesse dans les jambes.",
+  "src": "HAS ; NICE CKS ; Association française d'urologie ; Ameli",
+  "age": [
+   [
+    0,
+    5,
+    0.3
+   ],
+   [
+    5,
+    30,
+    0.3
+   ],
+   [
+    30,
+    50,
+    1.0
+   ],
+   [
+    50,
+    70,
+    2.0
+   ],
+   [
+    70,
+    120,
+    3.0
+   ]
+  ],
+  "sexe": {
+   "F": 1.5,
+   "M": 0.7
+  },
+  "risk": {
+   "obesite": 2.0,
+   "diabete": 1.5,
+   "grossesse": 1.5
+  }
+ }
+}

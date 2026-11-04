@@ -1,0 +1,142 @@
+[
+ {
+  "id": "rhume",
+  "n": "Rhume",
+  "c": "CA00",
+  "fam": "infectieux-orl",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.2,
+  "traumato": false
+ },
+ {
+  "id": "grippe",
+  "n": "Grippe",
+  "c": "1E32",
+  "fam": "infectieux-orl",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.07,
+  "traumato": false
+ },
+ {
+  "id": "covid",
+  "n": "Covid-19",
+  "c": "RA01",
+  "fam": "infectieux-orl",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.05,
+  "traumato": false
+ },
+ {
+  "id": "angv",
+  "n": "Angine virale",
+  "c": "CA02",
+  "fam": "infectieux-orl",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.08,
+  "traumato": false
+ },
+ {
+  "id": "angs",
+  "n": "Angine à streptocoque",
+  "c": "1B51",
+  "fam": "infectieux-orl",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.04,
+  "traumato": false
+ },
+ {
+  "id": "otite",
+  "n": "Otite moyenne aiguë",
+  "c": "AB00",
+  "fam": "infectieux-orl",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.06,
+  "traumato": false
+ },
+ {
+  "id": "sinus",
+  "n": "Sinusite",
+  "c": "CA01",
+  "fam": "infectieux-orl",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.04,
+  "traumato": false
+ },
+ {
+  "id": "rhinite",
+  "n": "Rhinite allergique",
+  "c": "CA08.0",
+  "fam": "infectieux-orl",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.05,
+  "traumato": false
+ },
+ {
+  "id": "laryngite",
+  "n": "Laryngite (voix rauque)",
+  "c": "",
+  "fam": "infectieux-orl",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.015,
+  "traumato": false
+ },
+ {
+  "id": "oteext",
+  "n": "Otite externe (oreille de nageur)",
+  "c": "",
+  "fam": "infectieux-orl",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.012,
+  "traumato": false
+ },
+ {
+  "id": "bouchon",
+  "n": "Bouchon de cérumen",
+  "c": "",
+  "fam": "infectieux-orl",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "epistaxis",
+  "n": "Saignement de nez",
+  "c": "",
+  "fam": "infectieux-orl",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "abcesdent",
+  "n": "Abcès dentaire",
+  "c": "",
+  "fam": "infectieux-orl",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.02,
+  "traumato": false
+ },
+ {
+  "id": "dentaire",
+  "n": "Carie ou rage de dent",
+  "c": "",
+  "fam": "infectieux-orl",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.03,
+  "traumato": false
+ }
+]

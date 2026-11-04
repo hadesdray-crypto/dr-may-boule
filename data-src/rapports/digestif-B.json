@@ -1,0 +1,687 @@
+[
+ {
+  "id": "occlusion",
+  "nom": "Occlusion intestinale",
+  "cas": 4,
+  "top1": 3,
+  "top3": 3,
+  "prisPar": {
+   "constipation": 1
+  },
+  "echecs": [
+   {
+    "age": 58,
+    "sexe": "M",
+    "mois": 5,
+    "fact": [],
+    "oui": [
+     "ventre",
+     "ventrecrampes",
+     "ventregonfle",
+     "nausee",
+     "constip",
+     "amaigri"
+    ],
+    "classementObtenu": [
+     "constipation 81%",
+     "colopathie 13%",
+     "diverticulite 2%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "vomis (P=0.85)",
+     "arretgaz (P=0.75)",
+     "appetit (P=0.8)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "peritonite",
+  "nom": "Péritonite",
+  "cas": 4,
+  "top1": 0,
+  "top3": 1,
+  "prisPar": {
+   "appendicite": 2,
+   "cholecystite": 1,
+   "reflux": 1
+  },
+  "echecs": [
+   {
+    "age": 30,
+    "sexe": "M",
+    "mois": 6,
+    "fact": [],
+    "oui": [
+     "ventre",
+     "ventredur",
+     "fid",
+     "fievre",
+     "fievre39",
+     "nausee",
+     "vomis",
+     "debut"
+    ],
+    "classementObtenu": [
+     "appendicite 81%",
+     "peritonite 13%",
+     "cholecystite 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "ventregonfle (P=0.6)",
+     "tachy (P=0.7)",
+     "frissons (P=0.6)",
+     "appetit (P=0.9)",
+     "fatigue (P=0.8)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "fid"
+    ]
+   },
+   {
+    "age": 65,
+    "sexe": "F",
+    "mois": 11,
+    "fact": [],
+    "oui": [
+     "ventre",
+     "ventredur",
+     "fievre",
+     "nausee",
+     "vomis",
+     "constip"
+    ],
+    "classementObtenu": [
+     "cholecystite 56%",
+     "appendicite 10%",
+     "pancreatite 8%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "debut (P=0.6)",
+     "ventregonfle (P=0.6)",
+     "tachy (P=0.7)",
+     "frissons (P=0.6)",
+     "appetit (P=0.9)",
+     "fatigue (P=0.8)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 50,
+    "sexe": "M",
+    "mois": 2,
+    "fact": [
+     "reflux_atcd"
+    ],
+    "oui": [
+     "ventre",
+     "ventredur",
+     "debut",
+     "ventrehaut",
+     "sueursfroides",
+     "reflux"
+    ],
+    "classementObtenu": [
+     "reflux 35%",
+     "gastrite 16%",
+     "pancreatite 12%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "reflux (P dans ton profil: 0.10)"
+    ],
+    "signesAttendusMaisAbsents": [
+     "fievre (P=0.8)",
+     "nausee (P=0.8)",
+     "vomis (P=0.6)",
+     "ventregonfle (P=0.6)",
+     "tachy (P=0.7)",
+     "frissons (P=0.6)",
+     "appetit (P=0.9)",
+     "fatigue (P=0.8)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "reflux"
+    ]
+   },
+   {
+    "age": 20,
+    "sexe": "F",
+    "mois": 9,
+    "fact": [],
+    "oui": [
+     "ventre",
+     "fid",
+     "fievre",
+     "nausee",
+     "appetit",
+     "progress"
+    ],
+    "classementObtenu": [
+     "appendicite 90%",
+     "intoxalim 3%",
+     "gastro 2%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "ventredur (P=0.75)",
+     "vomis (P=0.6)",
+     "debut (P=0.6)",
+     "ventregonfle (P=0.6)",
+     "tachy (P=0.7)",
+     "frissons (P=0.6)",
+     "fatigue (P=0.8)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "fid"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hemorroides",
+  "nom": "Hémorroïdes",
+  "cas": 4,
+  "top1": 2,
+  "top3": 4,
+  "prisPar": {
+   "fissure": 2
+  },
+  "echecs": [
+   {
+    "age": 40,
+    "sexe": "M",
+    "mois": 5,
+    "fact": [],
+    "oui": [
+     "anal",
+     "sellesang",
+     "constip"
+    ],
+    "classementObtenu": [
+     "fissure 50%",
+     "hemorroides 49%",
+     "constipation 1%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 28,
+    "sexe": "F",
+    "mois": 2,
+    "fact": [],
+    "oui": [
+     "anal",
+     "constip"
+    ],
+    "classementObtenu": [
+     "fissure 43%",
+     "hemorroides 31%",
+     "constipation 17%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "sellesang (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "fissure",
+  "nom": "Fissure anale",
+  "cas": 4,
+  "top1": 0,
+  "top3": 4,
+  "prisPar": {
+   "hemorroides": 4
+  },
+  "echecs": [
+   {
+    "age": 34,
+    "sexe": "F",
+    "mois": 3,
+    "fact": [],
+    "oui": [
+     "anal",
+     "sellesang",
+     "constip",
+     "duree10"
+    ],
+    "classementObtenu": [
+     "hemorroides 59%",
+     "fissure 40%",
+     "constipation 2%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 45,
+    "sexe": "M",
+    "mois": 6,
+    "fact": [
+     "sedentaire"
+    ],
+    "oui": [
+     "anal",
+     "sellesang",
+     "constip",
+     "duree10"
+    ],
+    "classementObtenu": [
+     "hemorroides 66%",
+     "fissure 33%",
+     "constipation 1%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 29,
+    "sexe": "F",
+    "mois": 10,
+    "fact": [
+     "grossesse"
+    ],
+    "oui": [
+     "anal",
+     "sellesang",
+     "constip",
+     "enceinte",
+     "grossesse"
+    ],
+    "classementObtenu": [
+     "hemorroides 96%",
+     "fissure 2%",
+     "anemiefer 1%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "enceinte (P dans ton profil: 0.03, absent => bruit de fond)",
+     "grossesse (P dans ton profil: 0.02, absent => bruit de fond)"
+    ],
+    "signesAttendusMaisAbsents": [],
+    "signesDuGagnantQuiLeFavorisent": [
+     "enceinte",
+     "grossesse"
+    ]
+   },
+   {
+    "age": 52,
+    "sexe": "M",
+    "mois": 9,
+    "fact": [],
+    "oui": [
+     "anal",
+     "sellesang",
+     "duree10",
+     "recidive"
+    ],
+    "classementObtenu": [
+     "hemorroides 81%",
+     "fissure 17%",
+     "mici 0%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "intolactose",
+  "nom": "Intolérance au lactose",
+  "cas": 4,
+  "top1": 2,
+  "top3": 2,
+  "prisPar": {
+   "hypotortho": 1,
+   "hta": 1
+  },
+  "echecs": [
+   {
+    "age": 40,
+    "sexe": "F",
+    "mois": 2,
+    "fact": [
+     "allergie"
+    ],
+    "oui": [
+     "intolait",
+     "ventregonfle",
+     "diarrhee",
+     "recidive"
+    ],
+    "classementObtenu": [
+     "hypotortho 6%",
+     "malvagal 5%",
+     "contracture 4%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "ventre (P=0.85)",
+     "ventrecrampes (P=0.6)",
+     "apresrepas (P=0.8)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 19,
+    "sexe": "M",
+    "mois": 8,
+    "fact": [],
+    "oui": [
+     "intolait",
+     "ventregonfle",
+     "recidive",
+     "duree10"
+    ],
+    "classementObtenu": [
+     "hta 5%",
+     "bouchon 5%",
+     "istbact 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "ventre (P=0.85)",
+     "ventrecrampes (P=0.6)",
+     "diarrhee (P=0.65)",
+     "apresrepas (P=0.8)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "coeliaque",
+  "nom": "Intolérance au gluten (maladie cœliaque)",
+  "cas": 4,
+  "top1": 1,
+  "top3": 2,
+  "prisPar": {
+   "anemiefer": 2,
+   "diabete2": 1
+  },
+  "echecs": [
+   {
+    "age": 32,
+    "sexe": "F",
+    "mois": 3,
+    "fact": [],
+    "oui": [
+     "glutenmal",
+     "diarrhee",
+     "diarr2sem",
+     "ventregonfle",
+     "amaigri",
+     "fatigue",
+     "pale"
+    ],
+    "classementObtenu": [
+     "anemiefer 19%",
+     "diabete2 6%",
+     "anemie 4%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "diarr2sem (P dans ton profil: 0.02, absent => bruit de fond)"
+    ],
+    "signesAttendusMaisAbsents": [
+     "ventre (P=0.7)",
+     "duree10 (P=0.8)",
+     "progress (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "pale"
+    ]
+   },
+   {
+    "age": 45,
+    "sexe": "F",
+    "mois": 11,
+    "fact": [
+     "thyroide"
+    ],
+    "oui": [
+     "glutenmal",
+     "ventregonfle",
+     "fatigue",
+     "pale",
+     "aphtes",
+     "diarr2sem",
+     "diarrhee"
+    ],
+    "classementObtenu": [
+     "anemiefer 12%",
+     "diabete2 4%",
+     "coeliaque 4%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "diarr2sem (P dans ton profil: 0.02, absent => bruit de fond)"
+    ],
+    "signesAttendusMaisAbsents": [
+     "ventre (P=0.7)",
+     "duree10 (P=0.8)",
+     "progress (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "pale"
+    ]
+   },
+   {
+    "age": 36,
+    "sexe": "M",
+    "mois": 6,
+    "fact": [],
+    "oui": [
+     "glutenmal",
+     "ventregonfle",
+     "fatigue",
+     "duree10"
+    ],
+    "classementObtenu": [
+     "diabete2 10%",
+     "anemiefer 4%",
+     "reflux 4%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "ventre (P=0.7)",
+     "diarrhee (P=0.6)",
+     "progress (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "mici",
+  "nom": "Maladie de Crohn ou colite inflammatoire",
+  "cas": 4,
+  "top1": 2,
+  "top3": 2,
+  "prisPar": {
+   "gastro": 1,
+   "hemorroides": 1
+  },
+  "echecs": [
+   {
+    "age": 31,
+    "sexe": "F",
+    "mois": 3,
+    "fact": [],
+    "oui": [
+     "diarrhee",
+     "diarr2sem",
+     "ventre",
+     "fid",
+     "ventrecrampes",
+     "amaigri",
+     "fievre",
+     "anal"
+    ],
+    "classementObtenu": [
+     "gastro 91%",
+     "intoxalim 5%",
+     "appendicite 1%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "sellesang (P=0.6)",
+     "fatigue (P=0.7)",
+     "duree10 (P=0.85)",
+     "progress (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 42,
+    "sexe": "M",
+    "mois": 12,
+    "fact": [],
+    "oui": [
+     "anal",
+     "diarrhee",
+     "duree10",
+     "fatigue",
+     "aphtes",
+     "douleurarticul"
+    ],
+    "classementObtenu": [
+     "hemorroides 26%",
+     "fissure 8%",
+     "oxyures 4%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "diarr2sem (P=0.75)",
+     "ventre (P=0.85)",
+     "ventrecrampes (P=0.6)",
+     "sellesang (P=0.6)",
+     "progress (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "anal"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hernie",
+  "nom": "Hernie",
+  "cas": 4,
+  "top1": 3,
+  "top3": 3,
+  "prisPar": {
+   "bouchon": 1
+  },
+  "echecs": [
+   {
+    "age": 38,
+    "sexe": "F",
+    "mois": 11,
+    "fact": [],
+    "oui": [
+     "ganglionsaut",
+     "aggeffort",
+     "effort",
+     "recidive"
+    ],
+    "classementObtenu": [
+     "bouchon 4%",
+     "mycosevag 4%",
+     "constipation 4%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "hemodig",
+  "nom": "Saignement digestif grave",
+  "cas": 4,
+  "top1": 2,
+  "top3": 2,
+  "prisPar": {
+   "gastrite": 1,
+   "anemiefer": 1
+  },
+  "echecs": [
+   {
+    "age": 45,
+    "sexe": "M",
+    "mois": 9,
+    "fact": [
+     "alcool",
+     "reflux_atcd"
+    ],
+    "oui": [
+     "vomisang",
+     "nausee",
+     "vomis",
+     "ventre",
+     "ventrehaut",
+     "sellenoires"
+    ],
+    "classementObtenu": [
+     "gastrite 74%",
+     "ulcere 14%",
+     "reflux 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "tachy (P=0.7)",
+     "pale (P=0.7)",
+     "fatigue (P=0.75)",
+     "debut (P=0.6)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "ventrehaut"
+    ]
+   },
+   {
+    "age": 36,
+    "sexe": "F",
+    "mois": 3,
+    "fact": [],
+    "oui": [
+     "sellesang",
+     "tachy",
+     "pale",
+     "malaise",
+     "ventre",
+     "diarrhee",
+     "fatigue"
+    ],
+    "classementObtenu": [
+     "anemiefer 20%",
+     "gastro 16%",
+     "coeliaque 10%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "sellenoires (P=0.6)",
+     "debut (P=0.6)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "oxyures",
+  "nom": "Oxyures (vers)",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ }
+]

@@ -1,0 +1,187 @@
+[
+ {
+  "id": "vppb",
+  "n": "Vertige positionnel",
+  "fam": "neuro"
+ },
+ {
+  "id": "nevritevest",
+  "n": "Névrite vestibulaire",
+  "fam": "neuro"
+ },
+ {
+  "id": "meniere",
+  "n": "Maladie de Ménière",
+  "fam": "neuro"
+ },
+ {
+  "id": "trijumeau",
+  "n": "Névralgie du trijumeau",
+  "fam": "neuro"
+ },
+ {
+  "id": "epilepsie",
+  "n": "Crise d'épilepsie",
+  "fam": "neuro"
+ },
+ {
+  "id": "convfebrile",
+  "n": "Convulsion de la fièvre",
+  "fam": "neuro"
+ },
+ {
+  "id": "sciatique",
+  "n": "Sciatique",
+  "fam": "neuro"
+ },
+ {
+  "id": "cervicobrach",
+  "n": "Névralgie cervico-brachiale",
+  "fam": "neuro"
+ },
+ {
+  "id": "canalcarpien",
+  "n": "Syndrome du canal carpien",
+  "fam": "neuro"
+ },
+ {
+  "id": "parkinson",
+  "n": "Maladie de Parkinson débutante",
+  "fam": "neuro"
+ },
+ {
+  "id": "neuropathie",
+  "n": "Neuropathie (nerfs abîmés)",
+  "fam": "neuro"
+ },
+ {
+  "id": "paralysiefac",
+  "n": "Paralysie faciale",
+  "fam": "neuro"
+ },
+ {
+  "id": "cephmedoc",
+  "n": "Maux de tête dus aux médicaments",
+  "fam": "neuro"
+ },
+ {
+  "id": "sep",
+  "n": "Sclérose en plaques",
+  "fam": "neuro"
+ },
+ {
+  "id": "eczema",
+  "n": "Eczéma",
+  "fam": "peau"
+ },
+ {
+  "id": "urticaire",
+  "n": "Urticaire",
+  "fam": "peau"
+ },
+ {
+  "id": "psoriasis",
+  "n": "Psoriasis",
+  "fam": "peau"
+ },
+ {
+  "id": "acne",
+  "n": "Acné",
+  "fam": "peau"
+ },
+ {
+  "id": "impetigo",
+  "n": "Impétigo",
+  "fam": "peau"
+ },
+ {
+  "id": "mycosepeau",
+  "n": "Mycose de la peau",
+  "fam": "peau"
+ },
+ {
+  "id": "mycoseongle",
+  "n": "Mycose des ongles",
+  "fam": "peau"
+ },
+ {
+  "id": "zona",
+  "n": "Zona",
+  "fam": "peau"
+ },
+ {
+  "id": "herpeslab",
+  "n": "Herpès labial (bouton de fièvre)",
+  "fam": "peau"
+ },
+ {
+  "id": "gale",
+  "n": "Gale",
+  "fam": "peau"
+ },
+ {
+  "id": "poux",
+  "n": "Poux",
+  "fam": "peau"
+ },
+ {
+  "id": "allergiemedoc",
+  "n": "Allergie à un médicament",
+  "fam": "peau"
+ },
+ {
+  "id": "piqinsecte",
+  "n": "Piqûres d'insectes",
+  "fam": "peau"
+ },
+ {
+  "id": "erysipele",
+  "n": "Érysipèle (infection de la peau)",
+  "fam": "peau"
+ },
+ {
+  "id": "abces",
+  "n": "Abcès de la peau",
+  "fam": "peau"
+ },
+ {
+  "id": "verrues",
+  "n": "Verrues",
+  "fam": "peau"
+ },
+ {
+  "id": "molluscum",
+  "n": "Molluscum contagiosum",
+  "fam": "peau"
+ },
+ {
+  "id": "dermcontact",
+  "n": "Eczéma de contact",
+  "fam": "peau"
+ },
+ {
+  "id": "alopecie",
+  "n": "Chute de cheveux",
+  "fam": "peau"
+ },
+ {
+  "id": "pityriasis",
+  "n": "Pityriasis rosé",
+  "fam": "peau"
+ },
+ {
+  "id": "morsure",
+  "n": "Morsure d'animal",
+  "fam": "peau"
+ },
+ {
+  "id": "tiquepiq",
+  "n": "Piqûre de tique",
+  "fam": "peau"
+ },
+ {
+  "id": "panaris",
+  "n": "Panaris (infection du doigt)",
+  "fam": "peau"
+ }
+]

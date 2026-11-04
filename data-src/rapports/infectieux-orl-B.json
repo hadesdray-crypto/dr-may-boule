@@ -1,0 +1,718 @@
+[
+ {
+  "id": "aphtes",
+  "nom": "Aphtes",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "mono",
+  "nom": "Mononucléose",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "scarlatine",
+  "nom": "Scarlatine",
+  "cas": 4,
+  "top1": 3,
+  "top3": 3,
+  "prisPar": {
+   "angv": 1
+  },
+  "echecs": [
+   {
+    "age": 12,
+    "sexe": "F",
+    "mois": 4,
+    "fact": [],
+    "oui": [
+     "gorge",
+     "fievre",
+     "eruption"
+    ],
+    "classementObtenu": [
+     "angv 29%",
+     "angs 16%",
+     "pityriasis 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "langueframb (P=0.7)",
+     "ganglions (P=0.6)",
+     "debut (P=0.6)",
+     "collectivite (P=0.8)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "oreillons",
+  "nom": "Oreillons",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "rougeole",
+  "nom": "Rougeole",
+  "cas": 4,
+  "top1": 3,
+  "top3": 3,
+  "prisPar": {
+   "bronchite": 1
+  },
+  "echecs": [
+   {
+    "age": 28,
+    "sexe": "M",
+    "mois": 5,
+    "fact": [],
+    "oui": [
+     "fievre",
+     "eruption",
+     "toux",
+     "voyage"
+    ],
+    "classementObtenu": [
+     "bronchite 11%",
+     "rubeole 9%",
+     "lyme 5%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "voyage (P dans ton profil: 0.10)"
+    ],
+    "signesAttendusMaisAbsents": [
+     "fievre39 (P=0.7)",
+     "rougeolepro (P=0.8)",
+     "yeuxrouges (P=0.7)",
+     "nez (P=0.8)",
+     "fatigue (P=0.8)",
+     "appetit (P=0.7)",
+     "contact (P=0.7)",
+     "collectivite (P=0.6)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "rubeole",
+  "nom": "Rubéole",
+  "cas": 4,
+  "top1": 2,
+  "top3": 2,
+  "prisPar": {
+   "rhume": 1,
+   "pityriasis": 1
+  },
+  "echecs": [
+   {
+    "age": 6,
+    "sexe": "M",
+    "mois": 4,
+    "fact": [],
+    "oui": [
+     "eruption",
+     "ganglions",
+     "nez",
+     "collectivite"
+    ],
+    "classementObtenu": [
+     "rhume 19%",
+     "pityriasis 6%",
+     "megalery 5%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [],
+    "signesDuGagnantQuiLeFavorisent": [
+     "nez"
+    ]
+   },
+   {
+    "age": 25,
+    "sexe": "M",
+    "mois": 2,
+    "fact": [],
+    "oui": [
+     "eruption",
+     "ganglions"
+    ],
+    "classementObtenu": [
+     "pityriasis 6%",
+     "dermcontact 5%",
+     "contracture 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "epiglottite",
+  "nom": "Épiglottite (gorge qui gonfle)",
+  "cas": 4,
+  "top1": 1,
+  "top3": 3,
+  "prisPar": {
+   "angv": 2,
+   "angs": 1
+  },
+  "echecs": [
+   {
+    "age": 45,
+    "sexe": "M",
+    "mois": 7,
+    "fact": [],
+    "oui": [
+     "gorge",
+     "avaler",
+     "fievre",
+     "voixrauque",
+     "souffle",
+     "debut"
+    ],
+    "classementObtenu": [
+     "angv 44%",
+     "laryngite 21%",
+     "epiglottite 18%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "fievre39 (P=0.6)",
+     "fatigue (P=0.7)",
+     "appetit (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 6,
+    "sexe": "F",
+    "mois": 11,
+    "fact": [],
+    "oui": [
+     "fievre",
+     "gorge",
+     "avaler",
+     "debut",
+     "souffle",
+     "detresse",
+     "somnolent"
+    ],
+    "classementObtenu": [
+     "angs 91%",
+     "epiglottite 3%",
+     "angv 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "fievre39 (P=0.6)",
+     "fatigue (P=0.7)",
+     "appetit (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 35,
+    "sexe": "F",
+    "mois": 3,
+    "fact": [],
+    "oui": [
+     "gorge",
+     "avaler",
+     "voixrauque",
+     "fievre"
+    ],
+    "classementObtenu": [
+     "angv 80%",
+     "angs 8%",
+     "laryngite 5%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "fievre39 (P=0.6)",
+     "debut (P=0.85)",
+     "souffle (P=0.7)",
+     "fatigue (P=0.7)",
+     "appetit (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "candidose",
+  "nom": "Muguet (mycose de la bouche)",
+  "cas": 4,
+  "top1": 0,
+  "top3": 2,
+  "prisPar": {
+   "refluxnourr": 1,
+   "aphtes": 3
+  },
+  "echecs": [
+   {
+    "age": 0,
+    "sexe": "F",
+    "mois": 4,
+    "fact": [],
+    "oui": [
+     "refusbib",
+     "aphtes",
+     "pleurs",
+     "regurg"
+    ],
+    "classementObtenu": [
+     "refluxnourr 86%",
+     "coliquenourr 6%",
+     "allergielait 4%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "pleurs (P dans ton profil: 0.02, absent => bruit de fond)",
+     "regurg (P dans ton profil: 0.03, absent => bruit de fond)"
+    ],
+    "signesAttendusMaisAbsents": [
+     "progress (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "pleurs",
+     "regurg"
+    ]
+   },
+   {
+    "age": 70,
+    "sexe": "M",
+    "mois": 2,
+    "fact": [
+     "asthme"
+    ],
+    "oui": [
+     "aphtes",
+     "gorge",
+     "avaler",
+     "appetit",
+     "immuno"
+    ],
+    "classementObtenu": [
+     "aphtes 83%",
+     "angv 8%",
+     "candidose 5%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "progress (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "aphtes"
+    ]
+   },
+   {
+    "age": 60,
+    "sexe": "F",
+    "mois": 6,
+    "fact": [
+     "diabete"
+    ],
+    "oui": [
+     "aphtes",
+     "gorge",
+     "avaler",
+     "appetit",
+     "diabeteconnu"
+    ],
+    "classementObtenu": [
+     "aphtes 82%",
+     "candidose 9%",
+     "angv 7%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "progress (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "aphtes"
+    ]
+   },
+   {
+    "age": 35,
+    "sexe": "M",
+    "mois": 3,
+    "fact": [
+     "asthme"
+    ],
+    "oui": [
+     "gorge",
+     "voixrauque",
+     "aphtes",
+     "immuno"
+    ],
+    "classementObtenu": [
+     "aphtes 82%",
+     "angv 1%",
+     "tendinite 1%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "voixrauque (P dans ton profil: 0.10)"
+    ],
+    "signesAttendusMaisAbsents": [
+     "progress (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "aphtes"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lyme",
+  "nom": "Maladie de Lyme (piqûre de tique)",
+  "cas": 4,
+  "top1": 1,
+  "top3": 1,
+  "prisPar": {
+   "tiquepiq": 1,
+   "diabete2": 2
+  },
+  "echecs": [
+   {
+    "age": 40,
+    "sexe": "M",
+    "mois": 7,
+    "fact": [],
+    "oui": [
+     "tique",
+     "erytheme"
+    ],
+    "classementObtenu": [
+     "tiquepiq 80%",
+     "hta 1%",
+     "contracture 1%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "eruption (P=0.6)",
+     "fatigue (P=0.6)",
+     "progress (P=0.8)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 55,
+    "sexe": "F",
+    "mois": 8,
+    "fact": [],
+    "oui": [
+     "tique",
+     "erytheme",
+     "fatigue"
+    ],
+    "classementObtenu": [
+     "diabete2 5%",
+     "anxiete 3%",
+     "depression 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "eruption (P=0.6)",
+     "progress (P=0.8)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 45,
+    "sexe": "F",
+    "mois": 9,
+    "fact": [],
+    "oui": [
+     "tique",
+     "visagetombe",
+     "fatigue"
+    ],
+    "classementObtenu": [
+     "diabete2 4%",
+     "anxiete 3%",
+     "vaginose 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "visagetombe (P dans ton profil: 0.05)"
+    ],
+    "signesAttendusMaisAbsents": [
+     "erytheme (P=0.75)",
+     "eruption (P=0.6)",
+     "progress (P=0.8)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "purpurafulm",
+  "nom": "Infection grave avec taches violettes",
+  "cas": 4,
+  "top1": 2,
+  "top3": 2,
+  "prisPar": {
+   "roseole": 1,
+   "covid": 1
+  },
+  "echecs": [
+   {
+    "age": 1,
+    "sexe": "M",
+    "mois": 1,
+    "fact": [],
+    "oui": [
+     "fievre",
+     "purpura",
+     "bebemou",
+     "refusbib",
+     "debut"
+    ],
+    "classementObtenu": [
+     "roseole 92%",
+     "piedmainbouche 4%",
+     "invagination 1%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "refusbib (P dans ton profil: 0.02, absent => bruit de fond)"
+    ],
+    "signesAttendusMaisAbsents": [
+     "fievre39 (P=0.7)",
+     "frissons (P=0.7)",
+     "tete (P=0.6)",
+     "tachy (P=0.7)",
+     "courba (P=0.7)",
+     "nausee (P=0.6)",
+     "eruption (P=0.6)",
+     "fatigue (P=0.9)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "refusbib"
+    ]
+   },
+   {
+    "age": 25,
+    "sexe": "M",
+    "mois": 12,
+    "fact": [],
+    "oui": [
+     "fievre",
+     "purpura",
+     "fatigue"
+    ],
+    "classementObtenu": [
+     "covid 9%",
+     "lombalgie 3%",
+     "hypotortho 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "fievre39 (P=0.7)",
+     "frissons (P=0.7)",
+     "tete (P=0.6)",
+     "tachy (P=0.7)",
+     "courba (P=0.7)",
+     "nausee (P=0.6)",
+     "debut (P=0.8)",
+     "eruption (P=0.6)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "septicemie",
+  "nom": "Infection généralisée grave",
+  "cas": 4,
+  "top1": 2,
+  "top3": 3,
+  "prisPar": {
+   "pneumo": 1,
+   "cholecystite": 1
+  },
+  "echecs": [
+   {
+    "age": 60,
+    "sexe": "M",
+    "mois": 1,
+    "fact": [
+     "alcool"
+    ],
+    "oui": [
+     "fievre",
+     "fievre39",
+     "frissons",
+     "tachy",
+     "frhaute",
+     "confus",
+     "alcool"
+    ],
+    "classementObtenu": [
+     "pneumo 83%",
+     "septicemie 13%",
+     "grippe 2%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "fatigue (P=0.95)",
+     "appetit (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 40,
+    "sexe": "F",
+    "mois": 8,
+    "fact": [],
+    "oui": [
+     "fievre",
+     "frissons",
+     "tachy",
+     "malaise",
+     "sueursfroides",
+     "ventre",
+     "vomis",
+     "nausee"
+    ],
+    "classementObtenu": [
+     "cholecystite 36%",
+     "pyelo 13%",
+     "appendicite 7%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "sueursfroides (P dans ton profil: 0.01, absent => bruit de fond)"
+    ],
+    "signesAttendusMaisAbsents": [
+     "frhaute (P=0.6)",
+     "fatigue (P=0.95)",
+     "appetit (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "sueursfroides",
+     "ventre"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "paludisme",
+  "nom": "Paludisme (après un voyage)",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "dengue",
+  "nom": "Dengue ou fièvre après voyage",
+  "cas": 4,
+  "top1": 2,
+  "top3": 3,
+  "prisPar": {
+   "paludisme": 1,
+   "covid": 1
+  },
+  "echecs": [
+   {
+    "age": 41,
+    "sexe": "M",
+    "mois": 2,
+    "fact": [],
+    "oui": [
+     "voyage",
+     "fievre",
+     "fievre39",
+     "tete",
+     "courba",
+     "fatigue",
+     "nausee",
+     "appetit"
+    ],
+    "classementObtenu": [
+     "paludisme 52%",
+     "dengue 31%",
+     "grippe 10%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "douleurarticul (P=0.6)",
+     "debut (P=0.65)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 35,
+    "sexe": "F",
+    "mois": 1,
+    "fact": [],
+    "oui": [
+     "voyage",
+     "fievre",
+     "fatigue",
+     "tete"
+    ],
+    "classementObtenu": [
+     "covid 16%",
+     "anemiefer 5%",
+     "mono 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "fievre39 (P=0.65)",
+     "courba (P=0.85)",
+     "douleurarticul (P=0.6)",
+     "appetit (P=0.7)",
+     "debut (P=0.65)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "hepatite",
+  "nom": "Hépatite virale",
+  "cas": 4,
+  "top1": 3,
+  "top3": 4,
+  "prisPar": {
+   "covid": 1
+  },
+  "echecs": [
+   {
+    "age": 23,
+    "sexe": "F",
+    "mois": 10,
+    "fact": [],
+    "oui": [
+     "fatigue",
+     "nausee",
+     "appetit",
+     "courba",
+     "fievre"
+    ],
+    "classementObtenu": [
+     "covid 27%",
+     "hepatite 19%",
+     "mono 10%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "jaunisse (P=0.6)",
+     "progress (P=0.8)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ }
+]

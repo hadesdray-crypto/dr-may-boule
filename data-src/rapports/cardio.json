@@ -1,0 +1,376 @@
+[
+ {
+  "id": "infarctus",
+  "nom": "Infarctus du cœur",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "angor",
+  "nom": "Angine de poitrine (angor)",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "dissection",
+  "nom": "Déchirure de l'aorte",
+  "cas": 4,
+  "top1": 2,
+  "top3": 2,
+  "prisPar": {
+   "htasevere": 1,
+   "contracture": 1
+  },
+  "echecs": [
+   {
+    "age": 55,
+    "sexe": "M",
+    "mois": 9,
+    "fact": [
+     "hta"
+    ],
+    "oui": [
+     "douleurthor",
+     "douleurdechire",
+     "debut",
+     "douleurdos",
+     "hta180",
+     "malaise"
+    ],
+    "classementObtenu": [
+     "htasevere 91%",
+     "hta 2%",
+     "avc 1%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "hypertens (P=0.65)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "hta180"
+    ]
+   },
+   {
+    "age": 45,
+    "sexe": "M",
+    "mois": 7,
+    "fact": [],
+    "oui": [
+     "douleurdos",
+     "debut",
+     "sueursfroides",
+     "hta140",
+     "effort"
+    ],
+    "classementObtenu": [
+     "contracture 21%",
+     "lombalgie 7%",
+     "hta 5%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "effort (P dans ton profil: 0.10, absent => bruit de fond)"
+    ],
+    "signesAttendusMaisAbsents": [
+     "douleurthor (P=0.85)",
+     "douleurdechire (P=0.7)",
+     "hypertens (P=0.65)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "effort"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hta",
+  "nom": "Hypertension artérielle",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "htasevere",
+  "nom": "Poussée de tension très élevée",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "fibrillation",
+  "nom": "Fibrillation auriculaire (rythme irrégulier)",
+  "cas": 4,
+  "top1": 3,
+  "top3": 4,
+  "prisPar": {
+   "palpitbenin": 1
+  },
+  "echecs": [
+   {
+    "age": 55,
+    "sexe": "M",
+    "mois": 8,
+    "fact": [
+     "alcool"
+    ],
+    "oui": [
+     "palpit",
+     "tachy",
+     "alcool",
+     "debut"
+    ],
+    "classementObtenu": [
+     "palpitbenin 47%",
+     "fibrillation 20%",
+     "hypoglycemie 2%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "palpitbenin",
+  "nom": "Palpitations bénignes",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "insuffcard",
+  "nom": "Insuffisance cardiaque",
+  "cas": 4,
+  "top1": 3,
+  "top3": 4,
+  "prisPar": {
+   "anemiefer": 1
+  },
+  "echecs": [
+   {
+    "age": 68,
+    "sexe": "F",
+    "mois": 4,
+    "fact": [
+     "hta"
+    ],
+    "oui": [
+     "souffle",
+     "souffleeffort",
+     "fatigue",
+     "progress"
+    ],
+    "classementObtenu": [
+     "anemiefer 29%",
+     "insuffcard 10%",
+     "anemie 8%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "oedemejambes (P=0.65)",
+     "atcdcoeur (P=0.6)",
+     "duree10 (P=0.7)",
+     "aggeffort (P=0.6)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "phlebite",
+  "nom": "Phlébite (caillot dans la jambe)",
+  "cas": 4,
+  "top1": 2,
+  "top3": 2,
+  "prisPar": {
+   "vaginose": 1,
+   "hta": 1
+  },
+  "echecs": [
+   {
+    "age": 45,
+    "sexe": "F",
+    "mois": 7,
+    "fact": [],
+    "oui": [
+     "pilule",
+     "jambeunique",
+     "oedemejambes",
+     "immobil"
+    ],
+    "classementObtenu": [
+     "vaginose 4%",
+     "anxiete 3%",
+     "hypotortho 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "oedemejambes (P dans ton profil: 0.10)"
+    ],
+    "signesAttendusMaisAbsents": [
+     "progress (P=0.6)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 52,
+    "sexe": "M",
+    "mois": 11,
+    "fact": [
+     "obesite"
+    ],
+    "oui": [
+     "jambeunique",
+     "immobil"
+    ],
+    "classementObtenu": [
+     "hta 6%",
+     "diabete2 6%",
+     "obesite 4%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "progress (P=0.6)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "malvagal",
+  "nom": "Malaise vagal",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "hypotortho",
+  "nom": "Baisse de tension en se levant",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "pericardite",
+  "nom": "Péricardite",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "arterite",
+  "nom": "Artérite des jambes",
+  "cas": 4,
+  "top1": 3,
+  "top3": 4,
+  "prisPar": {
+   "arthrose": 1
+  },
+  "echecs": [
+   {
+    "age": 67,
+    "sexe": "M",
+    "mois": 7,
+    "fact": [
+     "gros_fumeur",
+     "fumeur"
+    ],
+    "oui": [
+     "claudication",
+     "aggeffort",
+     "douleurarticul"
+    ],
+    "classementObtenu": [
+     "arthrose 42%",
+     "arterite 20%",
+     "bursite 7%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "douleurarticul (P dans ton profil: 0.05)"
+    ],
+    "signesAttendusMaisAbsents": [
+     "fumeur (P=0.8)",
+     "progress (P=0.8)",
+     "duree10 (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "douleurarticul"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "varices",
+  "nom": "Varices",
+  "cas": 4,
+  "top1": 2,
+  "top3": 2,
+  "prisPar": {
+   "vaginose": 1,
+   "crampesm": 1
+  },
+  "echecs": [
+   {
+    "age": 45,
+    "sexe": "F",
+    "mois": 7,
+    "fact": [],
+    "oui": [
+     "oedemejambes",
+     "chaleurext"
+    ],
+    "classementObtenu": [
+     "vaginose 4%",
+     "anxiete 3%",
+     "hypotortho 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "progress (P=0.85)",
+     "duree10 (P=0.8)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 38,
+    "sexe": "M",
+    "mois": 6,
+    "fact": [],
+    "oui": [
+     "oedemejambes",
+     "crampes",
+     "chaleurext"
+    ],
+    "classementObtenu": [
+     "crampesm 21%",
+     "contracture 14%",
+     "angv 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "progress (P=0.85)",
+     "duree10 (P=0.8)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "crampes"
+    ]
+   }
+  ]
+ }
+]

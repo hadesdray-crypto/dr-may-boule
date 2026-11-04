@@ -1,0 +1,112 @@
+[
+ {
+  "id": "co",
+  "n": "Intoxication au monoxyde de carbone",
+  "c": "",
+  "fam": "toxique-urgence",
+  "urg": "15",
+  "grave": true,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "anaphylaxie",
+  "n": "Allergie sévère (anaphylaxie)",
+  "c": "",
+  "fam": "toxique-urgence",
+  "urg": "15",
+  "grave": true,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "angioedeme",
+  "n": "Gonflement brutal du visage ou de la gorge",
+  "c": "",
+  "fam": "toxique-urgence",
+  "urg": "15",
+  "grave": true,
+  "p": 0.003,
+  "traumato": false
+ },
+ {
+  "id": "coupchaleur",
+  "n": "Coup de chaleur",
+  "c": "",
+  "fam": "toxique-urgence",
+  "urg": "15",
+  "grave": true,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "intoxalim",
+  "n": "Intoxication alimentaire",
+  "c": "",
+  "fam": "toxique-urgence",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.025,
+  "traumato": false
+ },
+ {
+  "id": "brulure",
+  "n": "Brûlure",
+  "c": "",
+  "fam": "toxique-urgence",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "coupsoleil",
+  "n": "Coup de soleil",
+  "c": "",
+  "fam": "toxique-urgence",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.02,
+  "traumato": false
+ },
+ {
+  "id": "hypothermie",
+  "n": "Hypothermie",
+  "c": "",
+  "fam": "toxique-urgence",
+  "urg": "15",
+  "grave": true,
+  "p": 0.0005,
+  "traumato": false
+ },
+ {
+  "id": "intoxmedoc",
+  "n": "Prise excessive de médicaments",
+  "c": "",
+  "fam": "toxique-urgence",
+  "urg": "15",
+  "grave": true,
+  "p": 0.001,
+  "traumato": false
+ },
+ {
+  "id": "intoxalcool",
+  "n": "Ivresse sévère",
+  "c": "",
+  "fam": "toxique-urgence",
+  "urg": "urgences",
+  "grave": false,
+  "p": 0.005,
+  "traumato": false
+ },
+ {
+  "id": "champignons",
+  "n": "Intoxication aux champignons",
+  "c": "",
+  "fam": "toxique-urgence",
+  "urg": "urgences",
+  "grave": true,
+  "p": 0.002,
+  "traumato": false
+ }
+]

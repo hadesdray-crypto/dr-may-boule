@@ -1,0 +1,975 @@
+{
+ "lombalgie": {
+  "s": {
+   "douleurdos": 0.97,
+   "dosbas": 0.9,
+   "dosmeca": 0.8,
+   "dosinflam": 0.08,
+   "dosblocage": 0.35,
+   "dosjambe": 0.2,
+   "effort": 0.3,
+   "aggeffort": 0.3,
+   "debut": 0.4,
+   "progress": 0.35,
+   "duree10": 0.3,
+   "nuit": 0.15,
+   "fievre": 0.03,
+   "amaigri": 0.02,
+   "sedentaire": 0.35,
+   "surpoids": 0.4,
+   "stress": 0.3,
+   "fatigue": 0.12,
+   "articmatin": 0.03,
+   "articgonfle": 0.02,
+   "articsym": 0.01,
+   "douleurarticul": 0.1,
+   "choc": 0.1,
+   "impotence": 0.02,
+   "deformation": 0.01,
+   "ventre": 0.06,
+   "pipi": 0.03,
+   "douleurflanc": 0.08,
+   "fourmill": 0.12,
+   "recidive": 0.45,
+   "toux": 0.08,
+   "tendon": 0.03,
+   "crampes": 0.08
+  },
+  "a": "Bouge doucement, marche un peu et évite de rester allongé toute la journée. La chaleur sur le dos peut soulager.",
+  "m": "Consulte si la douleur dure plus de quelques semaines, descend dans la jambe ou si tu as de la fièvre ou une perte de force. Si tu n'arrives plus à uriner ou que tes jambes lâchent, va aux urgences.",
+  "src": "HAS ; Ameli ; NICE CKS ; Société française de rhumatologie",
+  "age": [
+   [
+    0,
+    12,
+    0.05
+   ],
+   [
+    12,
+    18,
+    0.3
+   ],
+   [
+    18,
+    60,
+    1.3
+   ],
+   [
+    60,
+    120,
+    1.0
+   ]
+  ],
+  "saison": {
+   "hiver": 1.1,
+   "printemps": 1,
+   "ete": 0.95,
+   "automne": 1
+  },
+  "risk": {
+   "obesite": 1.3,
+   "sedentaire": 1.2
+  }
+ },
+ "arthrose": {
+  "s": {
+   "douleurarticul": 0.97,
+   "articmeca": 0.85,
+   "articmatin": 0.1,
+   "articgonfle": 0.12,
+   "articsym": 0.08,
+   "articorteil": 0.03,
+   "progress": 0.7,
+   "duree10": 0.75,
+   "debut": 0.05,
+   "fievre": 0.02,
+   "fatigue": 0.12,
+   "douleurdos": 0.35,
+   "dosbas": 0.25,
+   "nuit": 0.12,
+   "effort": 0.25,
+   "aggeffort": 0.5,
+   "surpoids": 0.5,
+   "sedentaire": 0.35,
+   "recidive": 0.4,
+   "choc": 0.08,
+   "deformation": 0.03,
+   "impotence": 0.02,
+   "amaigri": 0.02,
+   "eruption": 0.03,
+   "fourmill": 0.12,
+   "douleurdiffuse": 0.06,
+   "tendon": 0.08,
+   "claudication": 0.06,
+   "humeur": 0.08
+  },
+  "a": "Garde ton articulation en mouvement avec de la marche douce ou de la natation, et perds du poids si tu en as trop. Le chaud peut soulager.",
+  "m": "Parles-en à ton médecin si la douleur gêne tes journées ou dure depuis des semaines. Si l'articulation devient d'un coup rouge, chaude et que tu as de la fièvre, consulte vite.",
+  "src": "HAS ; Ameli ; NICE CKS ; Société française de rhumatologie ; OMS",
+  "age": [
+   [
+    0,
+    30,
+    0.03
+   ],
+   [
+    30,
+    45,
+    0.3
+   ],
+   [
+    45,
+    60,
+    1.5
+   ],
+   [
+    60,
+    120,
+    3.0
+   ]
+  ],
+  "sexe": {
+   "F": 1.3,
+   "M": 0.9
+  },
+  "risk": {
+   "obesite": 1.8,
+   "surpoids": 1.3,
+   "sedentaire": 1.1
+  }
+ },
+ "tendinite": {
+  "s": {
+   "tendon": 0.97,
+   "douleurarticul": 0.55,
+   "articmeca": 0.7,
+   "effort": 0.55,
+   "aggeffort": 0.65,
+   "torsion": 0.05,
+   "choc": 0.12,
+   "articgonfle": 0.1,
+   "articmatin": 0.1,
+   "articsym": 0.02,
+   "articorteil": 0.01,
+   "fievre": 0.03,
+   "debut": 0.2,
+   "progress": 0.55,
+   "duree10": 0.4,
+   "nuit": 0.15,
+   "deformation": 0.02,
+   "impotence": 0.08,
+   "douleurdos": 0.08,
+   "fatigue": 0.08,
+   "recidive": 0.3,
+   "fourmill": 0.08,
+   "amaigri": 0.01,
+   "sedentaire": 0.15,
+   "medocnew": 0.05,
+   "eruption": 0.02
+  },
+  "a": "Mets le tendon au repos, évite le geste qui fait mal et mets du froid quelques minutes. Reprends doucement quand ça va mieux.",
+  "m": "Consulte si la douleur dure plus d'une à deux semaines, si tu entends un claquement avec perte de force ou si tu as de la fièvre. Ton médecin peut proposer de la rééducation.",
+  "src": "HAS ; Ameli ; NICE CKS ; Société française de rhumatologie",
+  "age": [
+   [
+    0,
+    10,
+    0.05
+   ],
+   [
+    10,
+    18,
+    0.5
+   ],
+   [
+    18,
+    60,
+    1.4
+   ],
+   [
+    60,
+    120,
+    1.0
+   ]
+  ],
+  "sexe": {
+   "F": 0.9,
+   "M": 1.1
+  },
+  "risk": {
+   "sedentaire": 1.1
+  }
+ },
+ "goutte": {
+  "s": {
+   "articorteil": 0.75,
+   "douleurarticul": 0.98,
+   "articgonfle": 0.92,
+   "debut": 0.8,
+   "nuit": 0.65,
+   "fievre": 0.2,
+   "fievre39": 0.05,
+   "articmeca": 0.2,
+   "articmatin": 0.15,
+   "articsym": 0.03,
+   "progress": 0.1,
+   "recidive": 0.5,
+   "alcool": 0.45,
+   "surpoids": 0.5,
+   "hypertens": 0.45,
+   "diabeteconnu": 0.15,
+   "effort": 0.1,
+   "choc": 0.05,
+   "torsion": 0.03,
+   "deformation": 0.01,
+   "impotence": 0.15,
+   "fatigue": 0.2,
+   "frissons": 0.2,
+   "duree10": 0.05,
+   "douleurdos": 0.05,
+   "alimsuspect": 0.03,
+   "medocnew": 0.15,
+   "ventre": 0.04,
+   "peauchaude": 0.15,
+   "eruption": 0.15
+  },
+  "a": "Mets l'articulation au repos et surélevée, du froid peut aider, et bois beaucoup d'eau. Évite l'alcool et les aliments très gras ou riches en viande.",
+  "m": "Consulte un médecin dans la journée : la crise se soigne bien avec un traitement. Si tu as une forte fièvre ou si c'est ta première crise sur une articulation très chaude, consulte sans attendre.",
+  "src": "HAS ; Ameli ; NICE CKS ; Société française de rhumatologie ; Vidal",
+  "age": [
+   [
+    0,
+    20,
+    0.01
+   ],
+   [
+    20,
+    35,
+    0.2
+   ],
+   [
+    35,
+    50,
+    1.5
+   ],
+   [
+    50,
+    120,
+    2.0
+   ]
+  ],
+  "sexe": {
+   "F": 0.2,
+   "M": 1.5
+  },
+  "risk": {
+   "obesite": 2,
+   "hta": 1.6,
+   "alcool": 2,
+   "diabete": 1.3,
+   "cholesterol": 1.3
+  },
+  "note": "Cause de 1ère crise souvent le gros orteil ; femmes surtout après ménopause."
+ },
+ "polyarthrite": {
+  "s": {
+   "articsym": 0.85,
+   "articmatin": 0.85,
+   "douleurarticul": 0.98,
+   "articgonfle": 0.6,
+   "articorteil": 0.03,
+   "articmeca": 0.2,
+   "fatigue": 0.6,
+   "fievre": 0.15,
+   "amaigri": 0.15,
+   "progress": 0.8,
+   "duree10": 0.9,
+   "debut": 0.05,
+   "nuit": 0.4,
+   "appetit": 0.2,
+   "fourmillmain": 0.15,
+   "fourmill": 0.2,
+   "douleurdiffuse": 0.2,
+   "douleurdos": 0.15,
+   "eruption": 0.05,
+   "sueursnuit": 0.1,
+   "recidive": 0.35,
+   "choc": 0.03,
+   "torsion": 0.02,
+   "deformation": 0.05,
+   "humeur": 0.2,
+   "pale": 0.1,
+   "yeuxsecs": 0.2,
+   "fumeur": 0.4,
+   "surpoids": 0.3
+  },
+  "a": "Garde tes articulations en mouvement doucement et le chaud peut soulager les raideurs du matin. Ne t'arrête pas de bouger.",
+  "m": "Prends rendez-vous avec ton médecin assez vite : plus la maladie est vue tôt, mieux elle se soigne. Consulte si plusieurs articulations des deux côtés sont gonflées et raides le matin.",
+  "src": "HAS ; Ameli ; NICE CKS ; Société française de rhumatologie ; Orphanet",
+  "age": [
+   [
+    0,
+    16,
+    0.1
+   ],
+   [
+    16,
+    30,
+    0.4
+   ],
+   [
+    30,
+    60,
+    1.6
+   ],
+   [
+    60,
+    120,
+    1.3
+   ]
+  ],
+  "sexe": {
+   "F": 2.5,
+   "M": 1.0
+  },
+  "risk": {
+   "fumeur": 1.5,
+   "gros_fumeur": 1.8,
+   "obesite": 1.2
+  }
+ },
+ "fibromyalgie": {
+  "s": {
+   "douleurdiffuse": 0.95,
+   "fatigue": 0.85,
+   "insomnie": 0.75,
+   "courba": 0.6,
+   "douleurdos": 0.65,
+   "douleurarticul": 0.55,
+   "articgonfle": 0.04,
+   "articmatin": 0.35,
+   "articsym": 0.08,
+   "articorteil": 0.01,
+   "fievre": 0.03,
+   "amaigri": 0.04,
+   "progress": 0.8,
+   "duree10": 0.95,
+   "debut": 0.05,
+   "concentr": 0.6,
+   "memoire": 0.3,
+   "humeur": 0.45,
+   "anxiete": 0.5,
+   "stress": 0.6,
+   "tete": 0.5,
+   "fourmill": 0.4,
+   "ventregonfle": 0.3,
+   "transitalt": 0.25,
+   "yeuxsecs": 0.2,
+   "nuit": 0.4,
+   "epuisement": 0.4,
+   "sommeilcourt": 0.5,
+   "sedentaire": 0.4,
+   "jambesagit": 0.2,
+   "crampes": 0.2,
+   "choc": 0.05,
+   "eruption": 0.03,
+   "sueursnuit": 0.1,
+   "recidive": 0.4
+  },
+  "a": "Bouge un peu chaque jour avec des activités douces (marche, piscine) et garde des horaires de sommeil réguliers. Essaie de te détendre.",
+  "m": "Parles-en à ton médecin si tu as mal partout depuis plusieurs mois : il fera la part des choses avec d'autres hypothèses. Tu n'as rien d'imaginaire, on peut t'aider à aller mieux.",
+  "src": "HAS ; Ameli ; NICE CKS ; Société française de rhumatologie ; Orphanet",
+  "age": [
+   [
+    0,
+    15,
+    0.05
+   ],
+   [
+    15,
+    30,
+    0.6
+   ],
+   [
+    30,
+    60,
+    1.6
+   ],
+   [
+    60,
+    120,
+    1.0
+   ]
+  ],
+  "sexe": {
+   "F": 3.0,
+   "M": 0.5
+  },
+  "risk": {
+   "depression_atcd": 1.5,
+   "sedentaire": 1.2
+  },
+  "note": "Diagnostic d'exclusion, estimations larges."
+ },
+ "entorse": {
+  "s": {
+   "torsion": 0.9,
+   "douleurarticul": 0.92,
+   "articgonfle": 0.6,
+   "choc": 0.4,
+   "effort": 0.5,
+   "debut": 0.85,
+   "impotence": 0.2,
+   "deformation": 0.03,
+   "fievre": 0.02,
+   "progress": 0.05,
+   "duree10": 0.1,
+   "eruption": 0.1,
+   "articorteil": 0.03,
+   "articmatin": 0.04,
+   "articsym": 0.01,
+   "articmeca": 0.6,
+   "nuit": 0.1,
+   "amaigri": 0.01,
+   "fatigue": 0.04,
+   "fourmill": 0.05,
+   "recidive": 0.25,
+   "douleurdos": 0.03,
+   "tendon": 0.1
+  },
+  "a": "Repos, glace quelques minutes plusieurs fois par jour, et garde le pied surélevé. Évite de forcer sur l'articulation.",
+  "m": "Si tu peux marcher quelques pas, consulte si ça ne va pas mieux en quelques jours. Si tu ne peux pas poser le pied, que ça se déforme ou que tu as très mal, va aux urgences pour une radio.",
+  "src": "HAS ; Ameli ; NICE CKS ; Règles d'Ottawa",
+  "age": [
+   [
+    0,
+    5,
+    0.05
+   ],
+   [
+    5,
+    15,
+    1.5
+   ],
+   [
+    15,
+    45,
+    1.5
+   ],
+   [
+    45,
+    120,
+    0.8
+   ]
+  ],
+  "risk": {
+   "sedentaire": 0.9
+  },
+  "note": "Entorse = traumatisme récent."
+ },
+ "fracture": {
+  "s": {
+   "choc": 0.9,
+   "impotence": 0.7,
+   "deformation": 0.45,
+   "douleurarticul": 0.7,
+   "articgonfle": 0.5,
+   "torsion": 0.3,
+   "debut": 0.9,
+   "douleurdos": 0.25,
+   "effort": 0.3,
+   "fievre": 0.03,
+   "progress": 0.03,
+   "duree10": 0.05,
+   "choccrane": 0.12,
+   "eruption": 0.1,
+   "fourmill": 0.12,
+   "malaise": 0.1,
+   "pale": 0.03,
+   "articmeca": 0.4,
+   "articorteil": 0.01,
+   "articsym": 0.01,
+   "articmatin": 0.02,
+   "nuit": 0.1,
+   "anticoag": 0.07,
+   "fatigue": 0.05,
+   "tendon": 0.03,
+   "ventre": 0.05
+  },
+  "a": "Ne bouge pas le membre, cale-le comme il est et ne force pas dessus. Ne mange ni ne bois en attendant, au cas où il faudrait une opération.",
+  "m": "Va aux urgences pour une radio. Appelle le 15 si le membre est très déformé, si un os sort de la peau, si les doigts ou orteils sont froids ou bleus, ou après une grosse chute.",
+  "src": "HAS ; Ameli ; Société française de chirurgie orthopédique ; Règles d'Ottawa",
+  "age": [
+   [
+    0,
+    5,
+    0.3
+   ],
+   [
+    5,
+    18,
+    1.6
+   ],
+   [
+    18,
+    60,
+    0.8
+   ],
+   [
+    60,
+    120,
+    1.8
+   ]
+  ],
+  "risk": {
+   "anticoag": 1.1
+  },
+  "note": "Pic enfant et personne âgée (ostéoporose)."
+ },
+ "crampesm": {
+  "s": {
+   "crampes": 0.97,
+   "nuit": 0.5,
+   "debut": 0.8,
+   "effort": 0.45,
+   "aggeffort": 0.2,
+   "duree10": 0.1,
+   "progress": 0.05,
+   "fievre": 0.01,
+   "deshydrat": 0.1,
+   "chaleurext": 0.15,
+   "diarrhee": 0.08,
+   "nausee": 0.05,
+   "fourmill": 0.12,
+   "jambesagit": 0.2,
+   "jambeunique": 0.05,
+   "oedemejambes": 0.05,
+   "claudication": 0.05,
+   "recidive": 0.55,
+   "douleurarticul": 0.05,
+   "articgonfle": 0.01,
+   "douleurdos": 0.1,
+   "fatigue": 0.08,
+   "courba": 0.15,
+   "tendon": 0.03,
+   "grossesse": 0.08,
+   "medocnew": 0.06,
+   "alcool": 0.12,
+   "faiblessecote": 0.01
+  },
+  "a": "Étire doucement le muscle, masse-le et marche un peu. Bois assez d'eau.",
+  "m": "Consulte si les crampes reviennent souvent, si tu as un mollet gonflé et chaud d'un seul côté ou une faiblesse. Sinon, ça passe tout seul.",
+  "src": "HAS ; Ameli ; NICE CKS ; Vidal",
+  "age": [
+   [
+    0,
+    5,
+    0.1
+   ],
+   [
+    5,
+    18,
+    0.8
+   ],
+   [
+    18,
+    60,
+    1.0
+   ],
+   [
+    60,
+    120,
+    1.6
+   ]
+  ],
+  "risk": {
+   "alcool": 1.2,
+   "sedentaire": 0.9
+  }
+ },
+ "torticolis": {
+  "s": {
+   "douleurcou": 0.97,
+   "debut": 0.8,
+   "nuit": 0.3,
+   "fievre": 0.03,
+   "nuque": 0.04,
+   "tete": 0.25,
+   "tetecote": 0.05,
+   "progress": 0.15,
+   "duree10": 0.05,
+   "dosmeca": 0.4,
+   "douleurdos": 0.25,
+   "dosblocage": 0.3,
+   "effort": 0.1,
+   "choc": 0.1,
+   "stress": 0.35,
+   "gorge": 0.05,
+   "oreille": 0.03,
+   "ganglions": 0.04,
+   "fourmill": 0.1,
+   "lumiere": 0.02,
+   "nausee": 0.03,
+   "purpura": 0.01,
+   "recidive": 0.35,
+   "douleurarticul": 0.2,
+   "vertige": 0.04,
+   "faiblessecote": 0.01,
+   "nez": 0.08,
+   "toux": 0.05
+  },
+  "a": "Mets du chaud sur la nuque et bouge-la doucement sans forcer. Évite le col rigide et dors avec un oreiller pas trop haut.",
+  "m": "Ça passe en quelques jours. Si tu as de la fièvre avec la nuque raide, des taches violettes ou un mal de tête violent, appelle le 15 ou va aux urgences vite. Consulte aussi si ça dure plus d'une semaine.",
+  "src": "HAS ; Ameli ; NICE CKS",
+  "age": [
+   [
+    0,
+    5,
+    0.3
+   ],
+   [
+    5,
+    18,
+    1.5
+   ],
+   [
+    18,
+    60,
+    1.2
+   ],
+   [
+    60,
+    120,
+    0.6
+   ]
+  ],
+  "saison": {
+   "hiver": 1.2,
+   "printemps": 1,
+   "ete": 0.9,
+   "automne": 1
+  }
+ },
+ "contracture": {
+  "s": {
+   "douleurdos": 0.5,
+   "douleurcou": 0.4,
+   "effort": 0.5,
+   "dosmeca": 0.55,
+   "dosblocage": 0.3,
+   "debut": 0.5,
+   "stress": 0.5,
+   "courba": 0.35,
+   "crampes": 0.35,
+   "tendon": 0.15,
+   "aggeffort": 0.3,
+   "progress": 0.35,
+   "duree10": 0.1,
+   "fievre": 0.02,
+   "tete": 0.2,
+   "tetecasque": 0.15,
+   "articgonfle": 0.03,
+   "douleurarticul": 0.15,
+   "articmatin": 0.05,
+   "articsym": 0.01,
+   "fourmill": 0.08,
+   "nuit": 0.1,
+   "amaigri": 0.01,
+   "impotence": 0.05,
+   "choc": 0.1,
+   "sommeilcourt": 0.3,
+   "sedentaire": 0.3,
+   "recidive": 0.4,
+   "fatigue": 0.12,
+   "douleurdiffuse": 0.05
+  },
+  "a": "Mets du chaud sur le muscle, étire-le doucement et bouge un peu. Détends-toi et dors bien.",
+  "m": "Ça passe en quelques jours. Consulte si la douleur dure plus d'une à deux semaines, ou si tu as de la fièvre, une faiblesse ou des fourmillements.",
+  "src": "HAS ; Ameli ; NICE CKS",
+  "age": [
+   [
+    0,
+    8,
+    0.05
+   ],
+   [
+    8,
+    18,
+    0.6
+   ],
+   [
+    18,
+    60,
+    1.4
+   ],
+   [
+    60,
+    120,
+    0.9
+   ]
+  ],
+  "risk": {
+   "sedentaire": 1.2
+  }
+ },
+ "arthriteseptique": {
+  "s": {
+   "douleurarticul": 0.99,
+   "articgonfle": 0.95,
+   "fievre": 0.8,
+   "fievre39": 0.35,
+   "frissons": 0.5,
+   "impotence": 0.6,
+   "debut": 0.6,
+   "progress": 0.35,
+   "articmeca": 0.1,
+   "articmatin": 0.1,
+   "articsym": 0.02,
+   "articorteil": 0.05,
+   "fatigue": 0.5,
+   "peauchaude": 0.3,
+   "nuit": 0.4,
+   "duree10": 0.05,
+   "choc": 0.15,
+   "torsion": 0.05,
+   "deformation": 0.03,
+   "immuno": 0.25,
+   "diabeteconnu": 0.2,
+   "tachy": 0.4,
+   "malaise": 0.1,
+   "confus": 0.07,
+   "recidive": 0.05,
+   "eruption": 0.05,
+   "appetit": 0.4,
+   "douleurdos": 0.08,
+   "abcescut": 0.05,
+   "fievrebebe": 0.01,
+   "effort": 0.05
+  },
+  "a": "Ne bouge pas l'articulation et ne mange pas en attendant, au cas où il faudrait une opération. Ne te mets ni chaud ni pommade.",
+  "m": "Va aux urgences aujourd'hui, c'est une urgence : une articulation chaude, gonflée avec de la fièvre doit être vue vite. Appelle le 15 si tu as très mal, des frissons ou si tu es confus.",
+  "src": "HAS ; Ameli ; NICE CKS ; Société de pathologie infectieuse de langue française",
+  "age": [
+   [
+    0,
+    3,
+    2.0
+   ],
+   [
+    3,
+    15,
+    1.0
+   ],
+   [
+    15,
+    60,
+    0.5
+   ],
+   [
+    60,
+    120,
+    1.5
+   ]
+  ],
+  "risk": {
+   "immunodep": 3,
+   "diabete": 1.8
+  },
+  "note": "Rare mais grave ; ne pas rater (fièvre + articulation chaude)."
+ },
+ "spondylarth": {
+  "s": {
+   "dosinflam": 0.8,
+   "douleurdos": 0.95,
+   "dosbas": 0.85,
+   "nuit": 0.7,
+   "articmatin": 0.7,
+   "dosmeca": 0.1,
+   "dosjambe": 0.15,
+   "progress": 0.8,
+   "duree10": 0.95,
+   "debut": 0.05,
+   "douleurarticul": 0.5,
+   "articsym": 0.1,
+   "articgonfle": 0.1,
+   "fatigue": 0.5,
+   "yeuxrouges": 0.1,
+   "oeildouleur": 0.08,
+   "fievre": 0.05,
+   "amaigri": 0.08,
+   "diarr2sem": 0.1,
+   "squames": 0.15,
+   "effort": 0.08,
+   "aggeffort": 0.1,
+   "surpoids": 0.2,
+   "recidive": 0.3,
+   "choc": 0.03,
+   "fourmill": 0.1,
+   "tendon": 0.25
+  },
+  "a": "Bouge-toi et fais des étirements doux, le mouvement te soulage mieux que le repos. Une douche chaude le matin aide.",
+  "m": "Consulte ton médecin si ton dos fait mal la nuit et est raide le matin depuis plus de 3 mois. Si un œil devient rouge, douloureux avec une vue floue, consulte vite.",
+  "src": "HAS ; Ameli ; NICE CKS ; Société française de rhumatologie ; Orphanet",
+  "age": [
+   [
+    0,
+    15,
+    0.05
+   ],
+   [
+    15,
+    20,
+    0.5
+   ],
+   [
+    20,
+    40,
+    2.5
+   ],
+   [
+    40,
+    60,
+    0.8
+   ],
+   [
+    60,
+    120,
+    0.2
+   ]
+  ],
+  "sexe": {
+   "F": 0.6,
+   "M": 1.4
+  },
+  "risk": {
+   "fumeur": 1.2
+  }
+ },
+ "bursite": {
+  "s": {
+   "douleurarticul": 0.9,
+   "articgonfle": 0.45,
+   "tendon": 0.3,
+   "articmeca": 0.6,
+   "effort": 0.35,
+   "aggeffort": 0.5,
+   "nuit": 0.3,
+   "debut": 0.3,
+   "progress": 0.5,
+   "duree10": 0.3,
+   "fievre": 0.06,
+   "peauchaude": 0.1,
+   "choc": 0.2,
+   "torsion": 0.03,
+   "articmatin": 0.08,
+   "articsym": 0.01,
+   "articorteil": 0.01,
+   "impotence": 0.1,
+   "deformation": 0.04,
+   "eruption": 0.03,
+   "fatigue": 0.04,
+   "recidive": 0.3,
+   "douleurdos": 0.08,
+   "fourmill": 0.03,
+   "surpoids": 0.3,
+   "sedentaire": 0.2
+  },
+  "a": "Repose l'articulation, évite de t'appuyer dessus et mets du froid quelques minutes. Pas de pression ni de frottement.",
+  "m": "Consulte si la douleur dure plus de quelques jours. Si la zone devient rouge, chaude et que tu as de la fièvre, consulte le jour même (risque d'infection).",
+  "src": "HAS ; Ameli ; NICE CKS ; Société française de rhumatologie",
+  "age": [
+   [
+    0,
+    15,
+    0.05
+   ],
+   [
+    15,
+    30,
+    0.6
+   ],
+   [
+    30,
+    70,
+    1.4
+   ],
+   [
+    70,
+    120,
+    1.1
+   ]
+  ],
+  "risk": {
+   "obesite": 1.2
+  }
+ },
+ "pmr": {
+  "s": {
+   "douleurarticul": 0.95,
+   "articmatin": 0.95,
+   "douleurdiffuse": 0.4,
+   "courba": 0.4,
+   "fatigue": 0.7,
+   "fievre": 0.3,
+   "amaigri": 0.35,
+   "appetit": 0.4,
+   "progress": 0.5,
+   "debut": 0.3,
+   "duree10": 0.9,
+   "nuit": 0.6,
+   "douleurcou": 0.5,
+   "douleurdos": 0.35,
+   "tete": 0.25,
+   "humeur": 0.25,
+   "sueursnuit": 0.15,
+   "articgonfle": 0.08,
+   "articsym": 0.1,
+   "articorteil": 0.01,
+   "articmeca": 0.15,
+   "claudication": 0.05,
+   "visionbaisse": 0.03,
+   "effort": 0.03,
+   "choc": 0.02,
+   "torsion": 0.01,
+   "recidive": 0.1,
+   "anxiete": 0.1,
+   "fourmill": 0.08,
+   "pale": 0.08
+  },
+  "a": "Garde tes épaules et tes hanches en mouvement avec des gestes doux. Ne reste pas immobile trop longtemps.",
+  "m": "Consulte ton médecin assez vite si tu as plus de 50 ans et des épaules ou hanches très raides le matin. Si un mal de tête nouveau, une douleur à la mâchoire en mâchant ou un trouble de la vue apparaît, va aux urgences.",
+  "src": "HAS ; Ameli ; NICE CKS ; Société française de rhumatologie ; Orphanet",
+  "age": [
+   [
+    0,
+    50,
+    0.002
+   ],
+   [
+    50,
+    60,
+    0.8
+   ],
+   [
+    60,
+    75,
+    3.0
+   ],
+   [
+    75,
+    120,
+    2.0
+   ]
+  ],
+  "sexe": {
+   "F": 2.0,
+   "M": 1.0
+  },
+  "saison": {
+   "hiver": 1.1,
+   "printemps": 1,
+   "ete": 0.9,
+   "automne": 1
+  }
+ }
+}

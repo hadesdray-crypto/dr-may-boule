@@ -1,0 +1,759 @@
+{
+ "co": {
+  "s": {
+   "tete": 0.9,
+   "tetecasque": 0.6,
+   "nausee": 0.6,
+   "vertige": 0.55,
+   "fatigue": 0.7,
+   "confus": 0.3,
+   "malaise": 0.3,
+   "perteconn": 0.12,
+   "souffle": 0.25,
+   "douleurthor": 0.15,
+   "palpit": 0.2,
+   "tachy": 0.3,
+   "vomis": 0.25,
+   "fievre": 0.03,
+   "toux": 0.05,
+   "nez": 0.04,
+   "gorge": 0.04,
+   "courba": 0.2,
+   "debut": 0.5,
+   "progress": 0.4,
+   "cohabit": 0.7,
+   "contact": 0.1,
+   "somnolent": 0.2,
+   "convulsion": 0.04,
+   "diarrhee": 0.1,
+   "ventre": 0.2,
+   "froidext": 0.1,
+   "chaleurext": 0.02,
+   "eruption": 0.02,
+   "sueursfroides": 0.1
+  },
+  "a": "Sors tout de suite à l'air frais et ouvre les fenêtres, sans rester dans la pièce. Ne rallume aucun chauffage ni appareil à combustion et ne fume pas. Le Centre antipoison peut te conseiller (numéro à consulter ; en urgence, le 15).",
+  "m": "Appelle le 15 (ou le 112) tout de suite, même si ça va mieux dehors, et prévenez les autres personnes de la maison. Le Centre antipoison peut aussi te conseiller.",
+  "src": "HAS ; Santé publique France (intoxications au CO) ; Vidal ; Centres antipoison (ANTPC)",
+  "age": [
+   [
+    0,
+    2,
+    1.5
+   ],
+   [
+    2,
+    60,
+    1
+   ],
+   [
+    60,
+    120,
+    1.2
+   ]
+  ],
+  "saison": {
+   "hiver": 3,
+   "printemps": 0.6,
+   "ete": 0.2,
+   "automne": 1.5
+  },
+  "risk": {
+   "cardiopathie": 1.5,
+   "grossesse": 1.5
+  },
+  "note": "Estimation clinique ; cluster familial et saison de chauffage très discriminants."
+ },
+ "anaphylaxie": {
+  "s": {
+   "gonflevisage": 0.5,
+   "urticaire": 0.85,
+   "eruption": 0.5,
+   "demangeaisons": 0.55,
+   "apresaliment": 0.45,
+   "piqure": 0.3,
+   "medocnew": 0.25,
+   "debut": 0.9,
+   "souffle": 0.7,
+   "siffle": 0.5,
+   "detresse": 0.3,
+   "voixrauque": 0.3,
+   "avaler": 0.4,
+   "gorge": 0.35,
+   "nausee": 0.45,
+   "vomis": 0.4,
+   "diarrhee": 0.35,
+   "ventre": 0.5,
+   "ventrecrampes": 0.4,
+   "malaise": 0.65,
+   "perteconn": 0.2,
+   "hypotens": 0.5,
+   "tachy": 0.5,
+   "vertigedebout": 0.3,
+   "pale": 0.4,
+   "sueursfroides": 0.3,
+   "confus": 0.25,
+   "cyanose": 0.1,
+   "fievre": 0.03,
+   "toux": 0.35,
+   "frhaute": 0.3,
+   "spo2bas": 0.2,
+   "recidive": 0.2,
+   "progress": 0.05,
+   "duree10": 0.01,
+   "tete": 0.2,
+   "contact": 0.03
+  },
+  "a": "Allonge-toi, jambes surélevées (ou assis si tu respires mal), et ne mange ni ne bois rien. Si tu as un stylo d'adrénaline prescrit par ton médecin, utilise-le comme on te l'a appris. Le Centre antipoison peut te conseiller (numéro à consulter ; en urgence, le 15).",
+  "m": "Appelle le 15 (ou le 112) tout de suite, c'est une urgence vitale, même si les signes se calment. Reste accompagné jusqu'à l'arrivée des secours.",
+  "src": "HAS ; Société française d'allergologie ; Vidal ; OMS (World Allergy Organization) ; NICE CKS anaphylaxie",
+  "age": [
+   [
+    0,
+    2,
+    0.6
+   ],
+   [
+    2,
+    15,
+    1.2
+   ],
+   [
+    15,
+    60,
+    1.2
+   ],
+   [
+    60,
+    120,
+    0.8
+   ]
+  ],
+  "risk": {
+   "allergie": 6,
+   "asthme": 2,
+   "fam_allergie": 1.5
+  },
+  "note": "Estimation clinique ; critères de Sampson simplifiés."
+ },
+ "angioedeme": {
+  "s": {
+   "gonflevisage": 0.97,
+   "debut": 0.8,
+   "urticaire": 0.4,
+   "demangeaisons": 0.3,
+   "eruption": 0.3,
+   "avaler": 0.3,
+   "voixrauque": 0.25,
+   "souffle": 0.2,
+   "siffle": 0.1,
+   "detresse": 0.05,
+   "medocnew": 0.3,
+   "apresaliment": 0.25,
+   "piqure": 0.1,
+   "recidive": 0.4,
+   "fievre": 0.03,
+   "gorge": 0.2,
+   "toux": 0.1,
+   "dentmal": 0.03,
+   "gonflejoue": 0.1,
+   "oeildouleur": 0.02,
+   "ventre": 0.25,
+   "malaise": 0.05,
+   "hypotens": 0.05,
+   "tachy": 0.1,
+   "progress": 0.15,
+   "duree10": 0.05,
+   "contact": 0.03,
+   "hypertens": 0.4
+  },
+  "a": "Arrête de manger et de boire, reste assis et calme, et surveille ta respiration et ta voix. Ne prends aucun nouveau médicament. Le Centre antipoison peut te conseiller (numéro à consulter ; en urgence, le 15).",
+  "m": "Appelle le 15 (ou le 112) tout de suite, surtout si la langue, la gorge ou la voix sont touchées ou si tu respires mal. Même si c'est léger, un avis médical rapide est nécessaire.",
+  "src": "HAS ; Société française d'allergologie ; Vidal (IEC et angiœdème) ; Orphanet (angiœdème héréditaire)",
+  "age": [
+   [
+    0,
+    2,
+    0.4
+   ],
+   [
+    2,
+    15,
+    0.6
+   ],
+   [
+    15,
+    120,
+    1
+   ]
+  ],
+  "risk": {
+   "allergie": 2.5,
+   "hta": 2,
+   "fam_allergie": 1.3
+  },
+  "note": "Estimation clinique ; cause allergique, médicamenteuse (IEC) ou héréditaire non distinguées."
+ },
+ "coupchaleur": {
+  "s": {
+   "chaleurext": 0.9,
+   "effort": 0.5,
+   "fievre": 0.85,
+   "fievre39": 0.7,
+   "confus": 0.5,
+   "somnolent": 0.4,
+   "tete": 0.55,
+   "nausee": 0.55,
+   "vomis": 0.3,
+   "malaise": 0.5,
+   "perteconn": 0.2,
+   "convulsion": 0.1,
+   "tachy": 0.55,
+   "frhaute": 0.4,
+   "hypotens": 0.35,
+   "deshydrat": 0.5,
+   "soif": 0.5,
+   "crampes": 0.4,
+   "courba": 0.4,
+   "fatigue": 0.7,
+   "vertige": 0.35,
+   "diarrhee": 0.15,
+   "debut": 0.5,
+   "progress": 0.3,
+   "toux": 0.03,
+   "gorge": 0.03,
+   "nez": 0.03,
+   "contact": 0.03,
+   "hypotherm": 0.01,
+   "froidext": 0.01,
+   "boutons": 0.05,
+   "brulurecut": 0.1,
+   "jeun": 0.05
+  },
+  "a": "Mets-toi à l'ombre ou au frais, enlève les vêtements en trop et rafraîchis le corps avec de l'eau fraîche (pas glacée) et un ventilateur. Si tu es bien réveillé, bois de l'eau fraîche par petites gorgées.",
+  "m": "Appelle le 15 (ou le 112) tout de suite : le corps trop chaud peut abîmer le cerveau et les organes. Continue de rafraîchir en attendant les secours.",
+  "src": "HAS ; Santé publique France (canicule) ; Ameli ; Vidal ; Société française de médecine d'urgence",
+  "age": [
+   [
+    0,
+    2,
+    3
+   ],
+   [
+    2,
+    15,
+    0.8
+   ],
+   [
+    15,
+    65,
+    0.8
+   ],
+   [
+    65,
+    120,
+    3
+   ]
+  ],
+  "saison": {
+   "hiver": 0.02,
+   "printemps": 0.5,
+   "ete": 4,
+   "automne": 0.2
+  },
+  "risk": {
+   "cardiopathie": 1.5,
+   "diabete": 1.3,
+   "obesite": 1.5,
+   "alcool": 1.5
+  },
+  "note": "Estimation clinique ; coup de chaleur d'effort et classique mélangés."
+ },
+ "intoxalim": {
+  "s": {
+   "nausee": 0.9,
+   "vomis": 0.55,
+   "diarrhee": 0.85,
+   "ventre": 0.85,
+   "ventrecrampes": 0.65,
+   "fievre": 0.45,
+   "fievre39": 0.15,
+   "frissons": 0.3,
+   "fatigue": 0.55,
+   "courba": 0.3,
+   "tete": 0.35,
+   "appetit": 0.55,
+   "debut": 0.7,
+   "alimsuspect": 0.5,
+   "repascollect": 0.5,
+   "contact": 0.3,
+   "sellesang": 0.05,
+   "deshydrat": 0.2,
+   "soif": 0.25,
+   "diarr2sem": 0.02,
+   "duree10": 0.03,
+   "vomisang": 0.01,
+   "toux": 0.03,
+   "gorge": 0.03,
+   "nez": 0.03,
+   "fid": 0.08,
+   "ventredur": 0.02,
+   "ventregonfle": 0.2,
+   "voyage": 0.1,
+   "malaise": 0.12,
+   "confus": 0.02,
+   "jaunisse": 0.01,
+   "douleurflanc": 0.02,
+   "pipi": 0.02,
+   "progress": 0.1
+  },
+  "a": "Bois souvent de petites gorgées d'eau (ou de soluté de réhydratation) et mange léger quand la faim revient. Lave-toi bien les mains et repose-toi.",
+  "m": "Pas d'urgence si ça s'améliore en 2 à 3 jours : consulte si tu as du sang dans les selles, une forte fièvre, si tu ne peux plus rien boire ou si tu es très faible. Pour un bébé, une personne âgée ou une femme enceinte, demande vite un avis.",
+  "src": "HAS ; Santé publique France (toxi-infections alimentaires) ; Ameli ; NICE CKS gastroenteritis",
+  "age": [
+   [
+    0,
+    2,
+    1.3
+   ],
+   [
+    2,
+    15,
+    1
+   ],
+   [
+    15,
+    65,
+    1
+   ],
+   [
+    65,
+    120,
+    1.2
+   ]
+  ],
+  "saison": {
+   "hiver": 0.7,
+   "printemps": 1,
+   "ete": 1.8,
+   "automne": 0.9
+  },
+  "risk": {
+   "immunodep": 1.5,
+   "grossesse": 1.3
+  },
+  "inc": [
+   0,
+   3
+  ],
+  "note": "Estimation clinique ; difficile à distinguer d'une gastro virale."
+ },
+ "brulure": {
+  "s": {
+   "brulurecut": 0.97,
+   "piqure": 0.05,
+   "vesicules": 0.5,
+   "eruption": 0.5,
+   "debut": 0.9,
+   "peauchaude": 0.1,
+   "fievre": 0.05,
+   "choc": 0.05,
+   "douleurarticul": 0.03,
+   "tete": 0.05,
+   "nausee": 0.08,
+   "malaise": 0.05,
+   "demangeaisons": 0.2,
+   "chaleurext": 0.1,
+   "fatigue": 0.1,
+   "tachy": 0.05,
+   "contact": 0.02,
+   "toux": 0.02,
+   "gorge": 0.02,
+   "effort": 0.05
+  },
+  "a": "Passe la zone sous l'eau tiède à fraîche (pas glacée) pendant au moins 10 minutes, retire bagues et vêtements non collés. Ne mets ni beurre, ni dentifrice, ni glace, et ne crève pas les cloques.",
+  "m": "Consulte vite (aujourd'hui) si la brûlure est grande, profonde, sur le visage, les mains, les parties intimes ou chez un enfant ; appelle le 15 si elle est étendue ou si tu as du mal à respirer.",
+  "src": "HAS ; Ameli ; Société française d'étude et de traitement des brûlures ; Vidal",
+  "age": [
+   [
+    0,
+    5,
+    3
+   ],
+   [
+    5,
+    15,
+    1.2
+   ],
+   [
+    15,
+    65,
+    1
+   ],
+   [
+    65,
+    120,
+    1
+   ]
+  ],
+  "risk": {
+   "diabete": 1.2
+  },
+  "note": "Estimation clinique."
+ },
+ "coupsoleil": {
+  "s": {
+   "brulurecut": 0.95,
+   "chaleurext": 0.85,
+   "eruption": 0.8,
+   "vesicules": 0.25,
+   "peauchaude": 0.1,
+   "demangeaisons": 0.3,
+   "fievre": 0.15,
+   "frissons": 0.12,
+   "tete": 0.3,
+   "nausee": 0.15,
+   "fatigue": 0.3,
+   "debut": 0.4,
+   "progress": 0.5,
+   "yeuxrouges": 0.05,
+   "yeuxlarmes": 0.1,
+   "courba": 0.1,
+   "soif": 0.15,
+   "deshydrat": 0.05,
+   "confus": 0.02,
+   "contact": 0.02,
+   "toux": 0.02,
+   "gorge": 0.02,
+   "nez": 0.02,
+   "diarrhee": 0.03,
+   "recidive": 0.3,
+   "malaise": 0.05,
+   "duree10": 0.02
+  },
+  "a": "Reste à l'ombre, prends une douche fraîche et mets de la crème apaisante après-soleil. Bois beaucoup d'eau et couvre la peau brûlée.",
+  "m": "Consulte si tu as beaucoup de cloques, de la fièvre, des vomissements, de la confusion, ou si c'est un bébé ou un jeune enfant. Sinon ça passe en quelques jours.",
+  "src": "Ameli ; Société française de dermatologie ; HAS ; NICE CKS sunburn",
+  "age": [
+   [
+    0,
+    2,
+    0.5
+   ],
+   [
+    2,
+    15,
+    1.2
+   ],
+   [
+    15,
+    60,
+    1.2
+   ],
+   [
+    60,
+    120,
+    0.6
+   ]
+  ],
+  "saison": {
+   "hiver": 0.1,
+   "printemps": 1.5,
+   "ete": 4,
+   "automne": 0.3
+  },
+  "risk": {},
+  "note": "Estimation clinique."
+ },
+ "hypothermie": {
+  "s": {
+   "froidext": 0.7,
+   "hypotherm": 0.9,
+   "frilosite": 0.3,
+   "tremblement": 0.6,
+   "confus": 0.5,
+   "somnolent": 0.5,
+   "perteconn": 0.2,
+   "malaise": 0.3,
+   "brady": 0.4,
+   "tachy": 0.1,
+   "hypotens": 0.4,
+   "fatigue": 0.65,
+   "parole": 0.35,
+   "equilibre": 0.4,
+   "vertige": 0.1,
+   "debut": 0.3,
+   "progress": 0.5,
+   "fievre": 0.01,
+   "fievre39": 0.01,
+   "sueursnuit": 0.01,
+   "chaleurext": 0.01,
+   "cyanose": 0.15,
+   "alcool": 0.3,
+   "jeun": 0.2,
+   "toux": 0.05,
+   "nausee": 0.15,
+   "souffle": 0.1,
+   "frissons": 0.5,
+   "pale": 0.5,
+   "fourmill": 0.2
+  },
+  "a": "Mets la personne au sec, à l'abri du vent, enlève les vêtements mouillés et couvre-la avec des couvertures. Ne la frotte pas fort et ne la fais pas boire d'alcool ; si elle est bien réveillée, une boisson chaude sucrée est possible.",
+  "m": "Appelle le 15 (ou le 112) tout de suite, surtout si la personne est confuse, très endormie ou ne frissonne plus. Manipule-la doucement en attendant.",
+  "src": "HAS ; Société française de médecine d'urgence ; Vidal ; Merck Manual (hypothermie)",
+  "age": [
+   [
+    0,
+    2,
+    4
+   ],
+   [
+    2,
+    15,
+    0.7
+   ],
+   [
+    15,
+    65,
+    0.8
+   ],
+   [
+    65,
+    120,
+    3
+   ]
+  ],
+  "saison": {
+   "hiver": 4,
+   "printemps": 0.6,
+   "ete": 0.2,
+   "automne": 1
+  },
+  "risk": {
+   "alcool": 3,
+   "diabete": 1.5,
+   "thyroide": 1.5
+  },
+  "note": "Estimation clinique ; très rare en consultation."
+ },
+ "intoxmedoc": {
+  "s": {
+   "somnolent": 0.6,
+   "confus": 0.55,
+   "nausee": 0.55,
+   "vomis": 0.4,
+   "vertige": 0.5,
+   "malaise": 0.4,
+   "perteconn": 0.3,
+   "tachy": 0.35,
+   "brady": 0.2,
+   "hypotens": 0.3,
+   "frhaute": 0.2,
+   "souffle": 0.1,
+   "convulsion": 0.1,
+   "tete": 0.4,
+   "fatigue": 0.55,
+   "medocnew": 0.4,
+   "idees": 0.3,
+   "humeur": 0.35,
+   "anxiete": 0.3,
+   "stress": 0.4,
+   "alcool": 0.3,
+   "debut": 0.65,
+   "ventre": 0.4,
+   "diarrhee": 0.1,
+   "fievre": 0.08,
+   "toux": 0.03,
+   "gorge": 0.03,
+   "nez": 0.02,
+   "hypogly": 0.1,
+   "tremblement": 0.2,
+   "parole": 0.3,
+   "equilibre": 0.4,
+   "pale": 0.2,
+   "contact": 0.02,
+   "progress": 0.1,
+   "acouphene": 0.15
+  },
+  "a": "Ne fais pas vomir et ne donne rien à boire ni à manger. Garde les boîtes et les médicaments pour les montrer aux secours, et reste avec la personne en la tenant sur le côté si elle est endormie. Le Centre antipoison peut te conseiller (numéro à consulter ; en urgence, le 15).",
+  "m": "Appelle le 15 (ou le 112) tout de suite, même si la personne semble aller bien : certains effets arrivent plus tard. Le Centre antipoison peut aussi te conseiller.",
+  "src": "Centres antipoison (ANTPC) ; HAS ; Société française de médecine d'urgence ; Vidal",
+  "age": [
+   [
+    0,
+    2,
+    1.5
+   ],
+   [
+    2,
+    6,
+    2.5
+   ],
+   [
+    6,
+    15,
+    0.8
+   ],
+   [
+    15,
+    65,
+    1.3
+   ],
+   [
+    65,
+    120,
+    1.2
+   ]
+  ],
+  "risk": {
+   "depression_atcd": 2.5,
+   "alcool": 1.5
+  },
+  "note": "Estimation clinique ; accident chez l'enfant et geste volontaire chez l'adulte mélangés. Question d'idées noires à prendre avec soin."
+ },
+ "intoxalcool": {
+  "s": {
+   "alcool": 0.85,
+   "confus": 0.5,
+   "somnolent": 0.5,
+   "equilibre": 0.7,
+   "parole": 0.6,
+   "nausee": 0.55,
+   "vomis": 0.45,
+   "vertige": 0.5,
+   "malaise": 0.3,
+   "perteconn": 0.15,
+   "tete": 0.3,
+   "tachy": 0.25,
+   "hypotherm": 0.2,
+   "froidext": 0.1,
+   "hypotens": 0.15,
+   "brady": 0.05,
+   "fatigue": 0.45,
+   "debut": 0.4,
+   "fievre": 0.03,
+   "toux": 0.03,
+   "gorge": 0.03,
+   "nez": 0.02,
+   "choccrane": 0.15,
+   "choc": 0.2,
+   "convulsion": 0.03,
+   "idees": 0.05,
+   "diarrhee": 0.1,
+   "ventre": 0.15,
+   "tremblement": 0.2,
+   "vomisang": 0.03,
+   "contact": 0.03,
+   "progress": 0.2,
+   "jeun": 0.1
+  },
+  "a": "Ne laisse pas la personne seule, couche-la sur le côté (position latérale de sécurité) et couvre-la. Ne la fais pas vomir, ne lui donne ni café ni nourriture.",
+  "m": "Va aux urgences ou appelle le 15 si la personne ne réagit pas bien, vomit sans arrêt, a reçu un coup sur la tête, respire mal ou a mélangé de l'alcool avec des médicaments ou drogues.",
+  "src": "HAS (mésusage d'alcool) ; Santé publique France ; Société française de médecine d'urgence ; Vidal",
+  "age": [
+   [
+    0,
+    12,
+    0.02
+   ],
+   [
+    12,
+    18,
+    1.2
+   ],
+   [
+    18,
+    50,
+    1.3
+   ],
+   [
+    50,
+    120,
+    0.8
+   ]
+  ],
+  "sexe": {
+   "F": 0.7,
+   "M": 1.3
+  },
+  "risk": {
+   "alcool": 4,
+   "depression_atcd": 1.3
+  },
+  "note": "Estimation clinique."
+ },
+ "champignons": {
+  "s": {
+   "apresaliment": 0.65,
+   "nausee": 0.9,
+   "vomis": 0.7,
+   "diarrhee": 0.8,
+   "ventre": 0.85,
+   "ventrecrampes": 0.6,
+   "repascollect": 0.4,
+   "alimsuspect": 0.5,
+   "debut": 0.5,
+   "deshydrat": 0.35,
+   "soif": 0.3,
+   "fatigue": 0.45,
+   "tete": 0.3,
+   "sueursfroides": 0.25,
+   "confus": 0.15,
+   "somnolent": 0.15,
+   "jaunisse": 0.08,
+   "malaise": 0.2,
+   "tachy": 0.3,
+   "hypotens": 0.15,
+   "vertige": 0.2,
+   "fievre": 0.1,
+   "toux": 0.02,
+   "gorge": 0.03,
+   "nez": 0.02,
+   "contact": 0.1,
+   "sellesang": 0.05,
+   "vomisang": 0.02,
+   "convulsion": 0.03,
+   "saison": 0.1,
+   "progress": 0.1,
+   "diarr2sem": 0.02,
+   "pipi": 0.02
+  },
+  "a": "Garde les restes de champignons (même cuits ou nettoyés) dans un sac au frais, pour les montrer. Ne te fais pas vomir, ne mange plus rien de cette cueillette et préviens les autres personnes qui en ont mangé. Le Centre antipoison peut te conseiller (numéro à consulter ; en urgence, le 15).",
+  "m": "Va aux urgences ou appelle le 15 le plus vite possible, même si tu te sens mieux : certains champignons font des dégâts au foie après un temps sans symptômes. Le Centre antipoison peut te conseiller.",
+  "src": "Centres antipoison (ANTPC) ; Santé publique France (intoxications par champignons) ; HAS ; Vidal",
+  "age": [
+   [
+    0,
+    2,
+    0.8
+   ],
+   [
+    2,
+    6,
+    1.5
+   ],
+   [
+    6,
+    15,
+    0.8
+   ],
+   [
+    15,
+    120,
+    1
+   ]
+  ],
+  "saison": {
+   "hiver": 0.05,
+   "printemps": 0.3,
+   "ete": 1,
+   "automne": 4
+  },
+  "risk": {},
+  "inc": [
+   0,
+   1
+  ],
+  "note": "Estimation clinique ; délai long avant symptômes = signe de gravité (phalloïdien)."
+ }
+}

@@ -1,0 +1,187 @@
+[
+ {
+  "id": "fissure",
+  "n": "Fissure anale",
+  "fam": "digestif"
+ },
+ {
+  "id": "intolactose",
+  "n": "Intolérance au lactose",
+  "fam": "digestif"
+ },
+ {
+  "id": "coeliaque",
+  "n": "Intolérance au gluten (maladie cœliaque)",
+  "fam": "digestif"
+ },
+ {
+  "id": "mici",
+  "n": "Maladie de Crohn ou colite inflammatoire",
+  "fam": "digestif"
+ },
+ {
+  "id": "hernie",
+  "n": "Hernie",
+  "fam": "digestif"
+ },
+ {
+  "id": "hemodig",
+  "n": "Saignement digestif grave",
+  "fam": "digestif"
+ },
+ {
+  "id": "oxyures",
+  "n": "Oxyures (vers)",
+  "fam": "digestif"
+ },
+ {
+  "id": "colique_rein",
+  "n": "Colique néphrétique (calcul du rein)",
+  "fam": "uro-genital"
+ },
+ {
+  "id": "pyelo",
+  "n": "Pyélonéphrite (infection du rein)",
+  "fam": "uro-genital"
+ },
+ {
+  "id": "prostatite",
+  "n": "Prostatite",
+  "fam": "uro-genital"
+ },
+ {
+  "id": "epididymite",
+  "n": "Épididymite",
+  "fam": "uro-genital"
+ },
+ {
+  "id": "torsion",
+  "n": "Torsion du testicule",
+  "fam": "uro-genital"
+ },
+ {
+  "id": "istbact",
+  "n": "IST fréquente (chlamydia, gonocoque)",
+  "fam": "uro-genital"
+ },
+ {
+  "id": "herpesgen",
+  "n": "Herpès génital",
+  "fam": "uro-genital"
+ },
+ {
+  "id": "balanite",
+  "n": "Balanite (irritation du gland)",
+  "fam": "uro-genital"
+ },
+ {
+  "id": "retenturine",
+  "n": "Rétention d'urine",
+  "fam": "uro-genital"
+ },
+ {
+  "id": "incontinence",
+  "n": "Fuites urinaires",
+  "fam": "uro-genital"
+ },
+ {
+  "id": "vaginose",
+  "n": "Vaginose bactérienne",
+  "fam": "femme-grossesse"
+ },
+ {
+  "id": "mycosevag",
+  "n": "Mycose vaginale",
+  "fam": "femme-grossesse"
+ },
+ {
+  "id": "endometriose",
+  "n": "Endométriose",
+  "fam": "femme-grossesse"
+ },
+ {
+  "id": "sopk",
+  "n": "Syndrome des ovaires polykystiques",
+  "fam": "femme-grossesse"
+ },
+ {
+  "id": "dysmenorrhee",
+  "n": "Règles douloureuses",
+  "fam": "femme-grossesse"
+ },
+ {
+  "id": "menorragie",
+  "n": "Règles très abondantes",
+  "fam": "femme-grossesse"
+ },
+ {
+  "id": "kysteovaire",
+  "n": "Kyste de l'ovaire",
+  "fam": "femme-grossesse"
+ },
+ {
+  "id": "infpelv",
+  "n": "Infection pelvienne (annexite)",
+  "fam": "femme-grossesse"
+ },
+ {
+  "id": "menopause",
+  "n": "Ménopause",
+  "fam": "femme-grossesse"
+ },
+ {
+  "id": "grossessedeb",
+  "n": "Grossesse débutante",
+  "fam": "femme-grossesse"
+ },
+ {
+  "id": "nauseegross",
+  "n": "Nausées de grossesse",
+  "fam": "femme-grossesse"
+ },
+ {
+  "id": "fausscouche",
+  "n": "Fausse couche possible",
+  "fam": "femme-grossesse"
+ },
+ {
+  "id": "geu",
+  "n": "Grossesse extra-utérine",
+  "fam": "femme-grossesse"
+ },
+ {
+  "id": "preeclampsie",
+  "n": "Pré-éclampsie (grossesse avec tension haute)",
+  "fam": "femme-grossesse"
+ },
+ {
+  "id": "mastite",
+  "n": "Mastite (infection du sein)",
+  "fam": "femme-grossesse"
+ },
+ {
+  "id": "avc",
+  "n": "AVC (accident vasculaire cérébral)",
+  "fam": "neuro"
+ },
+ {
+  "id": "ait",
+  "n": "AIT (mini-AVC)",
+  "fam": "neuro"
+ },
+ {
+  "id": "hemorragiemen",
+  "n": "Hémorragie cérébrale ou méningée",
+  "fam": "neuro"
+ },
+ {
+  "id": "migraineaura",
+  "n": "Migraine avec aura",
+  "fam": "neuro"
+ },
+ {
+  "id": "grappe",
+  "n": "Céphalée en grappe",
+  "fam": "neuro"
+ }
+]

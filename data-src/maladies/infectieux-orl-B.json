@@ -1,0 +1,1006 @@
+{
+ "aphtes": {
+  "s": {
+   "aphtes": 0.97,
+   "fievre": 0.05,
+   "gorge": 0.15,
+   "avaler": 0.3,
+   "dentmal": 0.15,
+   "recidive": 0.55,
+   "stress": 0.4,
+   "fatigue": 0.1,
+   "ganglions": 0.05,
+   "nez": 0.08,
+   "toux": 0.05,
+   "boutons": 0.02,
+   "bouchemainpied": 0.03,
+   "purpura": 0.01,
+   "duree10": 0.1,
+   "progress": 0.4,
+   "debut": 0.2,
+   "contact": 0.15,
+   "collectivite": 0.1,
+   "appetit": 0.25,
+   "ulcerationgen": 0.05,
+   "diarrhee": 0.05,
+   "amaigri": 0.03,
+   "immuno": 0.05,
+   "medocnew": 0.08
+  },
+  "a": "Évite les aliments acides, salés ou piquants et les boissons très chaudes. Un brossage doux de la bouche aide, et ça passe tout seul.",
+  "m": "Si ça dure plus de 2 semaines, si c'est très gros ou si ça revient tout le temps, va voir ton médecin ou ton dentiste.",
+  "src": "HAS ; NICE CKS Aphthous ulcer ; Ameli ; Vidal",
+  "age": [
+   [
+    0,
+    3,
+    0.2
+   ],
+   [
+    3,
+    10,
+    0.8
+   ],
+   [
+    10,
+    40,
+    1.3
+   ],
+   [
+    40,
+    120,
+    0.8
+   ]
+  ],
+  "note": "Estimations cliniques ; aphtes très fréquents mais peu consultés."
+ },
+ "mono": {
+  "s": {
+   "fievre": 0.8,
+   "fievre39": 0.3,
+   "gorge": 0.8,
+   "avaler": 0.4,
+   "plaquesgorge": 0.4,
+   "ganglions": 0.85,
+   "fatigue": 0.95,
+   "courba": 0.4,
+   "tete": 0.5,
+   "appetit": 0.6,
+   "ventre": 0.2,
+   "ventregauche": 0.05,
+   "toux": 0.2,
+   "nez": 0.15,
+   "eruption": 0.1,
+   "boutons": 0.08,
+   "jaunisse": 0.05,
+   "duree10": 0.5,
+   "progress": 0.7,
+   "debut": 0.1,
+   "contact": 0.2,
+   "collectivite": 0.3,
+   "frissons": 0.3,
+   "sueursnuit": 0.1,
+   "nausee": 0.15,
+   "diarrhee": 0.05,
+   "oreille": 0.05,
+   "ganglionsaut": 0.3,
+   "medocnew": 0.1,
+   "voixrauque": 0.1,
+   "touxquintes": 0.01,
+   "purpura": 0.02
+  },
+  "a": "Repose-toi, bois beaucoup et évite les sports de contact et les efforts violents pendant plusieurs semaines. La fatigue peut durer longtemps.",
+  "m": "Va voir ton médecin dans les jours qui viennent pour confirmer la piste. Si tu as très mal au ventre à gauche, du mal à respirer ou à avaler, consulte vite.",
+  "src": "HAS ; NICE CKS Glandular fever ; Ameli ; Santé publique France",
+  "age": [
+   [
+    0,
+    5,
+    0.3
+   ],
+   [
+    5,
+    15,
+    1.5
+   ],
+   [
+    15,
+    25,
+    4
+   ],
+   [
+    25,
+    40,
+    0.8
+   ],
+   [
+    40,
+    120,
+    0.15
+   ]
+  ],
+  "inc": [
+   30,
+   50
+  ],
+  "note": "Rate à surveiller : conseil prudent sur sports."
+ },
+ "scarlatine": {
+  "s": {
+   "fievre": 0.9,
+   "fievre39": 0.3,
+   "gorge": 0.9,
+   "avaler": 0.5,
+   "plaquesgorge": 0.3,
+   "langueframb": 0.6,
+   "eruption": 0.95,
+   "boutons": 0.4,
+   "demangeaisons": 0.3,
+   "ganglions": 0.45,
+   "tete": 0.5,
+   "nausee": 0.4,
+   "vomis": 0.25,
+   "ventre": 0.3,
+   "debut": 0.45,
+   "toux": 0.1,
+   "nez": 0.1,
+   "eternue": 0.05,
+   "contact": 0.5,
+   "collectivite": 0.5,
+   "frissons": 0.3,
+   "appetit": 0.5,
+   "fatigue": 0.5,
+   "voixrauque": 0.05,
+   "yeuxrouges": 0.03,
+   "vesicules": 0.02,
+   "purpura": 0.02,
+   "joues": 0.2,
+   "oreille": 0.08
+  },
+  "a": "Repose-toi, bois et reste à la maison. Lave-toi bien les mains et ne partage pas tes verres.",
+  "m": "Va voir un médecin dans la journée ou le lendemain : un test de la gorge et des antibiotiques peuvent être utiles. Reste à la maison jusqu'à ce qu'il te dise que tu peux retourner à l'école.",
+  "src": "HAS ; NICE CKS Scarlet fever ; Santé publique France ; Ameli",
+  "age": [
+   [
+    0,
+    2,
+    0.2
+   ],
+   [
+    2,
+    5,
+    1.5
+   ],
+   [
+    5,
+    12,
+    4
+   ],
+   [
+    12,
+    20,
+    1
+   ],
+   [
+    20,
+    120,
+    0.2
+   ]
+  ],
+  "saison": {
+   "hiver": 1.3,
+   "printemps": 1.3,
+   "ete": 0.5,
+   "automne": 1
+  },
+  "inc": [
+   1,
+   4
+  ]
+ },
+ "oreillons": {
+  "s": {
+   "gonflejoue": 0.85,
+   "fievre": 0.6,
+   "fievre39": 0.15,
+   "oreille": 0.5,
+   "avaler": 0.3,
+   "gorge": 0.3,
+   "tete": 0.5,
+   "courba": 0.4,
+   "fatigue": 0.6,
+   "appetit": 0.5,
+   "testicule": 0.1,
+   "ganglions": 0.15,
+   "toux": 0.05,
+   "nez": 0.08,
+   "eruption": 0.03,
+   "nuque": 0.03,
+   "ventre": 0.1,
+   "nausee": 0.2,
+   "contact": 0.5,
+   "collectivite": 0.6,
+   "debut": 0.2,
+   "progress": 0.7,
+   "surdite": 0.03,
+   "plaquesgorge": 0.02,
+   "vomis": 0.08,
+   "purpura": 0.01
+  },
+  "a": "Mange mou, bois beaucoup et reste à la maison. Évite les aliments acides qui font saliver et fais attention de ne pas contaminer les autres.",
+  "m": "Va voir ton médecin, il doit confirmer la piste et le déclarer. Consulte vite si tu as mal à la tête avec la nuque raide, mal au ventre fort ou un testicule gonflé.",
+  "src": "HAS ; Santé publique France ; Ameli ; NICE CKS Mumps",
+  "age": [
+   [
+    0,
+    2,
+    0.3
+   ],
+   [
+    2,
+    5,
+    0.8
+   ],
+   [
+    5,
+    20,
+    1.8
+   ],
+   [
+    20,
+    30,
+    1
+   ],
+   [
+    30,
+    120,
+    0.5
+   ]
+  ],
+  "saison": {
+   "hiver": 1.5,
+   "printemps": 1.5,
+   "ete": 0.6,
+   "automne": 0.8
+  },
+  "inc": [
+   12,
+   25
+  ],
+  "note": "Rare en France mais en résurgence chez jeunes adultes vaccinés partiellement."
+ },
+ "rougeole": {
+  "s": {
+   "fievre": 0.98,
+   "fievre39": 0.55,
+   "eruption": 0.97,
+   "rougeolepro": 0.6,
+   "yeuxrouges": 0.55,
+   "yeuxlarmes": 0.4,
+   "lumiere": 0.3,
+   "toux": 0.7,
+   "nez": 0.65,
+   "eternue": 0.4,
+   "gorge": 0.3,
+   "fatigue": 0.65,
+   "appetit": 0.5,
+   "diarrhee": 0.25,
+   "courba": 0.4,
+   "tete": 0.4,
+   "contact": 0.5,
+   "collectivite": 0.4,
+   "voyage": 0.25,
+   "debut": 0.1,
+   "progress": 0.7,
+   "boutons": 0.3,
+   "demangeaisons": 0.15,
+   "ganglions": 0.2,
+   "oreille": 0.15,
+   "soufflerepos": 0.08,
+   "purpura": 0.02,
+   "nuque": 0.02,
+   "vesicules": 0.02,
+   "aphtes": 0.1
+  },
+  "a": "Reste à la maison et à l'écart des autres, surtout des bébés, des femmes enceintes et des personnes non vaccinées. Bois beaucoup et repose-toi.",
+  "m": "Appelle ton médecin avant de venir (pour ne pas contaminer la salle d'attente). Consulte vite si tu respires mal, si tu es très somnolent ou si tu as très mal à la tête.",
+  "src": "HAS ; Santé publique France ; OMS ; Ameli ; NICE CKS Measles",
+  "age": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    5,
+    2.5
+   ],
+   [
+    5,
+    15,
+    1.2
+   ],
+   [
+    15,
+    35,
+    1.5
+   ],
+   [
+    35,
+    120,
+    0.5
+   ]
+  ],
+  "saison": {
+   "hiver": 1.5,
+   "printemps": 1.5,
+   "ete": 0.6,
+   "automne": 0.8
+  },
+  "inc": [
+   8,
+   14
+  ],
+  "risk": {
+   "immunodep": 2,
+   "grossesse": 1.5
+  },
+  "note": "Non vacciné très déterminant mais pas de facteur dédié."
+ },
+ "rubeole": {
+  "s": {
+   "eruption": 0.9,
+   "fievre": 0.4,
+   "fievre39": 0.03,
+   "ganglions": 0.7,
+   "gorge": 0.3,
+   "nez": 0.3,
+   "toux": 0.2,
+   "yeuxrouges": 0.25,
+   "douleurarticul": 0.3,
+   "articsym": 0.15,
+   "tete": 0.3,
+   "fatigue": 0.3,
+   "courba": 0.2,
+   "appetit": 0.15,
+   "contact": 0.5,
+   "collectivite": 0.5,
+   "debut": 0.3,
+   "progress": 0.5,
+   "boutons": 0.4,
+   "demangeaisons": 0.2,
+   "rougeolepro": 0.2,
+   "lumiere": 0.03,
+   "purpura": 0.01,
+   "vesicules": 0.01,
+   "voyage": 0.1,
+   "ganglionsaut": 0.3,
+   "grossesse": 0.05
+  },
+  "a": "Repose-toi et évite tout contact avec une femme enceinte. Reste à la maison pendant l'éruption.",
+  "m": "Va voir ton médecin pour confirmer la piste. Si tu es enceinte ou en contact avec une femme enceinte, préviens ton médecin tout de suite.",
+  "src": "HAS ; Santé publique France ; OMS ; Ameli",
+  "age": [
+   [
+    0,
+    2,
+    0.4
+   ],
+   [
+    2,
+    15,
+    1.5
+   ],
+   [
+    15,
+    40,
+    1.5
+   ],
+   [
+    40,
+    120,
+    0.4
+   ]
+  ],
+  "inc": [
+   14,
+   21
+  ],
+  "risk": {
+   "grossesse": 1
+  },
+  "note": "Très rare en France (vaccination) ; a priori très faible."
+ },
+ "epiglottite": {
+  "s": {
+   "gorge": 0.95,
+   "avaler": 0.95,
+   "fievre": 0.9,
+   "fievre39": 0.45,
+   "debut": 0.75,
+   "voixrauque": 0.5,
+   "souffle": 0.55,
+   "soufflerepos": 0.5,
+   "detresse": 0.35,
+   "frhaute": 0.5,
+   "toux": 0.1,
+   "touxaboie": 0.03,
+   "nez": 0.15,
+   "somnolent": 0.2,
+   "tachy": 0.5,
+   "cyanose": 0.1,
+   "spo2bas": 0.2,
+   "fatigue": 0.5,
+   "gonflevisage": 0.05,
+   "plaquesgorge": 0.1,
+   "ganglions": 0.3,
+   "appetit": 0.5,
+   "progress": 0.15,
+   "duree10": 0.02,
+   "eruption": 0.02,
+   "gonflejoue": 0.03,
+   "immuno": 0.1
+  },
+  "a": "Reste assis, penché en avant si ça t'aide, calme, sans rien manger ni boire. Ne force surtout pas pour regarder au fond de la gorge.",
+  "m": "Appelle le 15 (ou le 112) tout de suite : la gorge peut se boucher. Ne t'allonge pas et ne mets rien dans la bouche.",
+  "src": "HAS ; NICE CKS Epiglottitis ; SFAR ; Merck Manual",
+  "age": [
+   [
+    0,
+    2,
+    1.5
+   ],
+   [
+    2,
+    7,
+    3
+   ],
+   [
+    7,
+    15,
+    1
+   ],
+   [
+    15,
+    120,
+    1
+   ]
+  ],
+  "note": "Rare depuis le vaccin Hib ; adulte plus fréquent qu'avant. Valeurs estimées."
+ },
+ "candidose": {
+  "s": {
+   "gorge": 0.4,
+   "avaler": 0.4,
+   "aphtes": 0.5,
+   "fievre": 0.05,
+   "dentmal": 0.1,
+   "appetit": 0.3,
+   "bloque": 0.1,
+   "refusbib": 0.4,
+   "dentsbebe": 0.05,
+   "medocnew": 0.4,
+   "immuno": 0.25,
+   "diabeteconnu": 0.2,
+   "progress": 0.5,
+   "debut": 0.1,
+   "duree10": 0.4,
+   "recidive": 0.3,
+   "plaquesgorge": 0.4,
+   "ganglions": 0.03,
+   "toux": 0.08,
+   "nez": 0.05,
+   "eruption": 0.02,
+   "ecoulement": 0.03,
+   "demangintime": 0.03,
+   "fatigue": 0.15,
+   "amaigri": 0.08,
+   "contact": 0.05,
+   "voixrauque": 0.15,
+   "vesicules": 0.02,
+   "pleurs": 0.2,
+   "regurg": 0.15
+  },
+  "a": "Brosse-toi doucement les dents et la langue, rince-toi la bouche après les repas. Évite le sucre en trop.",
+  "m": "Va voir ton médecin ou ton dentiste pour confirmer la piste : un traitement antifongique est souvent nécessaire. Consulte vite si tu as du mal à avaler ou de la fièvre.",
+  "src": "HAS ; NICE CKS Oral candidiasis ; Ameli ; Vidal",
+  "age": [
+   [
+    0,
+    1,
+    2.5
+   ],
+   [
+    1,
+    5,
+    0.6
+   ],
+   [
+    5,
+    60,
+    0.5
+   ],
+   [
+    60,
+    120,
+    2.5
+   ]
+  ],
+  "risk": {
+   "immunodep": 5,
+   "diabete": 3,
+   "fumeur": 1.5
+  },
+  "note": "Le symptôme 'langue blanche' n'existe pas ; plaquesgorge sert de proxy approximatif."
+ },
+ "lyme": {
+  "s": {
+   "tique": 0.65,
+   "piqure": 0.5,
+   "erytheme": 0.85,
+   "eruption": 0.5,
+   "rondrouge": 0.5,
+   "fievre": 0.25,
+   "fatigue": 0.45,
+   "tete": 0.4,
+   "courba": 0.4,
+   "douleurarticul": 0.4,
+   "articgonfle": 0.15,
+   "douleurdiffuse": 0.1,
+   "ganglions": 0.15,
+   "visagetombe": 0.1,
+   "nuque": 0.05,
+   "fourmill": 0.2,
+   "progress": 0.5,
+   "debut": 0.05,
+   "duree10": 0.5,
+   "voyage": 0.05,
+   "demangeaisons": 0.15,
+   "peauchaude": 0.05,
+   "contact": 0.03,
+   "palpit": 0.08,
+   "effort": 0.2,
+   "nausee": 0.1,
+   "purpura": 0.01,
+   "toux": 0.04,
+   "nez": 0.04,
+   "gorge": 0.04
+  },
+  "a": "Si tu vois une tique, retire-la vite avec un tire-tique, désinfecte et surveille la peau pendant un mois. Prends une photo de la tache pour suivre son évolution.",
+  "m": "Va voir ton médecin dans les jours qui viennent si une tache qui s'agrandit apparaît, ou si tu es fatigué avec des douleurs après une piqûre : un traitement antibiotique est possible. Consulte vite si ton visage tombe ou si ton cœur bat bizarrement.",
+  "src": "HAS (recommandations Lyme 2018) ; Santé publique France ; NICE CKS Lyme disease ; Ameli",
+  "age": [
+   [
+    0,
+    5,
+    1
+   ],
+   [
+    5,
+    15,
+    1.5
+   ],
+   [
+    15,
+    70,
+    1.2
+   ],
+   [
+    70,
+    120,
+    0.8
+   ]
+  ],
+  "saison": {
+   "hiver": 0.15,
+   "printemps": 2,
+   "ete": 2.5,
+   "automne": 1
+  },
+  "inc": [
+   3,
+   30
+  ],
+  "note": "Diagnostic clinique à partir de l'érythème migrant."
+ },
+ "purpurafulm": {
+  "s": {
+   "purpura": 0.9,
+   "fievre": 0.95,
+   "fievre39": 0.55,
+   "frissons": 0.5,
+   "nuque": 0.4,
+   "tete": 0.45,
+   "lumiere": 0.4,
+   "confus": 0.4,
+   "somnolent": 0.5,
+   "bebemou": 0.2,
+   "malaise": 0.4,
+   "hypotens": 0.5,
+   "tachy": 0.5,
+   "frhaute": 0.5,
+   "courba": 0.5,
+   "nausee": 0.45,
+   "vomis": 0.4,
+   "debut": 0.7,
+   "progress": 0.15,
+   "eruption": 0.5,
+   "boutons": 0.2,
+   "diarrhee": 0.15,
+   "ventre": 0.3,
+   "deshydrat": 0.3,
+   "pale": 0.3,
+   "douleurarticul": 0.3,
+   "fatigue": 0.7,
+   "hypotherm": 0.2,
+   "contact": 0.15,
+   "collectivite": 0.4,
+   "gorge": 0.2,
+   "nez": 0.15,
+   "toux": 0.1,
+   "spo2bas": 0.2,
+   "cyanose": 0.15,
+   "appetit": 0.5,
+   "convulsion": 0.1,
+   "immuno": 0.1,
+   "demangeaisons": 0.02,
+   "refusbib": 0.3
+  },
+  "a": "Ne bouge pas trop, reste allongé et ne mange ni ne bois rien. Si une tache violette ne s'efface pas quand tu appuies dessus avec un verre transparent, c'est un signe d'alerte.",
+  "m": "Appelle le 15 (ou le 112) tout de suite : c'est une urgence vitale qui doit être soignée en quelques minutes à l'hôpital. Ne t'occupe pas de la voiture, laisse venir les secours.",
+  "src": "HAS ; Santé publique France ; Société de pathologie infectieuse (SPILF) ; NICE CKS Meningitis ; Merck Manual",
+  "age": [
+   [
+    0,
+    1,
+    3
+   ],
+   [
+    1,
+    5,
+    2.5
+   ],
+   [
+    5,
+    15,
+    1.2
+   ],
+   [
+    15,
+    25,
+    2
+   ],
+   [
+    25,
+    120,
+    0.6
+   ]
+  ],
+  "saison": {
+   "hiver": 1.5,
+   "printemps": 1.2,
+   "ete": 0.6,
+   "automne": 1
+  },
+  "inc": [
+   1,
+   7
+  ],
+  "risk": {
+   "immunodep": 3
+  },
+  "note": "Purpura fulminans = méningocoque ; très rare, critère urgent absolu."
+ },
+ "septicemie": {
+  "s": {
+   "fievre": 0.85,
+   "fievre39": 0.5,
+   "frissons": 0.8,
+   "tachy": 0.8,
+   "frhaute": 0.45,
+   "hypotens": 0.55,
+   "hypotherm": 0.2,
+   "confus": 0.5,
+   "somnolent": 0.4,
+   "malaise": 0.5,
+   "fatigue": 0.75,
+   "deshydrat": 0.4,
+   "pale": 0.3,
+   "spo2bas": 0.3,
+   "cyanose": 0.15,
+   "nausee": 0.4,
+   "vomis": 0.3,
+   "diarrhee": 0.25,
+   "ventre": 0.3,
+   "douleurflanc": 0.1,
+   "pipi": 0.15,
+   "pipitrouble": 0.15,
+   "toux": 0.2,
+   "peauchaude": 0.2,
+   "abcescut": 0.1,
+   "purpura": 0.15,
+   "eruption": 0.15,
+   "jaunisse": 0.1,
+   "debut": 0.5,
+   "progress": 0.4,
+   "appetit": 0.5,
+   "courba": 0.4,
+   "tete": 0.3,
+   "nuque": 0.05,
+   "souffle": 0.4,
+   "soufflerepos": 0.25,
+   "immuno": 0.25,
+   "diabeteconnu": 0.25,
+   "alcool": 0.15,
+   "bebemou": 0.1,
+   "hta140": 0.1,
+   "duree10": 0.1,
+   "sueursfroides": 0.3
+  },
+  "a": "Reste allongé, couvre-toi légèrement et ne mange ni ne bois rien en attendant les secours. Ne conduis pas.",
+  "m": "Appelle le 15 (ou le 112) tout de suite : fièvre ou froid avec cœur rapide, respiration rapide, confusion ou grande faiblesse peuvent signaler une infection grave dans le sang.",
+  "src": "HAS ; Surviving Sepsis Campaign ; SFAR ; Santé publique France ; NICE CKS Sepsis",
+  "age": [
+   [
+    0,
+    1,
+    3
+   ],
+   [
+    1,
+    5,
+    0.8
+   ],
+   [
+    5,
+    50,
+    0.7
+   ],
+   [
+    50,
+    70,
+    1.3
+   ],
+   [
+    70,
+    120,
+    3
+   ]
+  ],
+  "risk": {
+   "immunodep": 4,
+   "diabete": 2,
+   "alcool": 1.5
+  },
+  "note": "Définition large ; probabilités conditionnelles aux critères qSOFA."
+ },
+ "paludisme": {
+  "s": {
+   "voyage": 0.98,
+   "fievre": 0.97,
+   "fievre39": 0.7,
+   "frissons": 0.85,
+   "sueursnuit": 0.5,
+   "tete": 0.75,
+   "courba": 0.7,
+   "fatigue": 0.85,
+   "nausee": 0.5,
+   "vomis": 0.3,
+   "diarrhee": 0.3,
+   "ventre": 0.35,
+   "appetit": 0.6,
+   "jaunisse": 0.1,
+   "pale": 0.2,
+   "confus": 0.1,
+   "somnolent": 0.08,
+   "convulsion": 0.03,
+   "tachy": 0.4,
+   "frhaute": 0.1,
+   "toux": 0.2,
+   "gorge": 0.1,
+   "nez": 0.08,
+   "eruption": 0.03,
+   "debut": 0.3,
+   "progress": 0.5,
+   "contact": 0.05,
+   "collectivite": 0.05,
+   "douleurdos": 0.3,
+   "duree10": 0.2,
+   "hypotens": 0.1,
+   "purpura": 0.02,
+   "nuque": 0.03,
+   "urticaire": 0.01,
+   "spo2bas": 0.05,
+   "douleurarticul": 0.25
+  },
+  "a": "Note bien les dates de ton voyage et reste au frais, hydrate-toi. Ne prends pas de médicaments pris au hasard.",
+  "m": "Va aux urgences le jour même : un test sanguin est nécessaire. Dis-leur où tu as voyagé et si tu prenais un traitement préventif. Appelle le 15 si tu es confus, très somnolent ou si tu convulses.",
+  "src": "HAS ; Santé publique France ; Centre national de référence du paludisme ; OMS ; Vidal",
+  "age": [
+   [
+    0,
+    5,
+    2
+   ],
+   [
+    5,
+    15,
+    1
+   ],
+   [
+    15,
+    70,
+    1
+   ],
+   [
+    70,
+    120,
+    0.8
+   ]
+  ],
+  "saison": {
+   "hiver": 1,
+   "printemps": 1,
+   "ete": 1.5,
+   "automne": 1
+  },
+  "inc": [
+   7,
+   30
+  ],
+  "risk": {
+   "immunodep": 1.5,
+   "grossesse": 2
+  },
+  "note": "Dépend fortement du voyage en zone d'endémie (Afrique subsaharienne surtout) : le symptôme voyage est crucial."
+ },
+ "dengue": {
+  "s": {
+   "voyage": 0.97,
+   "fievre": 0.97,
+   "fievre39": 0.55,
+   "courba": 0.7,
+   "tete": 0.8,
+   "douleurarticul": 0.45,
+   "fatigue": 0.8,
+   "eruption": 0.5,
+   "boutons": 0.2,
+   "demangeaisons": 0.3,
+   "nausee": 0.5,
+   "vomis": 0.25,
+   "diarrhee": 0.2,
+   "ventre": 0.3,
+   "appetit": 0.55,
+   "oeildouleur": 0.1,
+   "lumiere": 0.3,
+   "epistaxis": 0.05,
+   "saigne": 0.05,
+   "purpura": 0.04,
+   "frissons": 0.5,
+   "debut": 0.5,
+   "progress": 0.3,
+   "gorge": 0.15,
+   "toux": 0.15,
+   "nez": 0.1,
+   "duree10": 0.15,
+   "piqure": 0.5,
+   "contact": 0.05,
+   "douleurdos": 0.3,
+   "hypotens": 0.05,
+   "tachy": 0.2,
+   "confus": 0.03,
+   "somnolent": 0.05,
+   "sueursnuit": 0.1,
+   "nuque": 0.02
+  },
+  "a": "Repose-toi, bois beaucoup et protège-toi des moustiques pour ne pas contaminer d'autres personnes. Évite les médicaments qui fluidifient le sang (ex. aspirine).",
+  "m": "Va voir ton médecin dans la journée : une prise de sang peut confirmer la piste. Consulte vite aux urgences si tu as très mal au ventre, des saignements, des vomissements répétés ou une grande faiblesse après quelques jours.",
+  "src": "HAS ; Santé publique France ; OMS ; Institut Pasteur ; Vidal",
+  "age": [
+   [
+    0,
+    2,
+    1
+   ],
+   [
+    2,
+    15,
+    1
+   ],
+   [
+    15,
+    60,
+    1
+   ],
+   [
+    60,
+    120,
+    1
+   ]
+  ],
+  "saison": {
+   "hiver": 0.8,
+   "printemps": 1,
+   "ete": 1.5,
+   "automne": 1.2
+  },
+  "inc": [
+   3,
+   14
+  ],
+  "note": "Valeur proche de chikungunya/Zika : profil volontairement groupé (fièvre après voyage)."
+ },
+ "hepatite": {
+  "s": {
+   "jaunisse": 0.55,
+   "fatigue": 0.85,
+   "appetit": 0.8,
+   "nausee": 0.7,
+   "vomis": 0.3,
+   "ventre": 0.55,
+   "ventredroit": 0.35,
+   "fievre": 0.4,
+   "fievre39": 0.1,
+   "sellepales": 0.3,
+   "pipisang": 0.05,
+   "courba": 0.35,
+   "douleurarticul": 0.25,
+   "demangeaisons": 0.3,
+   "diarrhee": 0.2,
+   "tete": 0.3,
+   "voyage": 0.2,
+   "alimsuspect": 0.25,
+   "rapportrisque": 0.1,
+   "alcool": 0.15,
+   "contact": 0.2,
+   "collectivite": 0.2,
+   "progress": 0.6,
+   "debut": 0.1,
+   "duree10": 0.4,
+   "amaigri": 0.15,
+   "eruption": 0.08,
+   "urticaire": 0.05,
+   "toux": 0.05,
+   "nez": 0.04,
+   "gorge": 0.08,
+   "confus": 0.03,
+   "saigne": 0.03,
+   "ventregonfle": 0.1
+  },
+  "a": "Repose-toi, bois beaucoup et évite totalement l'alcool. Lave-toi bien les mains, surtout après les toilettes, et ne partage pas ta vaisselle.",
+  "m": "Va voir ton médecin dans les jours qui viennent pour une prise de sang. Consulte vite aux urgences si tu es confus, très somnolent ou si tu saignes sans raison.",
+  "src": "HAS ; Santé publique France ; Assurance Maladie ; OMS ; NICE CKS",
+  "age": [
+   [
+    0,
+    3,
+    0.4
+   ],
+   [
+    3,
+    15,
+    1.5
+   ],
+   [
+    15,
+    60,
+    1
+   ],
+   [
+    60,
+    120,
+    0.7
+   ]
+  ],
+  "inc": [
+   15,
+   50
+  ],
+  "risk": {
+   "alcool": 1.5,
+   "immunodep": 1.5
+  },
+  "note": "Hépatite A/B/C regroupées ; plusieurs profils très variables."
+ }
+}

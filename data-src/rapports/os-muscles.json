@@ -1,0 +1,514 @@
+[
+ {
+  "id": "lombalgie",
+  "nom": "Lombalgie (mal de dos)",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "arthrose",
+  "nom": "Arthrose",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "tendinite",
+  "nom": "Tendinite",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "goutte",
+  "nom": "Crise de goutte",
+  "cas": 4,
+  "top1": 3,
+  "top3": 4,
+  "prisPar": {
+   "entorse": 1
+  },
+  "echecs": [
+   {
+    "age": 66,
+    "sexe": "F",
+    "mois": 2,
+    "fact": [
+     "hta"
+    ],
+    "oui": [
+     "douleurarticul",
+     "articgonfle",
+     "debut",
+     "recidive"
+    ],
+    "classementObtenu": [
+     "entorse 39%",
+     "fracture 21%",
+     "goutte 12%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "articorteil (P=0.75)",
+     "nuit (P=0.65)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "polyarthrite",
+  "nom": "Polyarthrite rhumatoïde",
+  "cas": 4,
+  "top1": 3,
+  "top3": 3,
+  "prisPar": {
+   "anemiefer": 1
+  },
+  "echecs": [
+   {
+    "age": 38,
+    "sexe": "F",
+    "mois": 1,
+    "fact": [],
+    "oui": [
+     "douleurarticul",
+     "articmatin",
+     "fatigue",
+     "progress"
+    ],
+    "classementObtenu": [
+     "anemiefer 9%",
+     "tendinite 9%",
+     "yeuxsecs 4%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "articsym (P=0.85)",
+     "articgonfle (P=0.6)",
+     "duree10 (P=0.9)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "fibromyalgie",
+  "nom": "Fibromyalgie",
+  "cas": 4,
+  "top1": 0,
+  "top3": 2,
+  "prisPar": {
+   "insomnie": 2,
+   "depression": 1,
+   "anemiefer": 1
+  },
+  "echecs": [
+   {
+    "age": 45,
+    "sexe": "F",
+    "mois": 10,
+    "fact": [
+     "depression_atcd"
+    ],
+    "oui": [
+     "douleurdiffuse",
+     "fatigue",
+     "insomnie",
+     "concentr",
+     "duree10"
+    ],
+    "classementObtenu": [
+     "insomnie 48%",
+     "fibromyalgie 16%",
+     "depression 11%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "courba (P=0.6)",
+     "douleurdos (P=0.65)",
+     "progress (P=0.8)",
+     "stress (P=0.6)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 38,
+    "sexe": "F",
+    "mois": 2,
+    "fact": [],
+    "oui": [
+     "douleurdiffuse",
+     "fatigue",
+     "insomnie",
+     "stress",
+     "fourmill"
+    ],
+    "classementObtenu": [
+     "insomnie 33%",
+     "anxiete 4%",
+     "contracture 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "courba (P=0.6)",
+     "douleurdos (P=0.65)",
+     "progress (P=0.8)",
+     "duree10 (P=0.95)",
+     "concentr (P=0.6)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 52,
+    "sexe": "F",
+    "mois": 6,
+    "fact": [],
+    "oui": [
+     "douleurdiffuse",
+     "fatigue",
+     "insomnie",
+     "humeur",
+     "anxiete",
+     "duree10"
+    ],
+    "classementObtenu": [
+     "depression 68%",
+     "fibromyalgie 12%",
+     "insomnie 8%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "courba (P=0.6)",
+     "douleurdos (P=0.65)",
+     "progress (P=0.8)",
+     "concentr (P=0.6)",
+     "stress (P=0.6)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "humeur"
+    ]
+   },
+   {
+    "age": 30,
+    "sexe": "F",
+    "mois": 4,
+    "fact": [],
+    "oui": [
+     "douleurdiffuse",
+     "fatigue",
+     "sommeilcourt",
+     "tete"
+    ],
+    "classementObtenu": [
+     "anemiefer 11%",
+     "covid 6%",
+     "tension 5%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "insomnie (P=0.75)",
+     "courba (P=0.6)",
+     "douleurdos (P=0.65)",
+     "progress (P=0.8)",
+     "duree10 (P=0.95)",
+     "concentr (P=0.6)",
+     "stress (P=0.6)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "entorse",
+  "nom": "Entorse",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "fracture",
+  "nom": "Fracture",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "crampesm",
+  "nom": "Crampes musculaires",
+  "cas": 4,
+  "top1": 3,
+  "top3": 3,
+  "prisPar": {
+   "preeclampsie": 1
+  },
+  "echecs": [
+   {
+    "age": 35,
+    "sexe": "F",
+    "mois": 3,
+    "fact": [
+     "grossesse"
+    ],
+    "oui": [
+     "crampes",
+     "nuit",
+     "enceinte",
+     "grossesse"
+    ],
+    "classementObtenu": [
+     "preeclampsie 9%",
+     "lombalgie 6%",
+     "mycosevag 6%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "enceinte (P dans ton profil: 0.03, absent => bruit de fond)",
+     "grossesse (P dans ton profil: 0.08)"
+    ],
+    "signesAttendusMaisAbsents": [
+     "debut (P=0.8)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "enceinte",
+     "grossesse"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "torticolis",
+  "nom": "Torticolis",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "contracture",
+  "nom": "Contracture musculaire",
+  "cas": 4,
+  "top1": 1,
+  "top3": 4,
+  "prisPar": {
+   "tension": 1,
+   "lombalgie": 2
+  },
+  "echecs": [
+   {
+    "age": 28,
+    "sexe": "F",
+    "mois": 5,
+    "fact": [],
+    "oui": [
+     "douleurcou",
+     "stress",
+     "sommeilcourt",
+     "tete"
+    ],
+    "classementObtenu": [
+     "tension 55%",
+     "torticolis 19%",
+     "contracture 7%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [],
+    "signesDuGagnantQuiLeFavorisent": [
+     "tete"
+    ]
+   },
+   {
+    "age": 45,
+    "sexe": "M",
+    "mois": 1,
+    "fact": [],
+    "oui": [
+     "douleurdos",
+     "dosmeca",
+     "dosblocage",
+     "effort"
+    ],
+    "classementObtenu": [
+     "lombalgie 68%",
+     "contracture 29%",
+     "sciatique 1%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 32,
+    "sexe": "F",
+    "mois": 3,
+    "fact": [],
+    "oui": [
+     "douleurdos",
+     "stress",
+     "dosmeca",
+     "sedentaire"
+    ],
+    "classementObtenu": [
+     "lombalgie 52%",
+     "contracture 14%",
+     "obesite 2%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "arthriteseptique",
+  "nom": "Articulation infectée",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "spondylarth",
+  "nom": "Spondylarthrite",
+  "cas": 4,
+  "top1": 3,
+  "top3": 4,
+  "prisPar": {
+   "tendinite": 1
+  },
+  "echecs": [
+   {
+    "age": 32,
+    "sexe": "M",
+    "mois": 2,
+    "fact": [],
+    "oui": [
+     "douleurarticul",
+     "articmatin",
+     "tendon",
+     "duree10"
+    ],
+    "classementObtenu": [
+     "tendinite 79%",
+     "bursite 8%",
+     "spondylarth 4%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "dosinflam (P=0.8)",
+     "douleurdos (P=0.95)",
+     "dosbas (P=0.85)",
+     "nuit (P=0.7)",
+     "progress (P=0.8)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "tendon"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bursite",
+  "nom": "Bursite",
+  "cas": 4,
+  "top1": 2,
+  "top3": 4,
+  "prisPar": {
+   "entorse": 1,
+   "arthrose": 1
+  },
+  "echecs": [
+   {
+    "age": 55,
+    "sexe": "M",
+    "mois": 5,
+    "fact": [],
+    "oui": [
+     "douleurarticul",
+     "articgonfle",
+     "choc",
+     "effort"
+    ],
+    "classementObtenu": [
+     "entorse 50%",
+     "bursite 25%",
+     "fracture 19%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "articmeca (P=0.6)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 45,
+    "sexe": "F",
+    "mois": 10,
+    "fact": [],
+    "oui": [
+     "douleurarticul",
+     "aggeffort",
+     "progress",
+     "nuit"
+    ],
+    "classementObtenu": [
+     "arthrose 41%",
+     "bursite 37%",
+     "sciatique 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "articmeca (P=0.6)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "pmr",
+  "nom": "Pseudo-polyarthrite rhizomélique",
+  "cas": 4,
+  "top1": 3,
+  "top3": 4,
+  "prisPar": {
+   "arthrose": 1
+  },
+  "echecs": [
+   {
+    "age": 66,
+    "sexe": "F",
+    "mois": 9,
+    "fact": [],
+    "oui": [
+     "douleurarticul",
+     "articmatin",
+     "progress",
+     "duree10"
+    ],
+    "classementObtenu": [
+     "arthrose 57%",
+     "polyarthrite 9%",
+     "pmr 7%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "fatigue (P=0.7)",
+     "nuit (P=0.6)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ }
+]

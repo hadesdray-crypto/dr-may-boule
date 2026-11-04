@@ -1,0 +1,278 @@
+[
+ {
+  "id": "cystite",
+  "nom": "Infection urinaire (cystite)",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "colique_rein",
+  "nom": "Colique néphrétique (calcul du rein)",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "pyelo",
+  "nom": "Pyélonéphrite (infection du rein)",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "prostatite",
+  "nom": "Prostatite",
+  "cas": 4,
+  "top1": 3,
+  "top3": 4,
+  "prisPar": {
+   "cystite": 1
+  },
+  "echecs": [
+   {
+    "age": 33,
+    "sexe": "M",
+    "mois": 3,
+    "fact": [],
+    "oui": [
+     "pipi",
+     "pipifreq",
+     "ventrebas",
+     "fatigue",
+     "ventre"
+    ],
+    "classementObtenu": [
+     "cystite 82%",
+     "prostatite 7%",
+     "colique_rein 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "pipijet (P=0.65)",
+     "fievre (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "epididymite",
+  "nom": "Épididymite",
+  "cas": 4,
+  "top1": 3,
+  "top3": 3,
+  "prisPar": {
+   "varices": 1
+  },
+  "echecs": [
+   {
+    "age": 44,
+    "sexe": "M",
+    "mois": 8,
+    "fact": [],
+    "oui": [
+     "testicule",
+     "progress",
+     "effort",
+     "duree10"
+    ],
+    "classementObtenu": [
+     "varices 10%",
+     "troublevue 9%",
+     "obesite 4%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "effort (P dans ton profil: 0.10, absent => bruit de fond)"
+    ],
+    "signesAttendusMaisAbsents": [],
+    "signesDuGagnantQuiLeFavorisent": [
+     "duree10"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "torsion",
+  "nom": "Torsion du testicule",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "istbact",
+  "nom": "IST fréquente (chlamydia, gonocoque)",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "herpesgen",
+  "nom": "Herpès génital",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "balanite",
+  "nom": "Balanite (irritation du gland)",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "retenturine",
+  "nom": "Rétention d'urine",
+  "cas": 4,
+  "top1": 2,
+  "top3": 2,
+  "prisPar": {
+   "hernie": 2
+  },
+  "echecs": [
+   {
+    "age": 72,
+    "sexe": "M",
+    "mois": 5,
+    "fact": [],
+    "oui": [
+     "retention",
+     "ventrebas",
+     "ventre",
+     "pipijet",
+     "pipinuit"
+    ],
+    "classementObtenu": [
+     "hernie 10%",
+     "bouchon 3%",
+     "vppb 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 55,
+    "sexe": "M",
+    "mois": 2,
+    "fact": [],
+    "oui": [
+     "retention",
+     "pipijet",
+     "ventre",
+     "ventrebas"
+    ],
+    "classementObtenu": [
+     "hernie 7%",
+     "bouchon 4%",
+     "vppb 4%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "incontinence",
+  "nom": "Fuites urinaires",
+  "cas": 4,
+  "top1": 1,
+  "top3": 3,
+  "prisPar": {
+   "bronchite": 1,
+   "touxpost": 1,
+   "cystite": 1
+  },
+  "echecs": [
+   {
+    "age": 58,
+    "sexe": "F",
+    "mois": 6,
+    "fact": [],
+    "oui": [
+     "incont",
+     "effort",
+     "toux",
+     "pipifreq"
+    ],
+    "classementObtenu": [
+     "bronchite 6%",
+     "touxpost 5%",
+     "contracture 4%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "progress (P=0.8)",
+     "duree10 (P=0.8)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "toux"
+    ]
+   },
+   {
+    "age": 45,
+    "sexe": "F",
+    "mois": 3,
+    "fact": [
+     "obesite"
+    ],
+    "oui": [
+     "incont",
+     "effort",
+     "toux",
+     "duree10"
+    ],
+    "classementObtenu": [
+     "touxpost 19%",
+     "incontinence 19%",
+     "bronchite 8%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "progress (P=0.8)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "toux"
+    ]
+   },
+   {
+    "age": 75,
+    "sexe": "M",
+    "mois": 9,
+    "fact": [],
+    "oui": [
+     "incont",
+     "pipijet",
+     "pipinuit",
+     "pipifreq"
+    ],
+    "classementObtenu": [
+     "cystite 19%",
+     "diabete2 18%",
+     "incontinence 9%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "progress (P=0.8)",
+     "duree10 (P=0.8)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ }
+]

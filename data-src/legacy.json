@@ -1,0 +1,445 @@
+{
+ "S": {
+  "fievre": {
+   "q": "Tu as de la fièvre (plus de 38 °C au thermomètre) ?",
+   "bg": 0.08
+  },
+  "fievre39": {
+   "q": "La fièvre monte au-dessus de 39 °C ?",
+   "bg": 0.03,
+   "need": "fievre"
+  },
+  "debut": {
+   "q": "Ça a commencé d'un coup, en quelques heures ?",
+   "bg": 0.25
+  },
+  "courba": {
+   "q": "Tu as mal partout dans les muscles (courbatures) ?",
+   "bg": 0.08
+  },
+  "fatigue": {
+   "q": "Tu es tellement fatigué que tu veux rester au lit ?",
+   "bg": 0.2
+  },
+  "toux": {
+   "q": "Tu tousses ?",
+   "bg": 0.12
+  },
+  "nez": {
+   "q": "Ton nez coule ou il est bouché ?",
+   "bg": 0.15
+  },
+  "eternue": {
+   "q": "Tu éternues beaucoup ?",
+   "bg": 0.08
+  },
+  "gorge": {
+   "q": "Tu as mal à la gorge, surtout en avalant ?",
+   "bg": 0.08
+  },
+  "ganglions": {
+   "q": "Tu as des petites boules gonflées et douloureuses dans le cou ?",
+   "bg": 0.04
+  },
+  "oreille": {
+   "q": "Tu as mal à l'oreille ?",
+   "bg": 0.03
+  },
+  "visage": {
+   "q": "Tu as mal au visage, autour du nez ou sous les yeux, surtout en te penchant ?",
+   "bg": 0.04
+  },
+  "odorat": {
+   "q": "Tu ne sens plus les odeurs ou le goût des aliments ?",
+   "bg": 0.02
+  },
+  "souffle": {
+   "q": "Tu es essoufflé plus que d'habitude ?",
+   "bg": 0.05
+  },
+  "siffle": {
+   "q": "Ta respiration siffle, comme un petit sifflet dans la poitrine ?",
+   "bg": 0.03
+  },
+  "poitrine": {
+   "q": "Tu as mal à la poitrine quand tu respires fort ou que tu tousses ?",
+   "bg": 0.04
+  },
+  "nausee": {
+   "q": "Tu as envie de vomir, ou tu as vomi ?",
+   "bg": 0.06
+  },
+  "diarrhee": {
+   "q": "Tu as la diarrhée (caca liquide plusieurs fois par jour) ?",
+   "bg": 0.05
+  },
+  "ventre": {
+   "q": "Tu as mal au ventre ?",
+   "bg": 0.1
+  },
+  "fid": {
+   "q": "La douleur est surtout en bas à droite du ventre ?",
+   "bg": 0.02,
+   "need": "ventre"
+  },
+  "pipi": {
+   "q": "Ça brûle ou ça pique quand tu fais pipi ?",
+   "bg": 0.03
+  },
+  "pipifreq": {
+   "q": "Tu dois faire pipi très souvent, juste un petit peu à chaque fois ?",
+   "bg": 0.04
+  },
+  "tete": {
+   "q": "Tu as mal à la tête ?",
+   "bg": 0.15
+  },
+  "lumiere": {
+   "q": "La lumière ou le bruit te dérangent beaucoup ?",
+   "bg": 0.05,
+   "need": "tete"
+  },
+  "yeuxrouges": {
+   "q": "Tes yeux sont rouges et collent le matin ?",
+   "bg": 0.03
+  },
+  "yeuxgratte": {
+   "q": "Tes yeux piquent ou grattent ?",
+   "bg": 0.06
+  },
+  "boutons": {
+   "q": "Tu as des petits boutons qui grattent sur le corps ?",
+   "bg": 0.03
+  },
+  "contact": {
+   "q": "Quelqu'un autour de toi a été malade ces derniers jours ?",
+   "bg": 0.3
+  }
+ },
+ "D": {
+  "rhume": {
+   "n": "Rhume",
+   "c": "CA00",
+   "p": 0.2,
+   "s": {
+    "fievre": 0.25,
+    "fievre39": 0.03,
+    "debut": 0.3,
+    "courba": 0.15,
+    "fatigue": 0.4,
+    "toux": 0.5,
+    "nez": 0.95,
+    "eternue": 0.7,
+    "gorge": 0.5,
+    "ganglions": 0.1,
+    "oreille": 0.1,
+    "visage": 0.15,
+    "odorat": 0.1,
+    "tete": 0.4,
+    "yeuxgratte": 0.1,
+    "contact": 0.6
+   },
+   "a": "Repos, boire beaucoup, se moucher souvent. Ça passe tout seul en 7 à 10 jours.",
+   "m": "Médecin si ça dure plus de 10 jours, si la fièvre est forte ou si tu as mal aux oreilles."
+  },
+  "grippe": {
+   "n": "Grippe",
+   "c": "1E32",
+   "p": 0.07,
+   "s": {
+    "fievre": 0.9,
+    "fievre39": 0.5,
+    "debut": 0.8,
+    "courba": 0.8,
+    "fatigue": 0.9,
+    "toux": 0.8,
+    "nez": 0.5,
+    "eternue": 0.2,
+    "gorge": 0.5,
+    "tete": 0.8,
+    "nausee": 0.15,
+    "souffle": 0.1,
+    "contact": 0.5
+   },
+   "a": "Repos au lit, boire beaucoup. Un adulte peut donner du paracétamol contre la fièvre.",
+   "m": "Médecin si tu as du mal à respirer, si la fièvre dure plus de 3 jours, ou si tu as une maladie chronique."
+  },
+  "covid": {
+   "n": "Covid-19",
+   "c": "RA01",
+   "p": 0.05,
+   "s": {
+    "fievre": 0.5,
+    "fievre39": 0.1,
+    "debut": 0.4,
+    "courba": 0.5,
+    "fatigue": 0.7,
+    "toux": 0.6,
+    "nez": 0.4,
+    "gorge": 0.4,
+    "odorat": 0.25,
+    "tete": 0.5,
+    "souffle": 0.15,
+    "diarrhee": 0.1,
+    "contact": 0.5
+   },
+   "a": "Repos, boire, éviter de voir les personnes fragiles. Un test peut confirmer.",
+   "m": "Médecin ou 15 si tu as du mal à respirer."
+  },
+  "angv": {
+   "n": "Angine virale",
+   "c": "CA02",
+   "p": 0.08,
+   "s": {
+    "fievre": 0.5,
+    "fievre39": 0.1,
+    "debut": 0.4,
+    "gorge": 0.95,
+    "toux": 0.6,
+    "nez": 0.6,
+    "ganglions": 0.3,
+    "fatigue": 0.5,
+    "tete": 0.3
+   },
+   "a": "La plupart des angines sont dues à des virus et guérissent seules en une semaine. Les antibiotiques ne servent à rien contre les virus.",
+   "m": "Le médecin peut faire un test rapide (TROD) dans la gorge pour vérifier que ce n'est pas un streptocoque."
+  },
+  "angs": {
+   "n": "Angine à streptocoque",
+   "c": "1B51",
+   "p": 0.04,
+   "s": {
+    "fievre": 0.85,
+    "fievre39": 0.3,
+    "debut": 0.7,
+    "gorge": 0.98,
+    "toux": 0.15,
+    "nez": 0.15,
+    "ganglions": 0.65,
+    "tete": 0.5,
+    "nausee": 0.2,
+    "ventre": 0.25,
+    "fatigue": 0.5
+   },
+   "a": "Celle-là est due à une bactérie. Indices typiques : fièvre, ganglions douloureux, pas de toux (score de McIsaac).",
+   "m": "Il faut voir un médecin : test rapide (TROD) et antibiotique seulement si le test est positif.",
+   "src": "Score de McIsaac (Centor modifié) ; recommandations HAS sur les angines."
+  },
+  "otite": {
+   "n": "Otite moyenne aiguë",
+   "c": "AB00",
+   "p": 0.06,
+   "s": {
+    "oreille": 0.85,
+    "fievre": 0.6,
+    "fievre39": 0.2,
+    "debut": 0.6,
+    "nez": 0.7,
+    "toux": 0.4,
+    "fatigue": 0.4
+   },
+   "a": "Souvent après un rhume. Un adulte peut donner du paracétamol contre la douleur.",
+   "m": "Médecin pour regarder le tympan avec un otoscope."
+  },
+  "sinus": {
+   "n": "Sinusite",
+   "c": "CA01",
+   "p": 0.04,
+   "s": {
+    "visage": 0.75,
+    "nez": 0.9,
+    "fievre": 0.3,
+    "tete": 0.6,
+    "toux": 0.4,
+    "odorat": 0.3,
+    "fatigue": 0.4
+   },
+   "a": "Le plus souvent virale : lavages de nez au sérum physiologique, repos.",
+   "m": "Médecin si ça dure plus de 10 jours, si la douleur est forte d'un seul côté ou si la fièvre monte."
+  },
+  "bronchite": {
+   "n": "Bronchite aiguë",
+   "c": "CA42",
+   "p": 0.06,
+   "s": {
+    "toux": 0.98,
+    "fievre": 0.3,
+    "nez": 0.4,
+    "fatigue": 0.5,
+    "poitrine": 0.3,
+    "siffle": 0.2,
+    "souffle": 0.15,
+    "gorge": 0.3
+   },
+   "a": "Due à un virus presque toujours. La toux peut durer 2 à 3 semaines. Pas besoin d'antibiotique en général.",
+   "m": "Médecin si tu es essoufflé, si la fièvre dure plus de 3 jours ou si tu craches du sang."
+  },
+  "pneumo": {
+   "n": "Pneumonie",
+   "c": "CA40",
+   "p": 0.02,
+   "s": {
+    "fievre": 0.85,
+    "fievre39": 0.5,
+    "debut": 0.5,
+    "toux": 0.9,
+    "souffle": 0.6,
+    "poitrine": 0.5,
+    "fatigue": 0.9,
+    "courba": 0.4,
+    "nausee": 0.1
+   },
+   "a": "Infection au fond des poumons. C'est plus sérieux qu'une bronchite.",
+   "m": "Il faut voir un médecin aujourd'hui. Il écoutera les poumons au stéthoscope."
+  },
+  "asthme": {
+   "n": "Crise d'asthme",
+   "c": "CA23",
+   "p": 0.03,
+   "s": {
+    "siffle": 0.85,
+    "souffle": 0.9,
+    "toux": 0.7,
+    "poitrine": 0.3,
+    "nez": 0.3,
+    "fievre": 0.1,
+    "debut": 0.6
+   },
+   "a": "Utilise ton traitement de crise (inhalateur bleu) si un médecin te l'a prescrit, assis, au calme.",
+   "m": "Si ça ne va pas mieux vite après le traitement : appelle le 15."
+  },
+  "rhinite": {
+   "n": "Rhinite allergique",
+   "c": "CA08.0",
+   "p": 0.05,
+   "s": {
+    "eternue": 0.9,
+    "nez": 0.9,
+    "yeuxgratte": 0.7,
+    "toux": 0.25,
+    "fievre": 0.02,
+    "fatigue": 0.3,
+    "gorge": 0.2,
+    "debut": 0.3,
+    "contact": 0.2
+   },
+   "a": "Ton nez réagit au pollen, aux poils ou à la poussière. Rincer le nez et éviter ce qui déclenche.",
+   "m": "Médecin pour trouver la cause et un traitement contre l'allergie."
+  },
+  "gastro": {
+   "n": "Gastro-entérite",
+   "c": "1A40",
+   "p": 0.08,
+   "s": {
+    "diarrhee": 0.85,
+    "nausee": 0.75,
+    "ventre": 0.8,
+    "fievre": 0.4,
+    "fievre39": 0.05,
+    "fatigue": 0.6,
+    "courba": 0.2,
+    "tete": 0.3,
+    "debut": 0.8,
+    "contact": 0.5
+   },
+   "a": "Boire souvent, par petites gorgées. Pour les petits, les solutés de réhydratation (SRO) sont les plus efficaces. Bien se laver les mains.",
+   "m": "Médecin si tu ne peux plus boire, s'il y a du sang, ou si tu fais très peu pipi."
+  },
+  "appendicite": {
+   "n": "Appendicite",
+   "c": "DB10",
+   "p": 0.01,
+   "s": {
+    "ventre": 0.99,
+    "fid": 0.8,
+    "nausee": 0.75,
+    "fievre": 0.6,
+    "diarrhee": 0.15,
+    "debut": 0.6,
+    "fatigue": 0.5
+   },
+   "a": "L'appendice est un petit bout d'intestin qui peut s'infecter. Il faut souvent l'opérer.",
+   "m": "À voir tout de suite : médecin ou urgences. Ne mange rien en attendant."
+  },
+  "cystite": {
+   "n": "Infection urinaire (cystite)",
+   "c": "GC00",
+   "p": 0.04,
+   "s": {
+    "pipi": 0.9,
+    "pipifreq": 0.9,
+    "ventre": 0.5,
+    "fievre": 0.1,
+    "debut": 0.6
+   },
+   "a": "Des bactéries dans la vessie. Boire beaucoup d'eau aide.",
+   "m": "Médecin pour un test d'urine (bandelette). Vite s'il y a de la fièvre ou mal dans le dos."
+  },
+  "migraine": {
+   "n": "Migraine",
+   "c": "8A80",
+   "p": 0.04,
+   "s": {
+    "tete": 0.99,
+    "lumiere": 0.8,
+    "nausee": 0.65,
+    "fatigue": 0.4,
+    "debut": 0.5,
+    "fievre": 0.02
+   },
+   "a": "Se reposer au calme, dans le noir. Un adulte peut donner un médicament contre la douleur.",
+   "m": "Médecin si c'est la première fois, si c'est très violent ou si ça revient souvent."
+  },
+  "tension": {
+   "n": "Mal de tête de tension",
+   "c": "8A81",
+   "p": 0.05,
+   "s": {
+    "tete": 0.99,
+    "lumiere": 0.15,
+    "nausee": 0.05,
+    "fatigue": 0.4,
+    "debut": 0.2
+   },
+   "a": "Le mal de tête le plus courant : fatigue, stress, écrans. Pause, eau, air frais.",
+   "m": "Médecin si ça devient fréquent ou très fort."
+  },
+  "conj": {
+   "n": "Conjonctivite",
+   "c": "9A60",
+   "p": 0.03,
+   "s": {
+    "yeuxrouges": 0.85,
+    "yeuxgratte": 0.6,
+    "nez": 0.3,
+    "fievre": 0.1,
+    "contact": 0.4
+   },
+   "a": "Laver les yeux au sérum physiologique, ne pas frotter, se laver les mains souvent.",
+   "m": "Médecin si l'œil fait très mal ou si tu vois flou."
+  },
+  "varicelle": {
+   "n": "Varicelle",
+   "c": "1E90",
+   "p": 0.01,
+   "s": {
+    "boutons": 0.99,
+    "fievre": 0.7,
+    "fatigue": 0.5,
+    "courba": 0.2,
+    "contact": 0.7
+   },
+   "a": "Ne pas gratter les boutons, ongles courts. Pas d'ibuprofène ni d'aspirine pendant la varicelle.",
+   "m": "Médecin si la fièvre est forte ou si des boutons s'infectent."
+  },
+  "autre": {
+   "n": "Autre chose (inconnu)",
+   "c": "—",
+   "p": 0.08,
+   "s": {},
+   "a": "Tes réponses ne ressemblent à aucune maladie de ma base de départ.",
+   "m": "Seul un vrai médecin, qui peut t'examiner, saura dire ce que c'est."
+  }
+ },
+ "SRC_GEN": "Repères : Assurance Maladie (ameli.fr), Haute Autorité de santé (HAS), Santé publique France, NICE CKS (Royaume-Uni)."
+}

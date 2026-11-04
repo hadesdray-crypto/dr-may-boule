@@ -1,0 +1,122 @@
+[
+ {
+  "id": "bronchite",
+  "n": "Bronchite aiguë",
+  "c": "CA42",
+  "fam": "respiratoire",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.06,
+  "traumato": false
+ },
+ {
+  "id": "pneumo",
+  "n": "Pneumonie",
+  "c": "CA40",
+  "fam": "respiratoire",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.02,
+  "traumato": false
+ },
+ {
+  "id": "asthme",
+  "n": "Crise d'asthme",
+  "c": "CA23",
+  "fam": "respiratoire",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.03,
+  "traumato": false
+ },
+ {
+  "id": "coqueluche",
+  "n": "Coqueluche",
+  "c": "",
+  "fam": "respiratoire",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.003,
+  "traumato": false
+ },
+ {
+  "id": "tuberculose",
+  "n": "Tuberculose",
+  "c": "",
+  "fam": "respiratoire",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.001,
+  "traumato": false
+ },
+ {
+  "id": "bpco",
+  "n": "BPCO (bronches abîmées par le tabac)",
+  "c": "",
+  "fam": "respiratoire",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "embolie",
+  "n": "Embolie pulmonaire (caillot dans le poumon)",
+  "c": "",
+  "fam": "respiratoire",
+  "urg": "15",
+  "grave": true,
+  "p": 0.003,
+  "traumato": false
+ },
+ {
+  "id": "pneumothorax",
+  "n": "Pneumothorax (poumon qui se décolle)",
+  "c": "",
+  "fam": "respiratoire",
+  "urg": "15",
+  "grave": true,
+  "p": 0.001,
+  "traumato": false
+ },
+ {
+  "id": "oedemepulm",
+  "n": "Œdème pulmonaire (eau dans les poumons)",
+  "c": "",
+  "fam": "respiratoire",
+  "urg": "15",
+  "grave": true,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "pleuresie",
+  "n": "Pleurésie",
+  "c": "",
+  "fam": "respiratoire",
+  "urg": "urgences",
+  "grave": false,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "fausseroute",
+  "n": "Fausse route ou objet inhalé",
+  "c": "",
+  "fam": "respiratoire",
+  "urg": "15",
+  "grave": true,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "touxpost",
+  "n": "Toux qui traîne après une infection",
+  "c": "",
+  "fam": "respiratoire",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ }
+]

@@ -1,0 +1,399 @@
+[
+ {
+  "id": "migraine",
+  "nom": "Migraine",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "tension",
+  "nom": "Mal de tête de tension",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "meningite",
+  "nom": "Méningite",
+  "cas": 4,
+  "top1": 3,
+  "top3": 3,
+  "prisPar": {
+   "fievrenourr": 1
+  },
+  "echecs": [
+   {
+    "age": 0,
+    "sexe": "F",
+    "mois": 1,
+    "fact": [],
+    "oui": [
+     "fievre",
+     "fievrebebe",
+     "bebemou",
+     "refusbib",
+     "pleurs",
+     "vomis",
+     "nausee"
+    ],
+    "classementObtenu": [
+     "fievrenourr 97%",
+     "bronchiolite 2%",
+     "roseole 0%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "refusbib (P dans ton profil: 0.02, absent => bruit de fond)",
+     "pleurs (P dans ton profil: 0.10)"
+    ],
+    "signesAttendusMaisAbsents": [
+     "tete (P=0.95)",
+     "fievre39 (P=0.7)",
+     "nuque (P=0.7)",
+     "lumiere (P=0.7)",
+     "frissons (P=0.7)",
+     "fatigue (P=0.8)",
+     "appetit (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "fievrebebe",
+     "bebemou",
+     "refusbib",
+     "pleurs"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "avc",
+  "nom": "AVC (accident vasculaire cérébral)",
+  "cas": 4,
+  "top1": 3,
+  "top3": 3,
+  "prisPar": {
+   "sousconj": 1
+  },
+  "echecs": [
+   {
+    "age": 58,
+    "sexe": "F",
+    "mois": 1,
+    "fact": [
+     "fumeur"
+    ],
+    "oui": [
+     "parole",
+     "debut",
+     "visagetombe",
+     "hypertens"
+    ],
+    "classementObtenu": [
+     "sousconj 7%",
+     "contracture 4%",
+     "hypotortho 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "faiblessecote (P=0.8)",
+     "hta140 (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "ait",
+  "nom": "AIT (mini-AVC)",
+  "cas": 4,
+  "top1": 3,
+  "top3": 3,
+  "prisPar": {
+   "tension": 1
+  },
+  "echecs": [
+   {
+    "age": 60,
+    "sexe": "M",
+    "mois": 5,
+    "fact": [
+     "cholesterol",
+     "diabete"
+    ],
+    "oui": [
+     "visionbaisse",
+     "debut",
+     "hypertens",
+     "tete"
+    ],
+    "classementObtenu": [
+     "tension 10%",
+     "grippe 6%",
+     "hypoglycemie 6%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "hta140 (P=0.6)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "tete"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hemorragiemen",
+  "nom": "Hémorragie cérébrale ou méningée",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "migraineaura",
+  "nom": "Migraine avec aura",
+  "cas": 4,
+  "top1": 0,
+  "top3": 4,
+  "prisPar": {
+   "migraine": 4
+  },
+  "echecs": [
+   {
+    "age": 28,
+    "sexe": "F",
+    "mois": 5,
+    "fact": [
+     "migraine_atcd",
+     "fam_migraine"
+    ],
+    "oui": [
+     "tete",
+     "tetecote",
+     "tetepulsat",
+     "aura",
+     "nausee",
+     "lumiere"
+    ],
+    "classementObtenu": [
+     "migraine 82%",
+     "migraineaura 18%",
+     "cephmedoc 0%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "recidive (P=0.85)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 35,
+    "sexe": "F",
+    "mois": 10,
+    "fact": [
+     "migraine_atcd"
+    ],
+    "oui": [
+     "tete",
+     "tetepulsat",
+     "aura",
+     "lumiere",
+     "nausee",
+     "recidive"
+    ],
+    "classementObtenu": [
+     "migraine 82%",
+     "migraineaura 18%",
+     "cephmedoc 0%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "tetecote (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 22,
+    "sexe": "F",
+    "mois": 3,
+    "fact": [
+     "fam_migraine"
+    ],
+    "oui": [
+     "tete",
+     "tetecote",
+     "aura",
+     "lumiere"
+    ],
+    "classementObtenu": [
+     "migraine 56%",
+     "migraineaura 43%",
+     "tension 0%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "tetepulsat (P=0.65)",
+     "recidive (P=0.85)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 41,
+    "sexe": "M",
+    "mois": 7,
+    "fact": [
+     "migraine_atcd"
+    ],
+    "oui": [
+     "tete",
+     "aura",
+     "nausee",
+     "vomis",
+     "lumiere"
+    ],
+    "classementObtenu": [
+     "migraine 80%",
+     "migraineaura 20%",
+     "cephmedoc 0%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "tetecote (P=0.7)",
+     "tetepulsat (P=0.65)",
+     "recidive (P=0.85)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "grappe",
+  "nom": "Céphalée en grappe",
+  "cas": 4,
+  "top1": 2,
+  "top3": 2,
+  "prisPar": {
+   "tension": 1,
+   "rhume": 1
+  },
+  "echecs": [
+   {
+    "age": 29,
+    "sexe": "M",
+    "mois": 4,
+    "fact": [
+     "fumeur"
+    ],
+    "oui": [
+     "tete",
+     "tetegrappe",
+     "nuit",
+     "yeuxlarmes"
+    ],
+    "classementObtenu": [
+     "tension 8%",
+     "intoxalcool 4%",
+     "htasevere 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "tetecote (P=0.97)",
+     "nez (P=0.7)",
+     "debut (P=0.7)",
+     "recidive (P=0.9)",
+     "fumeur (P=0.75)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 38,
+    "sexe": "F",
+    "mois": 9,
+    "fact": [],
+    "oui": [
+     "tete",
+     "tetegrappe",
+     "yeuxlarmes",
+     "nez"
+    ],
+    "classementObtenu": [
+     "rhume 13%",
+     "tension 10%",
+     "entorse 4%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "tetecote (P=0.97)",
+     "debut (P=0.7)",
+     "nuit (P=0.7)",
+     "recidive (P=0.9)",
+     "fumeur (P=0.75)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "vppb",
+  "nom": "Vertige positionnel",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "nevritevest",
+  "nom": "Névrite vestibulaire",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "meniere",
+  "nom": "Maladie de Ménière",
+  "cas": 4,
+  "top1": 3,
+  "top3": 3,
+  "prisPar": {
+   "bouchon": 1
+  },
+  "echecs": [
+   {
+    "age": 60,
+    "sexe": "M",
+    "mois": 7,
+    "fact": [],
+    "oui": [
+     "acouphene",
+     "surdite",
+     "recidive",
+     "progress"
+    ],
+    "classementObtenu": [
+     "bouchon 5%",
+     "hta 4%",
+     "diabete2 4%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "progress (P dans ton profil: 0.05)"
+    ],
+    "signesAttendusMaisAbsents": [
+     "vertige (P=0.95)",
+     "nausee (P=0.7)",
+     "debut (P=0.8)",
+     "equilibre (P=0.6)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "progress"
+    ]
+   }
+  ]
+ }
+]

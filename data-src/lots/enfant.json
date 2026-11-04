@@ -1,0 +1,132 @@
+[
+ {
+  "id": "roseole",
+  "n": "Roséole",
+  "c": "",
+  "fam": "enfant",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.006,
+  "traumato": false
+ },
+ {
+  "id": "megalery",
+  "n": "Mégalérythème épidémique (5e maladie)",
+  "c": "",
+  "fam": "enfant",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.005,
+  "traumato": false
+ },
+ {
+  "id": "piedmainbouche",
+  "n": "Syndrome pieds-mains-bouche",
+  "c": "",
+  "fam": "enfant",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.006,
+  "traumato": false
+ },
+ {
+  "id": "coliquenourr",
+  "n": "Coliques du nourrisson",
+  "c": "",
+  "fam": "enfant",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.012,
+  "traumato": false
+ },
+ {
+  "id": "refluxnourr",
+  "n": "Reflux du nourrisson",
+  "c": "",
+  "fam": "enfant",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.012,
+  "traumato": false
+ },
+ {
+  "id": "bronchiolite",
+  "n": "Bronchiolite",
+  "c": "",
+  "fam": "enfant",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "croup",
+  "n": "Laryngite aiguë de l'enfant (croup)",
+  "c": "",
+  "fam": "enfant",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.004,
+  "traumato": false
+ },
+ {
+  "id": "invagination",
+  "n": "Invagination intestinale",
+  "c": "",
+  "fam": "enfant",
+  "urg": "15",
+  "grave": true,
+  "p": 0.001,
+  "traumato": false
+ },
+ {
+  "id": "fievrenourr",
+  "n": "Fièvre du nourrisson de moins de 3 mois",
+  "c": "",
+  "fam": "enfant",
+  "urg": "urgences",
+  "grave": true,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "dentition",
+  "n": "Poussée dentaire",
+  "c": "",
+  "fam": "enfant",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "erythemefess",
+  "n": "Érythème fessier",
+  "c": "",
+  "fam": "enfant",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.015,
+  "traumato": false
+ },
+ {
+  "id": "allergielait",
+  "n": "Allergie au lait de vache",
+  "c": "",
+  "fam": "enfant",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.005,
+  "traumato": false
+ },
+ {
+  "id": "enuresie",
+  "n": "Pipi au lit",
+  "c": "",
+  "fam": "enfant",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ }
+]

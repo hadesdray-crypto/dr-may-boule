@@ -1,0 +1,591 @@
+[
+ {
+  "id": "vaginose",
+  "nom": "Vaginose bactérienne",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "mycosevag",
+  "nom": "Mycose vaginale",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "endometriose",
+  "nom": "Endométriose",
+  "cas": 4,
+  "top1": 1,
+  "top3": 2,
+  "prisPar": {
+   "dysmenorrhee": 2,
+   "menorragie": 1
+  },
+  "echecs": [
+   {
+    "age": 28,
+    "sexe": "F",
+    "mois": 3,
+    "fact": [],
+    "oui": [
+     "reglesdoul",
+     "douleurpelv",
+     "diarrhee",
+     "constip",
+     "fatigue"
+    ],
+    "classementObtenu": [
+     "dysmenorrhee 48%",
+     "kysteovaire 12%",
+     "endometriose 5%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "ventre (P=0.65)",
+     "recidive (P=0.7)",
+     "progress (P=0.7)",
+     "duree10 (P=0.8)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 24,
+    "sexe": "F",
+    "mois": 6,
+    "fact": [],
+    "oui": [
+     "reglesdoul",
+     "douleurpelv",
+     "ventrebas",
+     "ventre"
+    ],
+    "classementObtenu": [
+     "dysmenorrhee 73%",
+     "kysteovaire 23%",
+     "infpelv 2%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "recidive (P=0.7)",
+     "progress (P=0.7)",
+     "duree10 (P=0.8)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 41,
+    "sexe": "F",
+    "mois": 1,
+    "fact": [],
+    "oui": [
+     "douleurpelv",
+     "reglesabond",
+     "fatigue",
+     "ventregonfle",
+     "pipi"
+    ],
+    "classementObtenu": [
+     "menorragie 29%",
+     "anemiefer 8%",
+     "diabete2 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "pipi (P dans ton profil: 0.10)"
+    ],
+    "signesAttendusMaisAbsents": [
+     "reglesdoul (P=0.9)",
+     "ventre (P=0.65)",
+     "recidive (P=0.7)",
+     "progress (P=0.7)",
+     "duree10 (P=0.8)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "reglesabond"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sopk",
+  "nom": "Syndrome des ovaires polykystiques",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "dysmenorrhee",
+  "nom": "Règles douloureuses",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "menorragie",
+  "nom": "Règles très abondantes",
+  "cas": 4,
+  "top1": 2,
+  "top3": 3,
+  "prisPar": {
+   "anemiefer": 2
+  },
+  "echecs": [
+   {
+    "age": 38,
+    "sexe": "F",
+    "mois": 3,
+    "fact": [],
+    "oui": [
+     "reglesabond",
+     "pale",
+     "fatigue",
+     "souffleeffort",
+     "souffle"
+    ],
+    "classementObtenu": [
+     "anemiefer 83%",
+     "anemie 12%",
+     "menorragie 1%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "souffleeffort (P dans ton profil: 0.04, absent => bruit de fond)"
+    ],
+    "signesAttendusMaisAbsents": [
+     "recidive (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "souffleeffort",
+     "souffle"
+    ]
+   },
+   {
+    "age": 16,
+    "sexe": "F",
+    "mois": 2,
+    "fact": [],
+    "oui": [
+     "reglesabond",
+     "fatigue",
+     "vertigedebout",
+     "duree10"
+    ],
+    "classementObtenu": [
+     "anemiefer 84%",
+     "anemie 2%",
+     "sopk 1%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "recidive (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "kysteovaire",
+  "nom": "Kyste de l'ovaire",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "infpelv",
+  "nom": "Infection pelvienne (annexite)",
+  "cas": 4,
+  "top1": 3,
+  "top3": 4,
+  "prisPar": {
+   "istbact": 1
+  },
+  "echecs": [
+   {
+    "age": 28,
+    "sexe": "F",
+    "mois": 10,
+    "fact": [],
+    "oui": [
+     "douleurpelv",
+     "fievre",
+     "saignementhors",
+     "ecoulement",
+     "rapportrisque"
+    ],
+    "classementObtenu": [
+     "istbact 82%",
+     "infpelv 15%",
+     "vaginose 1%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "ventre (P=0.9)",
+     "ventrebas (P=0.75)",
+     "progress (P=0.6)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "menopause",
+  "nom": "Ménopause",
+  "cas": 4,
+  "top1": 0,
+  "top3": 1,
+  "prisPar": {
+   "panaris": 1,
+   "anxiete": 1,
+   "diabete2": 1,
+   "anemiefer": 1
+  },
+  "echecs": [
+   {
+    "age": 52,
+    "sexe": "F",
+    "mois": 6,
+    "fact": [],
+    "oui": [
+     "bouffees",
+     "sueursnuit",
+     "retardregles",
+     "insomnie"
+    ],
+    "classementObtenu": [
+     "panaris 4%",
+     "hta 4%",
+     "reflux 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "cycleirr (P=0.6)",
+     "progress (P=0.8)",
+     "duree10 (P=0.8)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 49,
+    "sexe": "F",
+    "mois": 11,
+    "fact": [],
+    "oui": [
+     "bouffees",
+     "cycleirr",
+     "humeur",
+     "insomnie",
+     "anxiete"
+    ],
+    "classementObtenu": [
+     "anxiete 18%",
+     "insomnie 12%",
+     "menopause 8%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "progress (P=0.8)",
+     "duree10 (P=0.8)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "anxiete"
+    ]
+   },
+   {
+    "age": 54,
+    "sexe": "F",
+    "mois": 2,
+    "fact": [],
+    "oui": [
+     "bouffees",
+     "retardregles",
+     "sueursnuit",
+     "chaleurmal"
+    ],
+    "classementObtenu": [
+     "diabete2 5%",
+     "panaris 4%",
+     "bouchon 4%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "chaleurmal (P dans ton profil: 0.04, absent => bruit de fond)"
+    ],
+    "signesAttendusMaisAbsents": [
+     "cycleirr (P=0.6)",
+     "progress (P=0.8)",
+     "duree10 (P=0.8)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 47,
+    "sexe": "F",
+    "mois": 9,
+    "fact": [],
+    "oui": [
+     "cycleirr",
+     "bouffees",
+     "fatigue",
+     "duree10"
+    ],
+    "classementObtenu": [
+     "anemiefer 12%",
+     "diabete2 6%",
+     "mycosevag 4%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "progress (P=0.8)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "grossessedeb",
+  "nom": "Grossesse débutante",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "nauseegross",
+  "nom": "Nausées de grossesse",
+  "cas": 4,
+  "top1": 3,
+  "top3": 4,
+  "prisPar": {
+   "grossessedeb": 1
+  },
+  "echecs": [
+   {
+    "age": 29,
+    "sexe": "F",
+    "mois": 5,
+    "fact": [
+     "grossesse"
+    ],
+    "oui": [
+     "enceinte",
+     "nausee",
+     "vomis",
+     "appetit",
+     "amaigri",
+     "deshydrat",
+     "fatigue"
+    ],
+    "classementObtenu": [
+     "grossessedeb 18%",
+     "mycosevag 7%",
+     "nauseegross 5%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "deshydrat (P dans ton profil: 0.08)"
+    ],
+    "signesAttendusMaisAbsents": [
+     "grossesse (P=0.9)",
+     "nauseematin (P=0.9)",
+     "retardregles (P=0.8)",
+     "seinsdoul (P=0.6)",
+     "progress (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "fausscouche",
+  "nom": "Fausse couche possible",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "geu",
+  "nom": "Grossesse extra-utérine",
+  "cas": 4,
+  "top1": 2,
+  "top3": 3,
+  "prisPar": {
+   "kysteovaire": 1,
+   "fausscouche": 1
+  },
+  "echecs": [
+   {
+    "age": 25,
+    "sexe": "F",
+    "mois": 3,
+    "fact": [],
+    "oui": [
+     "retardregles",
+     "enceinte",
+     "douleurpelv",
+     "ventre",
+     "ventrebas"
+    ],
+    "classementObtenu": [
+     "kysteovaire 85%",
+     "fausscouche 6%",
+     "infpelv 5%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "saigngross (P=0.85)",
+     "saignementhors (P=0.75)",
+     "debut (P=0.6)",
+     "rapportrisque (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 37,
+    "sexe": "F",
+    "mois": 8,
+    "fact": [
+     "grossesse"
+    ],
+    "oui": [
+     "enceinte",
+     "retardregles",
+     "saignementhors",
+     "ventre",
+     "douleurpelv"
+    ],
+    "classementObtenu": [
+     "fausscouche 92%",
+     "grossessedeb 4%",
+     "geu 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "saigngross (P=0.85)",
+     "ventrebas (P=0.7)",
+     "debut (P=0.6)",
+     "rapportrisque (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "preeclampsie",
+  "nom": "Pré-éclampsie (grossesse avec tension haute)",
+  "cas": 4,
+  "top1": 1,
+  "top3": 1,
+  "prisPar": {
+   "tension": 1,
+   "gastrite": 1,
+   "varices": 1
+  },
+  "echecs": [
+   {
+    "age": 34,
+    "sexe": "F",
+    "mois": 10,
+    "fact": [
+     "grossesse",
+     "fam_hta"
+    ],
+    "oui": [
+     "grossesse",
+     "hta140",
+     "tete",
+     "oedemejambes",
+     "visionbaisse"
+    ],
+    "classementObtenu": [
+     "tension 8%",
+     "cystite 3%",
+     "tiquepiq 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "enceinte (P=0.98)",
+     "progress (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 22,
+    "sexe": "F",
+    "mois": 2,
+    "fact": [
+     "grossesse"
+    ],
+    "oui": [
+     "grossesse",
+     "hta180",
+     "tete",
+     "mouches",
+     "ventre",
+     "ventrehaut",
+     "nausee"
+    ],
+    "classementObtenu": [
+     "gastrite 32%",
+     "coliquehep 8%",
+     "reflux 6%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "enceinte (P=0.98)",
+     "hta140 (P=0.9)",
+     "oedemejambes (P=0.6)",
+     "progress (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "ventrehaut"
+    ]
+   },
+   {
+    "age": 31,
+    "sexe": "F",
+    "mois": 7,
+    "fact": [
+     "grossesse",
+     "obesite"
+    ],
+    "oui": [
+     "grossesse",
+     "hta140",
+     "oedemejambes",
+     "progress"
+    ],
+    "classementObtenu": [
+     "varices 14%",
+     "incontinence 4%",
+     "anemiefer 4%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "enceinte (P=0.98)",
+     "tete (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "mastite",
+  "nom": "Mastite (infection du sein)",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ }
+]

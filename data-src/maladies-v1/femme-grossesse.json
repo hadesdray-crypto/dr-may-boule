@@ -1,0 +1,996 @@
+{
+ "vaginose": {
+  "s": {
+   "pertesodeur": 0.8,
+   "pertes": 0.35,
+   "ecoulement": 0.7,
+   "demangintime": 0.25,
+   "pipi": 0.1,
+   "fievre": 0.03,
+   "douleurpelv": 0.08,
+   "ventre": 0.08,
+   "rapportrisque": 0.35,
+   "ulcerationgen": 0.02,
+   "enceinte": 0.08,
+   "grossesse": 0.05,
+   "pilule": 0.3,
+   "recidive": 0.45,
+   "contact": 0.05,
+   "retardregles": 0.07,
+   "saignementhors": 0.05,
+   "boutons": 0.02,
+   "pipifreq": 0.08
+  },
+  "a": "Évite les toilettes intimes trop poussées et les douches vaginales, lave-toi doucement à l'eau avec un savon doux. Porte des sous-vêtements en coton.",
+  "m": "Consulte ton médecin ou ta sage-femme dans la semaine pour confirmer la piste et recevoir un traitement adapté, surtout si tu es enceinte.",
+  "src": "HAS ; NICE CKS Bacterial vaginosis ; Ameli ; CNGOF",
+  "age": [
+   [
+    0,
+    10,
+    0.001
+   ],
+   [
+    10,
+    13,
+    0.2
+   ],
+   [
+    13,
+    50,
+    1
+   ],
+   [
+    50,
+    120,
+    0.3
+   ]
+  ],
+  "sexe": {
+   "F": 1,
+   "M": 0.001
+  },
+  "risk": {
+   "grossesse": 1.3,
+   "immunodep": 1.1
+  }
+ },
+ "mycosevag": {
+  "s": {
+   "pertes": 0.85,
+   "demangintime": 0.9,
+   "ecoulement": 0.6,
+   "pertesodeur": 0.07,
+   "pipi": 0.3,
+   "douleurpelv": 0.06,
+   "fievre": 0.03,
+   "rapportrisque": 0.2,
+   "recidive": 0.4,
+   "medocnew": 0.3,
+   "enceinte": 0.1,
+   "grossesse": 0.08,
+   "ulcerationgen": 0.05,
+   "ventre": 0.05,
+   "saignementhors": 0.03,
+   "mycoseplis": 0.1,
+   "eruption": 0.08
+  },
+  "a": "Porte des sous-vêtements en coton et évite les vêtements très serrés. Lave-toi doucement, sans savon agressif ni douche vaginale.",
+  "m": "Va voir un médecin, une sage-femme ou ton pharmacien pour confirmer la piste, surtout si c'est la première fois, si tu es enceinte ou si ça revient souvent.",
+  "src": "HAS ; NICE CKS Candida - female genital ; Ameli ; Vidal",
+  "age": [
+   [
+    0,
+    10,
+    0.001
+   ],
+   [
+    10,
+    13,
+    0.2
+   ],
+   [
+    13,
+    50,
+    1
+   ],
+   [
+    50,
+    120,
+    0.3
+   ]
+  ],
+  "sexe": {
+   "F": 1,
+   "M": 0.001
+  },
+  "saison": {
+   "hiver": 0.9,
+   "printemps": 1,
+   "ete": 1.4,
+   "automne": 1
+  },
+  "risk": {
+   "diabete": 2.5,
+   "grossesse": 1.8,
+   "immunodep": 2,
+   "surpoids": 1.2,
+   "obesite": 1.4
+  }
+ },
+ "endometriose": {
+  "s": {
+   "reglesdoul": 0.9,
+   "douleurpelv": 0.7,
+   "reglesabond": 0.4,
+   "ventre": 0.65,
+   "ventrebas": 0.4,
+   "dosbas": 0.3,
+   "douleurdos": 0.35,
+   "fatigue": 0.5,
+   "nausee": 0.3,
+   "diarrhee": 0.2,
+   "constip": 0.25,
+   "ventregonfle": 0.4,
+   "pipi": 0.1,
+   "saignementhors": 0.15,
+   "cycleirr": 0.12,
+   "rapportrisque": 0.1,
+   "recidive": 0.7,
+   "progress": 0.7,
+   "duree10": 0.8,
+   "debut": 0.08,
+   "fievre": 0.04,
+   "pilule": 0.5,
+   "retardregles": 0.08,
+   "nuit": 0.2,
+   "sellesang": 0.05,
+   "pipisang": 0.04
+  },
+  "a": "Une bouillotte chaude sur le ventre et du repos soulagent souvent. Note quand tu as mal pour en parler à ton médecin.",
+  "m": "Prends rendez-vous avec ton médecin ou un gynécologue : des règles très douloureuses qui reviennent méritent d'être explorées. Si la douleur devient violente d'un coup, va aux urgences.",
+  "src": "HAS Endométriose 2017 ; CNGOF ; Ameli ; NICE NG73",
+  "age": [
+   [
+    0,
+    12,
+    0.001
+   ],
+   [
+    12,
+    18,
+    0.6
+   ],
+   [
+    18,
+    45,
+    1.5
+   ],
+   [
+    45,
+    120,
+    0.2
+   ]
+  ],
+  "sexe": {
+   "F": 1,
+   "M": 0.001
+  },
+  "risk": {
+   "grossesse": 0.2
+  },
+  "note": "Estimation : prévalence 5-10 pour cent des femmes, retard de recours long."
+ },
+ "sopk": {
+  "s": {
+   "cycleirr": 0.85,
+   "retardregles": 0.5,
+   "poilsplus": 0.65,
+   "acne": 0.55,
+   "cheveux": 0.25,
+   "surpoids": 0.45,
+   "prisepoids": 0.35,
+   "fatigue": 0.3,
+   "douleurpelv": 0.15,
+   "reglesabond": 0.15,
+   "reglesdoul": 0.1,
+   "progress": 0.6,
+   "duree10": 0.7,
+   "debut": 0.03,
+   "fievre": 0.02,
+   "pilule": 0.3,
+   "humeur": 0.2,
+   "anxiete": 0.2,
+   "enceinte": 0.1,
+   "saignementhors": 0.15,
+   "pertes": 0.05,
+   "diabeteconnu": 0.1,
+   "soif": 0.08
+  },
+  "a": "Bouger régulièrement et manger équilibré aident souvent à régulariser le cycle. Note tes dates de règles pour en parler.",
+  "m": "Prends rendez-vous avec ton médecin ou un gynécologue pour des examens et en parler, surtout si tu veux un bébé un jour. Ce n'est pas urgent.",
+  "src": "HAS ; CNGOF ; NICE CKS PCOS ; Ameli ; Endocrine Society",
+  "age": [
+   [
+    0,
+    12,
+    0.001
+   ],
+   [
+    12,
+    18,
+    1.3
+   ],
+   [
+    18,
+    38,
+    1.5
+   ],
+   [
+    38,
+    120,
+    0.2
+   ]
+  ],
+  "sexe": {
+   "F": 1,
+   "M": 0.001
+  },
+  "risk": {
+   "obesite": 1.8,
+   "surpoids": 1.3,
+   "fam_diabete": 1.3,
+   "diabete": 1.5
+  },
+  "note": "Prévalence 5-10 pour cent."
+ },
+ "dysmenorrhee": {
+  "s": {
+   "reglesdoul": 0.97,
+   "douleurpelv": 0.3,
+   "ventre": 0.8,
+   "ventrebas": 0.55,
+   "ventrecrampes": 0.65,
+   "nausee": 0.3,
+   "diarrhee": 0.2,
+   "tete": 0.3,
+   "dosbas": 0.3,
+   "douleurdos": 0.35,
+   "fatigue": 0.3,
+   "reglesabond": 0.2,
+   "recidive": 0.8,
+   "pilule": 0.2,
+   "fievre": 0.02,
+   "debut": 0.2,
+   "retardregles": 0.05,
+   "saignementhors": 0.05,
+   "enceinte": 0.1,
+   "grossesse": 0.03,
+   "ventredur": 0.01,
+   "pertesodeur": 0.02,
+   "pipi": 0.05
+  },
+  "a": "La chaleur sur le ventre, le repos et un peu de marche douce aident. Boire chaud peut aussi te soulager.",
+  "m": "Si la douleur t'empêche d'aller en cours ou au travail chaque mois, ou si elle augmente avec le temps, consulte ton médecin. Sinon, pas d'urgence.",
+  "src": "HAS ; CNGOF ; NICE CKS Dysmenorrhoea ; Ameli",
+  "age": [
+   [
+    0,
+    10,
+    0.001
+   ],
+   [
+    10,
+    13,
+    0.5
+   ],
+   [
+    13,
+    30,
+    1.8
+   ],
+   [
+    30,
+    45,
+    0.8
+   ],
+   [
+    45,
+    120,
+    0.1
+   ]
+  ],
+  "sexe": {
+   "F": 1,
+   "M": 0.001
+  },
+  "risk": {
+   "fumeur": 1.2
+  }
+ },
+ "menorragie": {
+  "s": {
+   "reglesabond": 0.97,
+   "fatigue": 0.55,
+   "pale": 0.4,
+   "reglesdoul": 0.5,
+   "douleurpelv": 0.25,
+   "ventre": 0.4,
+   "tachy": 0.1,
+   "souffle": 0.15,
+   "vertigedebout": 0.2,
+   "saignementhors": 0.25,
+   "cycleirr": 0.3,
+   "retardregles": 0.08,
+   "malaise": 0.1,
+   "saigne": 0.08,
+   "fievre": 0.02,
+   "debut": 0.1,
+   "recidive": 0.7,
+   "duree10": 0.4,
+   "enceinte": 0.05,
+   "grossesse": 0.02,
+   "pilule": 0.2,
+   "cheveux": 0.15,
+   "pertesodeur": 0.04
+  },
+  "a": "Repose-toi et bois beaucoup. Compte combien de protections tu changes par jour pour en parler au médecin.",
+  "m": "Consulte ton médecin dans les jours qui viennent. Si tu changes de protection toutes les heures, que tu te sens faible ou que tu as des vertiges, va aux urgences.",
+  "src": "HAS ; CNGOF ; NICE NG88 Heavy menstrual bleeding ; Ameli",
+  "age": [
+   [
+    0,
+    11,
+    0.001
+   ],
+   [
+    11,
+    18,
+    0.6
+   ],
+   [
+    18,
+    40,
+    1
+   ],
+   [
+    40,
+    52,
+    1.8
+   ],
+   [
+    52,
+    120,
+    0.2
+   ]
+  ],
+  "sexe": {
+   "F": 1,
+   "M": 0.001
+  },
+  "risk": {
+   "anticoag": 2.5,
+   "obesite": 1.3
+  }
+ },
+ "kysteovaire": {
+  "s": {
+   "douleurpelv": 0.8,
+   "ventre": 0.7,
+   "ventrebas": 0.55,
+   "ventregonfle": 0.3,
+   "fid": 0.2,
+   "ventregauche": 0.2,
+   "debut": 0.4,
+   "progress": 0.4,
+   "nausee": 0.3,
+   "vomis": 0.1,
+   "fievre": 0.1,
+   "cycleirr": 0.3,
+   "retardregles": 0.2,
+   "reglesdoul": 0.3,
+   "rapportrisque": 0.1,
+   "effort": 0.2,
+   "malaise": 0.1,
+   "pale": 0.05,
+   "ventredur": 0.05,
+   "sueursfroides": 0.05,
+   "tachy": 0.1,
+   "saignementhors": 0.15,
+   "pipifreq": 0.15,
+   "constip": 0.15,
+   "pilule": 0.3,
+   "enceinte": 0.15,
+   "saigngross": 0.03,
+   "diarrhee": 0.03
+  },
+  "a": "Repose-toi allongée, évite les efforts et le sport brutal. Ne mange pas trop si la douleur est forte.",
+  "m": "Consulte vite, dans la journée ou le lendemain, pour une échographie. Si la douleur est très forte et brutale, avec des vomissements ou un malaise, va aux urgences.",
+  "src": "HAS ; CNGOF ; NICE CKS ; Ameli ; RCOG",
+  "age": [
+   [
+    0,
+    10,
+    0.05
+   ],
+   [
+    10,
+    13,
+    0.4
+   ],
+   [
+    13,
+    50,
+    1.2
+   ],
+   [
+    50,
+    120,
+    0.3
+   ]
+  ],
+  "sexe": {
+   "F": 1,
+   "M": 0.001
+  },
+  "risk": {},
+  "note": "Torsion possible : orientation rapide."
+ },
+ "infpelv": {
+  "s": {
+   "douleurpelv": 0.9,
+   "ventre": 0.9,
+   "ventrebas": 0.75,
+   "fievre": 0.55,
+   "fievre39": 0.2,
+   "pertes": 0.55,
+   "pertesodeur": 0.3,
+   "ecoulement": 0.55,
+   "saignementhors": 0.35,
+   "rapportrisque": 0.55,
+   "nausee": 0.3,
+   "vomis": 0.1,
+   "frissons": 0.35,
+   "pipi": 0.2,
+   "dosbas": 0.2,
+   "reglesdoul": 0.3,
+   "debut": 0.25,
+   "progress": 0.6,
+   "ventredur": 0.05,
+   "tachy": 0.2,
+   "fatigue": 0.45,
+   "retardregles": 0.1,
+   "enceinte": 0.05,
+   "pilule": 0.3,
+   "recidive": 0.15,
+   "ulcerationgen": 0.04,
+   "contact": 0.03
+  },
+  "a": "Repose-toi, bois de l'eau et évite les rapports en attendant de voir un médecin. Prends ta température.",
+  "m": "Consulte un médecin dans les 24 heures : une infection pelvienne demande un traitement rapide. Va aux urgences si la fièvre est forte ou si la douleur est violente.",
+  "src": "HAS ; CNGOF ; NICE CKS PID ; Santé publique France ; CDC",
+  "age": [
+   [
+    0,
+    13,
+    0.01
+   ],
+   [
+    13,
+    18,
+    1.8
+   ],
+   [
+    18,
+    30,
+    2
+   ],
+   [
+    30,
+    45,
+    1
+   ],
+   [
+    45,
+    120,
+    0.15
+   ]
+  ],
+  "sexe": {
+   "F": 1,
+   "M": 0.001
+  },
+  "risk": {
+   "immunodep": 1.5
+  },
+  "note": "Souvent liée aux IST (chlamydia, gonocoque)."
+ },
+ "menopause": {
+  "s": {
+   "bouffees": 0.8,
+   "retardregles": 0.55,
+   "cycleirr": 0.6,
+   "sueursnuit": 0.55,
+   "insomnie": 0.55,
+   "humeur": 0.3,
+   "anxiete": 0.3,
+   "fatigue": 0.45,
+   "demangintime": 0.25,
+   "pertes": 0.1,
+   "rapportrisque": 0.05,
+   "articmatin": 0.2,
+   "douleurarticul": 0.35,
+   "cheveux": 0.25,
+   "prisepoids": 0.35,
+   "palpit": 0.2,
+   "tete": 0.25,
+   "concentr": 0.3,
+   "memoire": 0.15,
+   "incont": 0.15,
+   "pipifreq": 0.15,
+   "progress": 0.8,
+   "duree10": 0.8,
+   "debut": 0.04,
+   "fievre": 0.02,
+   "seinsdoul": 0.15,
+   "reglesabond": 0.2,
+   "enceinte": 0.03,
+   "grossesse": 0.01,
+   "saignementhors": 0.12,
+   "nausee": 0.04
+  },
+  "a": "Aère ta chambre, habille-toi en couches faciles à enlever et évite l'alcool et les épices si ça aggrave les bouffées. Bouger régulièrement aide beaucoup.",
+  "m": "Parles-en à ton médecin si ça te gêne, il existe des solutions. Consulte aussi si tu saignes alors que tes règles sont arrêtées depuis plus d'un an.",
+  "src": "HAS ; NICE NG23 Menopause ; CNGOF ; Ameli",
+  "age": [
+   [
+    0,
+    40,
+    0.01
+   ],
+   [
+    40,
+    45,
+    0.5
+   ],
+   [
+    45,
+    56,
+    3
+   ],
+   [
+    56,
+    120,
+    0.8
+   ]
+  ],
+  "sexe": {
+   "F": 1,
+   "M": 0.001
+  },
+  "risk": {
+   "fumeur": 1.3
+  }
+ },
+ "grossessedeb": {
+  "s": {
+   "enceinte": 0.97,
+   "retardregles": 0.92,
+   "nauseematin": 0.6,
+   "nausee": 0.65,
+   "seinsdoul": 0.7,
+   "fatigue": 0.7,
+   "pipifreq": 0.4,
+   "sommeiltrop": 0.3,
+   "vomis": 0.2,
+   "rapportrisque": 0.7,
+   "pilule": 0.1,
+   "saignementhors": 0.1,
+   "douleurpelv": 0.2,
+   "ventre": 0.2,
+   "cycleirr": 0.15,
+   "grossesse": 0.4,
+   "tete": 0.3,
+   "constip": 0.2,
+   "odorat": 0.02,
+   "fievre": 0.03,
+   "saigngross": 0.02,
+   "progress": 0.6,
+   "debut": 0.05,
+   "vertigedebout": 0.2,
+   "reflux": 0.2,
+   "appetit": 0.2,
+   "ventregonfle": 0.3,
+   "prisepoids": 0.1,
+   "humeur": 0.1
+  },
+  "a": "Fais un test de grossesse en pharmacie, le matin avec la première urine. Évite alcool, tabac et médicaments sans avis en attendant.",
+  "m": "Confirme avec un test, puis vois ton médecin ou une sage-femme pour le suivi. Si tu as des saignements avec une douleur d'un côté, va aux urgences.",
+  "src": "HAS Suivi de grossesse ; CNGOF ; Ameli ; NICE CKS",
+  "age": [
+   [
+    0,
+    13,
+    0.001
+   ],
+   [
+    13,
+    18,
+    0.5
+   ],
+   [
+    18,
+    40,
+    1.5
+   ],
+   [
+    40,
+    50,
+    0.3
+   ],
+   [
+    50,
+    120,
+    0.001
+   ]
+  ],
+  "sexe": {
+   "F": 1,
+   "M": 0.001
+  },
+  "risk": {
+   "grossesse": 3
+  }
+ },
+ "nauseegross": {
+  "s": {
+   "grossesse": 0.9,
+   "enceinte": 0.95,
+   "nauseematin": 0.9,
+   "nausee": 0.99,
+   "vomis": 0.5,
+   "retardregles": 0.8,
+   "seinsdoul": 0.6,
+   "fatigue": 0.7,
+   "appetit": 0.5,
+   "odorat": 0.02,
+   "pipifreq": 0.35,
+   "reflux": 0.3,
+   "tete": 0.3,
+   "vertigedebout": 0.25,
+   "amaigri": 0.15,
+   "deshydrat": 0.08,
+   "diarrhee": 0.04,
+   "fievre": 0.03,
+   "ventre": 0.15,
+   "douleurpelv": 0.07,
+   "saignementhors": 0.07,
+   "saigngross": 0.01,
+   "debut": 0.05,
+   "progress": 0.7,
+   "hta140": 0.02,
+   "pilule": 0.05,
+   "vomisang": 0.01,
+   "jaunisse": 0.01
+  },
+  "a": "Mange souvent de petites quantités, évite les odeurs fortes et bois par petites gorgées. Un biscuit sec avant de te lever peut aider.",
+  "m": "Parles-en à ton médecin ou ta sage-femme. Consulte vite si tu ne gardes plus rien, si tu perds du poids ou si tu fais très peu pipi.",
+  "src": "HAS ; CNGOF ; NICE CKS Nausea and vomiting in pregnancy ; Ameli",
+  "age": [
+   [
+    0,
+    15,
+    0.001
+   ],
+   [
+    15,
+    40,
+    1.3
+   ],
+   [
+    40,
+    50,
+    0.2
+   ],
+   [
+    50,
+    120,
+    0.001
+   ]
+  ],
+  "sexe": {
+   "F": 1,
+   "M": 0.001
+  },
+  "risk": {
+   "grossesse": 4
+  },
+  "note": "Hyperemesis si vomissements incoercibles."
+ },
+ "fausscouche": {
+  "s": {
+   "enceinte": 0.9,
+   "grossesse": 0.8,
+   "retardregles": 0.85,
+   "saignementhors": 0.9,
+   "douleurpelv": 0.8,
+   "ventre": 0.8,
+   "ventrecrampes": 0.7,
+   "ventrebas": 0.65,
+   "dosbas": 0.4,
+   "douleurdos": 0.4,
+   "reglesabond": 0.5,
+   "nauseematin": 0.25,
+   "seinsdoul": 0.2,
+   "fievre": 0.05,
+   "malaise": 0.15,
+   "pale": 0.1,
+   "tachy": 0.1,
+   "saigngross": 0.12,
+   "effort": 0.1,
+   "debut": 0.5,
+   "vertigedebout": 0.2,
+   "pertesodeur": 0.04,
+   "sellesang": 0.01,
+   "pipi": 0.08,
+   "recidive": 0.15,
+   "nausee": 0.3,
+   "ventredur": 0.02
+  },
+  "a": "Allonge-toi au calme, note la quantité de sang et garde les protections pour les montrer. Ne mets ni tampon ni rien dans le vagin.",
+  "m": "Va aux urgences ou appelle ton gynécologue ou ta sage-femme le jour même. Appelle le 15 si tu saignes beaucoup, si tu as un malaise ou une très forte douleur.",
+  "src": "HAS ; CNGOF ; NICE NG126 Ectopic pregnancy and miscarriage ; Ameli",
+  "age": [
+   [
+    0,
+    15,
+    0.001
+   ],
+   [
+    15,
+    35,
+    1
+   ],
+   [
+    35,
+    42,
+    2
+   ],
+   [
+    42,
+    50,
+    3
+   ],
+   [
+    50,
+    120,
+    0.001
+   ]
+  ],
+  "sexe": {
+   "F": 1,
+   "M": 0.001
+  },
+  "risk": {
+   "grossesse": 5,
+   "fumeur": 1.3,
+   "alcool": 1.3
+  },
+  "note": "Fréquence 15 pour cent des grossesses connues."
+ },
+ "geu": {
+  "s": {
+   "enceinte": 0.85,
+   "grossesse": 0.5,
+   "retardregles": 0.85,
+   "saigngross": 0.85,
+   "saignementhors": 0.75,
+   "douleurpelv": 0.95,
+   "ventre": 0.95,
+   "ventrebas": 0.7,
+   "debut": 0.6,
+   "malaise": 0.4,
+   "perteconn": 0.1,
+   "vertigedebout": 0.35,
+   "pale": 0.35,
+   "tachy": 0.35,
+   "hypotens": 0.2,
+   "sueursfroides": 0.25,
+   "sueursnuit": 0.03,
+   "nausee": 0.35,
+   "douleurdos": 0.2,
+   "diarrhee": 0.1,
+   "ventredur": 0.15,
+   "fievre": 0.05,
+   "seinsdoul": 0.4,
+   "nauseematin": 0.3,
+   "rapportrisque": 0.7,
+   "pilule": 0.1,
+   "recidive": 0.1,
+   "pipi": 0.07,
+   "fid": 0.2,
+   "ventregauche": 0.2,
+   "effort": 0.1,
+   "souffle": 0.1,
+   "constip": 0.05
+  },
+  "a": "Reste allongée, ne mange ni ne bois rien, et ne conduis pas. Demande à quelqu'un de rester avec toi.",
+  "m": "Appelle le 15 (ou le 112) tout de suite si tu es peut-être enceinte avec une douleur d'un côté du ventre et des saignements ou un malaise. C'est une urgence vitale.",
+  "src": "HAS ; CNGOF ; NICE NG126 ; SAMU-Urgences de France ; Ameli",
+  "age": [
+   [
+    0,
+    15,
+    0.001
+   ],
+   [
+    15,
+    30,
+    1
+   ],
+   [
+    30,
+    45,
+    1.5
+   ],
+   [
+    45,
+    120,
+    0.001
+   ]
+  ],
+  "sexe": {
+   "F": 1,
+   "M": 0.001
+  },
+  "risk": {
+   "fumeur": 1.5,
+   "grossesse": 4
+  },
+  "note": "Estimation : toute douleur pelvienne avec test positif ou retard = GEU jusqu'à preuve du contraire."
+ },
+ "preeclampsie": {
+  "s": {
+   "grossesse": 0.98,
+   "enceinte": 0.98,
+   "hta140": 0.9,
+   "hta180": 0.2,
+   "tete": 0.7,
+   "oedemejambes": 0.6,
+   "visionbaisse": 0.15,
+   "mouches": 0.35,
+   "ventrehaut": 0.3,
+   "ventre": 0.4,
+   "nausee": 0.3,
+   "vomis": 0.15,
+   "gonflevisage": 0.1,
+   "prisepoids": 0.45,
+   "convulsion": 0.03,
+   "confus": 0.04,
+   "acouphene": 0.15,
+   "souffle": 0.15,
+   "fievre": 0.04,
+   "saigngross": 0.03,
+   "retardregles": 0.5,
+   "progress": 0.7,
+   "debut": 0.15,
+   "hypertens": 0.2,
+   "soufflerepos": 0.05,
+   "fatigue": 0.4,
+   "douleurthor": 0.05,
+   "ventredroit": 0.15,
+   "saignementhors": 0.05
+  },
+  "a": "Allonge-toi sur le côté gauche, au calme, et ne conduis pas. Si possible, fais prendre ta tension par quelqu'un.",
+  "m": "Va aux urgences ou à la maternité tout de suite si tu es enceinte avec une tension haute, de forts maux de tête, des éclairs devant les yeux ou des gonflements. Appelle le 15 si tu as une convulsion ou si tu te sens confuse.",
+  "src": "HAS ; CNGOF ; NICE NG133 ; Ameli ; OMS",
+  "age": [
+   [
+    0,
+    15,
+    0.001
+   ],
+   [
+    15,
+    18,
+    1.5
+   ],
+   [
+    18,
+    35,
+    1
+   ],
+   [
+    35,
+    50,
+    1.8
+   ],
+   [
+    50,
+    120,
+    0.001
+   ]
+  ],
+  "sexe": {
+   "F": 1,
+   "M": 0.001
+  },
+  "risk": {
+   "grossesse": 20,
+   "hta": 3,
+   "diabete": 2,
+   "obesite": 1.8,
+   "fam_hta": 1.3,
+   "migraine_atcd": 1.2
+  },
+  "note": "Surtout après 20 semaines."
+ },
+ "mastite": {
+  "s": {
+   "seinsdoul": 0.97,
+   "fievre": 0.7,
+   "fievre39": 0.25,
+   "frissons": 0.55,
+   "courba": 0.55,
+   "fatigue": 0.65,
+   "peauchaude": 0.4,
+   "eruption": 0.3,
+   "abcescut": 0.08,
+   "tete": 0.3,
+   "nausee": 0.15,
+   "ganglionsaut": 0.3,
+   "debut": 0.55,
+   "progress": 0.4,
+   "douleurpelv": 0.02,
+   "ventre": 0.03,
+   "toux": 0.04,
+   "gorge": 0.05,
+   "pertes": 0.03,
+   "retardregles": 0.1,
+   "grossesse": 0.1,
+   "enceinte": 0.07,
+   "recidive": 0.2,
+   "tachy": 0.15,
+   "saignementhors": 0.02,
+   "diarrhee": 0.03
+  },
+  "a": "Si tu allaites, continue de vider le sein doucement, avec des tétées fréquentes, et repose-toi. Du froid après la tétée peut soulager.",
+  "m": "Consulte ton médecin ou ta sage-femme dans la journée si tu as de la fièvre ou un sein rouge et chaud. Si une boule dure se forme ou si tu te sens très mal, va aux urgences.",
+  "src": "HAS ; CNGOF ; NICE CKS Mastitis ; Ameli ; OMS",
+  "age": [
+   [
+    0,
+    15,
+    0.001
+   ],
+   [
+    15,
+    18,
+    0.3
+   ],
+   [
+    18,
+    40,
+    1.8
+   ],
+   [
+    40,
+    50,
+    0.3
+   ],
+   [
+    50,
+    120,
+    0.1
+   ]
+  ],
+  "sexe": {
+   "F": 1,
+   "M": 0.01
+  },
+  "risk": {
+   "immunodep": 1.2
+  },
+  "note": "Le plus souvent en allaitement."
+ }
+}

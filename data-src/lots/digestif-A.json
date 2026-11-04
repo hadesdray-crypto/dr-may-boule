@@ -1,0 +1,112 @@
+[
+ {
+  "id": "gastro",
+  "n": "Gastro-entérite",
+  "c": "1A40",
+  "fam": "digestif",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.08,
+  "traumato": false
+ },
+ {
+  "id": "appendicite",
+  "n": "Appendicite",
+  "c": "DB10",
+  "fam": "digestif",
+  "urg": "urgences",
+  "grave": true,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "reflux",
+  "n": "Reflux gastro-œsophagien",
+  "c": "",
+  "fam": "digestif",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.04,
+  "traumato": false
+ },
+ {
+  "id": "gastrite",
+  "n": "Gastrite",
+  "c": "",
+  "fam": "digestif",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.02,
+  "traumato": false
+ },
+ {
+  "id": "ulcere",
+  "n": "Ulcère de l'estomac",
+  "c": "",
+  "fam": "digestif",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.008,
+  "traumato": false
+ },
+ {
+  "id": "coliquehep",
+  "n": "Colique hépatique (calculs de la vésicule)",
+  "c": "",
+  "fam": "digestif",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.008,
+  "traumato": false
+ },
+ {
+  "id": "cholecystite",
+  "n": "Cholécystite (vésicule infectée)",
+  "c": "",
+  "fam": "digestif",
+  "urg": "urgences",
+  "grave": true,
+  "p": 0.003,
+  "traumato": false
+ },
+ {
+  "id": "pancreatite",
+  "n": "Pancréatite",
+  "c": "",
+  "fam": "digestif",
+  "urg": "urgences",
+  "grave": true,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "diverticulite",
+  "n": "Diverticulite",
+  "c": "",
+  "fam": "digestif",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.004,
+  "traumato": false
+ },
+ {
+  "id": "colopathie",
+  "n": "Colopathie fonctionnelle (ventre sensible)",
+  "c": "",
+  "fam": "digestif",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.04,
+  "traumato": false
+ },
+ {
+  "id": "constipation",
+  "n": "Constipation",
+  "c": "",
+  "fam": "digestif",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.05,
+  "traumato": false
+ }
+]

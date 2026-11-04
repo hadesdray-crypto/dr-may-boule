@@ -1,0 +1,187 @@
+[
+ {
+  "id": "paludisme",
+  "n": "Paludisme (après un voyage)",
+  "fam": "infectieux-orl"
+ },
+ {
+  "id": "dengue",
+  "n": "Dengue ou fièvre après voyage",
+  "fam": "infectieux-orl"
+ },
+ {
+  "id": "hepatite",
+  "n": "Hépatite virale",
+  "fam": "infectieux-orl"
+ },
+ {
+  "id": "tuberculose",
+  "n": "Tuberculose",
+  "fam": "respiratoire"
+ },
+ {
+  "id": "bpco",
+  "n": "BPCO (bronches abîmées par le tabac)",
+  "fam": "respiratoire"
+ },
+ {
+  "id": "embolie",
+  "n": "Embolie pulmonaire (caillot dans le poumon)",
+  "fam": "respiratoire"
+ },
+ {
+  "id": "pneumothorax",
+  "n": "Pneumothorax (poumon qui se décolle)",
+  "fam": "respiratoire"
+ },
+ {
+  "id": "oedemepulm",
+  "n": "Œdème pulmonaire (eau dans les poumons)",
+  "fam": "respiratoire"
+ },
+ {
+  "id": "pleuresie",
+  "n": "Pleurésie",
+  "fam": "respiratoire"
+ },
+ {
+  "id": "fausseroute",
+  "n": "Fausse route ou objet inhalé",
+  "fam": "respiratoire"
+ },
+ {
+  "id": "touxpost",
+  "n": "Toux qui traîne après une infection",
+  "fam": "respiratoire"
+ },
+ {
+  "id": "infarctus",
+  "n": "Infarctus du cœur",
+  "fam": "cardio"
+ },
+ {
+  "id": "angor",
+  "n": "Angine de poitrine (angor)",
+  "fam": "cardio"
+ },
+ {
+  "id": "dissection",
+  "n": "Déchirure de l'aorte",
+  "fam": "cardio"
+ },
+ {
+  "id": "hta",
+  "n": "Hypertension artérielle",
+  "fam": "cardio"
+ },
+ {
+  "id": "htasevere",
+  "n": "Poussée de tension très élevée",
+  "fam": "cardio"
+ },
+ {
+  "id": "fibrillation",
+  "n": "Fibrillation auriculaire (rythme irrégulier)",
+  "fam": "cardio"
+ },
+ {
+  "id": "palpitbenin",
+  "n": "Palpitations bénignes",
+  "fam": "cardio"
+ },
+ {
+  "id": "insuffcard",
+  "n": "Insuffisance cardiaque",
+  "fam": "cardio"
+ },
+ {
+  "id": "phlebite",
+  "n": "Phlébite (caillot dans la jambe)",
+  "fam": "cardio"
+ },
+ {
+  "id": "malvagal",
+  "n": "Malaise vagal",
+  "fam": "cardio"
+ },
+ {
+  "id": "hypotortho",
+  "n": "Baisse de tension en se levant",
+  "fam": "cardio"
+ },
+ {
+  "id": "pericardite",
+  "n": "Péricardite",
+  "fam": "cardio"
+ },
+ {
+  "id": "arterite",
+  "n": "Artérite des jambes",
+  "fam": "cardio"
+ },
+ {
+  "id": "varices",
+  "n": "Varices",
+  "fam": "cardio"
+ },
+ {
+  "id": "reflux",
+  "n": "Reflux gastro-œsophagien",
+  "fam": "digestif"
+ },
+ {
+  "id": "gastrite",
+  "n": "Gastrite",
+  "fam": "digestif"
+ },
+ {
+  "id": "ulcere",
+  "n": "Ulcère de l'estomac",
+  "fam": "digestif"
+ },
+ {
+  "id": "coliquehep",
+  "n": "Colique hépatique (calculs de la vésicule)",
+  "fam": "digestif"
+ },
+ {
+  "id": "cholecystite",
+  "n": "Cholécystite (vésicule infectée)",
+  "fam": "digestif"
+ },
+ {
+  "id": "pancreatite",
+  "n": "Pancréatite",
+  "fam": "digestif"
+ },
+ {
+  "id": "diverticulite",
+  "n": "Diverticulite",
+  "fam": "digestif"
+ },
+ {
+  "id": "colopathie",
+  "n": "Colopathie fonctionnelle (ventre sensible)",
+  "fam": "digestif"
+ },
+ {
+  "id": "constipation",
+  "n": "Constipation",
+  "fam": "digestif"
+ },
+ {
+  "id": "occlusion",
+  "n": "Occlusion intestinale",
+  "fam": "digestif"
+ },
+ {
+  "id": "peritonite",
+  "n": "Péritonite",
+  "fam": "digestif"
+ },
+ {
+  "id": "hemorroides",
+  "n": "Hémorroïdes",
+  "fam": "digestif"
+ }
+]

@@ -1,0 +1,1031 @@
+{
+ "roseole": {
+  "s": {
+   "fievre": 0.97,
+   "fievre39": 0.7,
+   "debut": 0.8,
+   "eruption": 0.7,
+   "boutons": 0.6,
+   "bebeeruption": 0.7,
+   "appetit": 0.4,
+   "nez": 0.25,
+   "toux": 0.12,
+   "diarrhee": 0.2,
+   "nausee": 0.12,
+   "contact": 0.3,
+   "collectivite": 0.4,
+   "convulsion": 0.07,
+   "fatigue": 0.4,
+   "bebemou": 0.04,
+   "ganglions": 0.15,
+   "yeuxgratte": 0.05,
+   "vesicules": 0.02,
+   "purpura": 0.02,
+   "nuque": 0.02,
+   "touxaboie": 0.01,
+   "siffle": 0.03,
+   "bebepoumon": 0.02,
+   "duree10": 0.02,
+   "progress": 0.15,
+   "pleurs": 0.2,
+   "refusbib": 0.3,
+   "voyage": 0.03
+  },
+  "a": "La fièvre dure environ 3 jours puis des boutons roses apparaissent quand elle tombe. Fais boire souvent l'enfant, découvre-le un peu et garde le lieu pas trop chaud.",
+  "m": "Consulte si la fièvre dure plus de 3 jours, si l'enfant boit mal, est très mou, ou s'il fait une convulsion. Si c'est un bébé de moins de 3 mois, va aux urgences.",
+  "src": "HAS ; Société française de pédiatrie ; Ameli ; Vidal ; NICE CKS (fever in under 5s)",
+  "age": [
+   [
+    0,
+    0.5,
+    1.5
+   ],
+   [
+    0.5,
+    2,
+    6.0
+   ],
+   [
+    2,
+    3,
+    1.5
+   ],
+   [
+    3,
+    120,
+    0.03
+   ]
+  ],
+  "saison": {
+   "hiver": 1,
+   "printemps": 1.2,
+   "ete": 1,
+   "automne": 1
+  },
+  "risk": {},
+  "inc": [
+   5,
+   15
+  ],
+  "note": "Pic 6-24 mois. Éruption apparaît à la défervescence ; l'éruption seule ne se voit qu'après la fièvre, d'où fievre élevée mais éruption à 0.7."
+ },
+ "megalery": {
+  "s": {
+   "joues": 0.9,
+   "eruption": 0.85,
+   "boutons": 0.6,
+   "demangeaisons": 0.3,
+   "fievre": 0.2,
+   "fievre39": 0.05,
+   "fatigue": 0.2,
+   "courba": 0.1,
+   "nez": 0.3,
+   "gorge": 0.15,
+   "tete": 0.15,
+   "douleurarticul": 0.1,
+   "contact": 0.5,
+   "collectivite": 0.6,
+   "debut": 0.3,
+   "progress": 0.4,
+   "vesicules": 0.02,
+   "purpura": 0.01,
+   "toux": 0.12,
+   "diarrhee": 0.07,
+   "appetit": 0.1,
+   "nuque": 0.01,
+   "bebemou": 0.01,
+   "urticaire": 0.03,
+   "duree10": 0.2,
+   "saison": 0.03
+  },
+  "a": "Les joues rouges comme giflées puis la dentelle sur les bras et les cuisses passent toutes seules en 1 à 3 semaines. L'enfant n'est plus contagieux quand les boutons sortent.",
+  "m": "Consulte si l'enfant est très fatigué ou pâle, s'il a une maladie du sang, ou si une femme enceinte a été en contact. Sinon, pas d'urgence.",
+  "src": "HAS ; Santé publique France ; Ameli ; NICE CKS (parvovirus B19) ; Vidal",
+  "age": [
+   [
+    0,
+    2,
+    0.2
+   ],
+   [
+    2,
+    4,
+    1.5
+   ],
+   [
+    4,
+    11,
+    4.0
+   ],
+   [
+    11,
+    16,
+    1.2
+   ],
+   [
+    16,
+    120,
+    0.3
+   ]
+  ],
+  "saison": {
+   "hiver": 1.2,
+   "printemps": 1.8,
+   "ete": 0.7,
+   "automne": 0.7
+  },
+  "risk": {},
+  "inc": [
+   4,
+   14
+  ]
+ },
+ "piedmainbouche": {
+  "s": {
+   "bouchemainpied": 0.85,
+   "aphtes": 0.8,
+   "vesicules": 0.7,
+   "eruption": 0.6,
+   "boutons": 0.5,
+   "fievre": 0.65,
+   "fievre39": 0.15,
+   "avaler": 0.55,
+   "gorge": 0.55,
+   "appetit": 0.7,
+   "refusbib": 0.6,
+   "bebeeruption": 0.5,
+   "fessier": 0.2,
+   "contact": 0.7,
+   "collectivite": 0.75,
+   "fatigue": 0.4,
+   "diarrhee": 0.2,
+   "nausee": 0.2,
+   "nez": 0.2,
+   "toux": 0.1,
+   "demangeaisons": 0.15,
+   "deshydrat": 0.1,
+   "couches": 0.15,
+   "debut": 0.3,
+   "nuque": 0.02,
+   "purpura": 0.01,
+   "touxaboie": 0.01,
+   "siffle": 0.02,
+   "gonflevisage": 0.01,
+   "voyage": 0.03
+  },
+  "a": "Fais boire souvent, frais et en petites gorgées, et donne des aliments froids et doux. Lave bien les mains et le linge : c'est très contagieux, mais ça guérit en une semaine.",
+  "m": "Consulte si l'enfant refuse de boire, fait très peu pipi, est très mou, ou si la fièvre dure plus de 3 jours. Une raideur de nuque ou une forte somnolence demandent les urgences.",
+  "src": "Santé publique France ; HAS ; Ameli ; NICE CKS (hand, foot and mouth disease) ; OMS",
+  "age": [
+   [
+    0,
+    0.5,
+    0.8
+   ],
+   [
+    0.5,
+    5,
+    3.0
+   ],
+   [
+    5,
+    10,
+    1.3
+   ],
+   [
+    10,
+    120,
+    0.2
+   ]
+  ],
+  "saison": {
+   "hiver": 0.6,
+   "printemps": 1,
+   "ete": 1.6,
+   "automne": 1.6
+  },
+  "risk": {},
+  "inc": [
+   3,
+   6
+  ]
+ },
+ "coliquenourr": {
+  "s": {
+   "pleurs": 0.9,
+   "pleursoir": 0.8,
+   "ventregonfle": 0.6,
+   "ventre": 0.5,
+   "ventrecrampes": 0.4,
+   "regurg": 0.3,
+   "constip": 0.2,
+   "diarrhee": 0.05,
+   "fievre": 0.02,
+   "fievre39": 0.01,
+   "fievrebebe": 0.1,
+   "bebemou": 0.01,
+   "refusbib": 0.08,
+   "vomis": 0.04,
+   "nausee": 0.1,
+   "sellesang": 0.03,
+   "couches": 0.03,
+   "deshydrat": 0.01,
+   "debut": 0.1,
+   "progress": 0.7,
+   "duree10": 0.7,
+   "contact": 0.1,
+   "toux": 0.05,
+   "nez": 0.08,
+   "eruption": 0.05,
+   "bebeeruption": 0.05,
+   "intolait": 0.1,
+   "somnolent": 0.01,
+   "ventredur": 0.01,
+   "arretgaz": 0.01,
+   "cyanose": 0.01,
+   "insomnie": 0.2,
+   "detresse": 0.01
+  },
+  "a": "Les pleurs du soir sont souvent des coliques : porte le bébé, masse doucement son ventre, mets-le au calme. Ne secoue jamais un bébé, pose-le en sécurité et respire si tu es à bout.",
+  "m": "Consulte ton médecin pour vérifier que tout va bien. Va vite aux urgences si le bébé a de la fièvre, du sang dans les selles, des vomissements verts, un ventre dur ou s'il est mou.",
+  "src": "HAS ; NICE CKS (infantile colic) ; Société française de pédiatrie ; Ameli",
+  "age": [
+   [
+    0,
+    0.04,
+    0.5
+   ],
+   [
+    0.04,
+    0.33,
+    6.0
+   ],
+   [
+    0.33,
+    0.5,
+    2.0
+   ],
+   [
+    0.5,
+    1,
+    0.15
+   ],
+   [
+    1,
+    120,
+    0.002
+   ]
+  ],
+  "risk": {
+   "tabacmaison": 1.3
+  },
+  "note": "Diagnostic d'élimination ; règle des 3 (3 h/jour, 3 jours/sem, 3 semaines) à partir de 2-3 semaines jusqu'à 3-4 mois."
+ },
+ "refluxnourr": {
+  "s": {
+   "regurg": 0.97,
+   "vomis": 0.3,
+   "nausee": 0.15,
+   "pleurs": 0.35,
+   "pleursoir": 0.2,
+   "refusbib": 0.2,
+   "apresrepas": 0.7,
+   "reflux": 0.1,
+   "toux": 0.15,
+   "touxnuit": 0.1,
+   "siffle": 0.07,
+   "ventregonfle": 0.15,
+   "ventre": 0.2,
+   "fievre": 0.02,
+   "fievre39": 0.01,
+   "fievrebebe": 0.1,
+   "diarrhee": 0.05,
+   "bebemou": 0.01,
+   "couches": 0.03,
+   "deshydrat": 0.01,
+   "vomisang": 0.01,
+   "sellesang": 0.02,
+   "intolait": 0.1,
+   "eruption": 0.06,
+   "bebeeruption": 0.06,
+   "progress": 0.6,
+   "duree10": 0.65,
+   "contact": 0.08,
+   "cyanose": 0.01,
+   "malaise": 0.02,
+   "insomnie": 0.15,
+   "detresse": 0.01,
+   "debut": 0.1
+  },
+  "a": "Les régurgitations sont fréquentes chez les bébés et passent avec l'âge. Fais des repas plus petits, un rot en cours de repas, et garde le bébé bien droit après, sans le coucher sur le ventre.",
+  "m": "Consulte si le bébé ne grossit pas bien, pleure beaucoup, tousse en mangeant ou refuse de boire. Urgences s'il vomit vert ou du sang, a un ventre dur, est mou, ou fait un malaise.",
+  "src": "HAS ; NICE CKS (gastro-oesophageal reflux in children) ; ESPGHAN/NASPGHAN ; Société française de pédiatrie",
+  "age": [
+   [
+    0,
+    0.04,
+    2.0
+   ],
+   [
+    0.04,
+    0.5,
+    6.0
+   ],
+   [
+    0.5,
+    1,
+    2.5
+   ],
+   [
+    1,
+    1.5,
+    0.5
+   ],
+   [
+    1.5,
+    120,
+    0.002
+   ]
+  ],
+  "risk": {
+   "tabacmaison": 1.3
+  }
+ },
+ "bronchiolite": {
+  "s": {
+   "toux": 0.95,
+   "nez": 0.95,
+   "siffle": 0.75,
+   "bebepoumon": 0.5,
+   "frhaute": 0.5,
+   "souffle": 0.6,
+   "fievre": 0.55,
+   "fievre39": 0.1,
+   "refusbib": 0.6,
+   "appetit": 0.65,
+   "vomis": 0.2,
+   "nausee": 0.25,
+   "regurg": 0.3,
+   "contact": 0.75,
+   "collectivite": 0.55,
+   "progress": 0.7,
+   "debut": 0.15,
+   "fatigue": 0.5,
+   "spo2bas": 0.2,
+   "cyanose": 0.06,
+   "detresse": 0.15,
+   "couches": 0.25,
+   "deshydrat": 0.15,
+   "bebemou": 0.08,
+   "tachy": 0.4,
+   "touxaboie": 0.03,
+   "touxquintes": 0.06,
+   "voixrauque": 0.05,
+   "oreille": 0.1,
+   "diarrhee": 0.15,
+   "eruption": 0.04,
+   "nuque": 0.01,
+   "purpura": 0.01,
+   "touxgrasse": 0.15,
+   "fausseroute": 0.02,
+   "touxnuit": 0.4,
+   "gorge": 0.1,
+   "fievrebebe": 0.1,
+   "duree10": 0.2,
+   "immuno": 0.02,
+   "voyage": 0.02
+  },
+  "a": "Lave le nez avec du sérum physiologique avant chaque repas, fractionne les biberons, garde le bébé à moitié assis et ne fume jamais près de lui. Pas de sirop ni de médicament sans avis du médecin.",
+  "m": "Consulte vite, dans la journée. Appelle le 15 si le bébé respire très vite avec les côtes qui se creusent, devient bleu, boit moins de la moitié, ou s'il a moins de 2 mois.",
+  "src": "HAS (bronchiolite aiguë du nourrisson, 2019) ; Santé publique France ; NICE NG9 ; Ameli ; AAP",
+  "age": [
+   [
+    0,
+    0.17,
+    3.0
+   ],
+   [
+    0.17,
+    0.5,
+    6.0
+   ],
+   [
+    0.5,
+    1,
+    4.0
+   ],
+   [
+    1,
+    2,
+    1.2
+   ],
+   [
+    2,
+    3,
+    0.15
+   ],
+   [
+    3,
+    120,
+    0.002
+   ]
+  ],
+  "saison": {
+   "hiver": 3.0,
+   "printemps": 0.5,
+   "ete": 0.1,
+   "automne": 1.2
+  },
+  "risk": {
+   "tabacmaison": 1.6,
+   "asthme": 1.2,
+   "fam_asthme": 1.2,
+   "fam_allergie": 1.1
+  },
+  "inc": [
+   2,
+   8
+  ],
+  "note": "Premier épisode de gêne respiratoire sifflante avant 2 ans. Au-delà, plutôt asthme du nourrisson."
+ },
+ "croup": {
+  "s": {
+   "touxaboie": 0.9,
+   "toux": 0.97,
+   "voixrauque": 0.8,
+   "siffle": 0.3,
+   "souffle": 0.55,
+   "frhaute": 0.3,
+   "fievre": 0.55,
+   "fievre39": 0.07,
+   "nez": 0.85,
+   "gorge": 0.3,
+   "nuit": 0.8,
+   "touxnuit": 0.85,
+   "debut": 0.6,
+   "contact": 0.6,
+   "collectivite": 0.4,
+   "detresse": 0.07,
+   "cyanose": 0.02,
+   "spo2bas": 0.06,
+   "avaler": 0.07,
+   "plaquesgorge": 0.02,
+   "fausseroute": 0.03,
+   "fatigue": 0.35,
+   "appetit": 0.35,
+   "refusbib": 0.2,
+   "touxgrasse": 0.05,
+   "touxquintes": 0.04,
+   "bebemou": 0.04,
+   "tachy": 0.3,
+   "recidive": 0.2,
+   "nausee": 0.1,
+   "voyage": 0.01,
+   "gonflevisage": 0.01,
+   "purpura": 0.01,
+   "ganglions": 0.05
+  },
+  "a": "Reste calme, rassure l'enfant et tiens-le assis, l'air frais de la nuit ou une pièce pas trop chaude peut aider. Ne lui mets rien dans la bouche et ne l'allonge pas de force.",
+  "m": "Consulte dans la journée. Appelle le 15 si l'enfant a du mal à respirer au repos, bave, s'il a les lèvres bleues ou si le bruit en respirant ne passe pas.",
+  "src": "HAS ; NICE CKS (croup) ; Société française de pédiatrie ; Ameli ; AAP",
+  "age": [
+   [
+    0,
+    0.5,
+    0.3
+   ],
+   [
+    0.5,
+    1,
+    1.5
+   ],
+   [
+    1,
+    3,
+    6.0
+   ],
+   [
+    3,
+    6,
+    2.0
+   ],
+   [
+    6,
+    10,
+    0.4
+   ],
+   [
+    10,
+    120,
+    0.03
+   ]
+  ],
+  "saison": {
+   "hiver": 1.6,
+   "printemps": 0.8,
+   "ete": 0.4,
+   "automne": 1.8
+  },
+  "risk": {
+   "asthme": 1.1
+  },
+  "inc": [
+   2,
+   6
+  ]
+ },
+ "invagination": {
+  "s": {
+   "pleurs": 0.9,
+   "ventrecrampes": 0.9,
+   "ventre": 0.9,
+   "vomis": 0.8,
+   "nausee": 0.85,
+   "sellesang": 0.5,
+   "bebemou": 0.45,
+   "somnolent": 0.4,
+   "pale": 0.55,
+   "refusbib": 0.75,
+   "appetit": 0.7,
+   "debut": 0.8,
+   "fievre": 0.2,
+   "fievre39": 0.1,
+   "diarrhee": 0.2,
+   "constip": 0.2,
+   "ventredur": 0.2,
+   "ventregonfle": 0.35,
+   "arretgaz": 0.1,
+   "deshydrat": 0.25,
+   "couches": 0.3,
+   "vomisang": 0.02,
+   "toux": 0.07,
+   "nez": 0.12,
+   "contact": 0.15,
+   "eruption": 0.03,
+   "bebeeruption": 0.03,
+   "pleursoir": 0.1,
+   "regurg": 0.2,
+   "fatigue": 0.5,
+   "malaise": 0.15,
+   "tachy": 0.4,
+   "purpura": 0.03,
+   "convulsion": 0.02,
+   "progress": 0.1,
+   "duree10": 0.02,
+   "nuque": 0.01,
+   "touxaboie": 0.01,
+   "siffle": 0.01,
+   "jaunisse": 0.01,
+   "sellenoires": 0.01,
+   "gorge": 0.02
+  },
+  "a": "Ne donne ni à manger ni à boire. Garde l'enfant au calme, note l'heure des crises de pleurs et du dernier repas, et rassure-le pendant qu'on vient.",
+  "m": "Appelle le 15 (ou le 112) tout de suite : crises de pleurs avec jambes repliées, pâleur, vomissements ou selles avec du sang demandent un hôpital rapidement.",
+  "src": "HAS ; Société française de pédiatrie ; Société française de chirurgie pédiatrique ; NICE CKS ; Merck Manual",
+  "age": [
+   [
+    0,
+    0.25,
+    0.1
+   ],
+   [
+    0.25,
+    0.5,
+    3.0
+   ],
+   [
+    0.5,
+    1.5,
+    8.0
+   ],
+   [
+    1.5,
+    3,
+    2.5
+   ],
+   [
+    3,
+    6,
+    0.5
+   ],
+   [
+    6,
+    120,
+    0.05
+   ]
+  ],
+  "sexe": {
+   "F": 0.8,
+   "M": 1.2
+  },
+  "saison": {
+   "hiver": 1,
+   "printemps": 1.1,
+   "ete": 1.1,
+   "automne": 0.9
+  },
+  "risk": {},
+  "note": "Très rare mais à ne pas rater. Triade classique (douleur par crises, vomissements, selles sanglantes) rarement complète."
+ },
+ "fievrenourr": {
+  "s": {
+   "fievre": 0.99,
+   "fievre39": 0.35,
+   "fievrebebe": 0.99,
+   "hypotherm": 0.08,
+   "refusbib": 0.65,
+   "appetit": 0.6,
+   "bebemou": 0.45,
+   "somnolent": 0.4,
+   "pleurs": 0.45,
+   "frissons": 0.1,
+   "nez": 0.3,
+   "toux": 0.2,
+   "bebepoumon": 0.12,
+   "frhaute": 0.15,
+   "spo2bas": 0.05,
+   "cyanose": 0.04,
+   "vomis": 0.3,
+   "nausee": 0.3,
+   "diarrhee": 0.2,
+   "couches": 0.2,
+   "deshydrat": 0.1,
+   "pale": 0.25,
+   "purpura": 0.04,
+   "nuque": 0.03,
+   "convulsion": 0.06,
+   "tachy": 0.4,
+   "pipitrouble": 0.05,
+   "eruption": 0.15,
+   "bebeeruption": 0.15,
+   "contact": 0.5,
+   "collectivite": 0.1,
+   "debut": 0.5,
+   "progress": 0.35,
+   "duree10": 0.05,
+   "regurg": 0.2,
+   "siffle": 0.1,
+   "oreille": 0.03,
+   "voyage": 0.01
+  },
+  "a": "Ne donne aucun médicament sans avis médical. Ne couvre pas trop l'enfant, garde-le au calme et prends sa température au thermomètre, sans l'attendre.",
+  "m": "Va aux urgences tout de suite, de jour comme de nuit : à moins de 3 mois, toute fièvre doit être vue par un médecin. Appelle le 15 si le bébé est mou, gémit, pâle ou a des taches violettes.",
+  "src": "HAS ; NICE NG143 (fever in under 5s) ; Société française de pédiatrie ; Ameli ; AAP",
+  "age": [
+   [
+    0,
+    0.08,
+    4.0
+   ],
+   [
+    0.08,
+    0.25,
+    4.0
+   ],
+   [
+    0.25,
+    0.5,
+    0.02
+   ],
+   [
+    0.5,
+    120,
+    0.001
+   ]
+  ],
+  "saison": {
+   "hiver": 1.3,
+   "printemps": 0.9,
+   "ete": 0.8,
+   "automne": 1
+  },
+  "risk": {
+   "tabacmaison": 1.1
+  },
+  "inc": [
+   1,
+   10
+  ],
+  "note": "Réservé aux < 3 mois (fievrebebe est le filtre). Peut cacher infection urinaire, bactériémie, méningite, VRS."
+ },
+ "dentition": {
+  "s": {
+   "dentsbebe": 0.95,
+   "gonflejoue": 0.1,
+   "pleurs": 0.45,
+   "refusbib": 0.35,
+   "appetit": 0.3,
+   "insomnie": 0.4,
+   "fievre": 0.25,
+   "fievre39": 0.03,
+   "fessier": 0.25,
+   "diarrhee": 0.15,
+   "nez": 0.25,
+   "toux": 0.1,
+   "fatigue": 0.2,
+   "aphtes": 0.08,
+   "dentmal": 0.4,
+   "eruption": 0.08,
+   "bebeeruption": 0.12,
+   "joues": 0.2,
+   "progress": 0.7,
+   "duree10": 0.4,
+   "contact": 0.15,
+   "collectivite": 0.3,
+   "recidive": 0.3,
+   "oreille": 0.1,
+   "vomis": 0.06,
+   "nausee": 0.06,
+   "bebemou": 0.02,
+   "somnolent": 0.02,
+   "purpura": 0.01,
+   "nuque": 0.01,
+   "siffle": 0.02,
+   "bebepoumon": 0.01,
+   "convulsion": 0.01,
+   "deshydrat": 0.02,
+   "couches": 0.03,
+   "vesicules": 0.03,
+   "avaler": 0.03
+  },
+  "a": "Donne à mâcher un anneau de dentition bien frais (pas gelé), masse doucement la gencive avec un doigt propre et rassure le bébé. Pas de gel sans avis du pharmacien.",
+  "m": "Consulte si la fièvre dépasse 38,5 °C ou dure plus d'un jour : les dents ne donnent pas de grosse fièvre, il faut chercher une autre piste. Aussi si le bébé refuse de boire.",
+  "src": "HAS ; NICE CKS (teething) ; Société française de pédiatrie ; Ameli ; Union française pour la santé bucco-dentaire",
+  "age": [
+   [
+    0,
+    0.33,
+    0.03
+   ],
+   [
+    0.33,
+    0.5,
+    1.5
+   ],
+   [
+    0.5,
+    1.5,
+    6.0
+   ],
+   [
+    1.5,
+    3,
+    2.5
+   ],
+   [
+    3,
+    6,
+    0.6
+   ],
+   [
+    6,
+    7,
+    0.2
+   ],
+   [
+    7,
+    120,
+    0.001
+   ]
+  ],
+  "risk": {}
+ },
+ "erythemefess": {
+  "s": {
+   "fessier": 0.97,
+   "eruption": 0.7,
+   "boutons": 0.4,
+   "demangeaisons": 0.15,
+   "bebeeruption": 0.7,
+   "pleurs": 0.35,
+   "insomnie": 0.2,
+   "diarrhee": 0.3,
+   "constip": 0.04,
+   "croutes": 0.05,
+   "vesicules": 0.08,
+   "abcescut": 0.02,
+   "fievre": 0.05,
+   "fievre39": 0.02,
+   "appetit": 0.05,
+   "refusbib": 0.08,
+   "bebemou": 0.01,
+   "couches": 0.03,
+   "anal": 0.2,
+   "ecoulement": 0.01,
+   "progress": 0.55,
+   "debut": 0.25,
+   "recidive": 0.4,
+   "collectivite": 0.3,
+   "contact": 0.05,
+   "medocnew": 0.15,
+   "dentsbebe": 0.15,
+   "purpura": 0.01,
+   "nuque": 0.01,
+   "plaquessec": 0.1,
+   "squames": 0.05,
+   "rondrouge": 0.03,
+   "peauchaude": 0.02,
+   "duree10": 0.2,
+   "voyage": 0.01
+  },
+  "a": "Change souvent les couches, lave à l'eau et au savon doux, sèche bien en tapotant et laisse les fesses à l'air un moment. Une crème protectrice à chaque change aide beaucoup.",
+  "m": "Consulte si ça ne s'améliore pas en 3 jours, si la peau est à vif, a des cloques ou des pustules, ou si de la fièvre apparaît.",
+  "src": "HAS ; NICE CKS (nappy rash) ; Société française de dermatologie pédiatrique ; Ameli",
+  "age": [
+   [
+    0,
+    0.08,
+    0.5
+   ],
+   [
+    0.08,
+    2.5,
+    3.0
+   ],
+   [
+    2.5,
+    4,
+    0.5
+   ],
+   [
+    4,
+    120,
+    0.02
+   ]
+  ],
+  "saison": {
+   "hiver": 1,
+   "printemps": 1,
+   "ete": 1.2,
+   "automne": 1
+  },
+  "risk": {}
+ },
+ "allergielait": {
+  "s": {
+   "regurg": 0.55,
+   "vomis": 0.5,
+   "nausee": 0.5,
+   "diarrhee": 0.5,
+   "sellesang": 0.3,
+   "constip": 0.2,
+   "pleurs": 0.55,
+   "pleursoir": 0.3,
+   "ventre": 0.5,
+   "ventrecrampes": 0.35,
+   "ventregonfle": 0.4,
+   "intolait": 0.6,
+   "eruption": 0.4,
+   "bebeeruption": 0.45,
+   "urticaire": 0.25,
+   "plisgratt": 0.3,
+   "plaquessec": 0.35,
+   "demangeaisons": 0.35,
+   "gonflevisage": 0.08,
+   "apresaliment": 0.6,
+   "refusbib": 0.4,
+   "appetit": 0.3,
+   "prisepoids": 0.05,
+   "maigre": 0.1,
+   "siffle": 0.12,
+   "toux": 0.15,
+   "nez": 0.25,
+   "fievre": 0.03,
+   "fievre39": 0.01,
+   "contact": 0.05,
+   "recidive": 0.55,
+   "progress": 0.5,
+   "duree10": 0.6,
+   "fessier": 0.3,
+   "detresse": 0.02,
+   "cyanose": 0.01,
+   "malaise": 0.03,
+   "bebemou": 0.04,
+   "pale": 0.1,
+   "nuque": 0.01,
+   "purpura": 0.01,
+   "voyage": 0.01,
+   "debut": 0.3
+  },
+  "a": "Note ce que mange le bébé et ce qui se passe après. Ne supprime pas le lait de ton propre chef : parle d'abord à ton médecin pour un lait adapté.",
+  "m": "Consulte ton médecin ou le pédiatre dans les jours qui viennent. Appelle le 15 tout de suite si le visage ou la bouche gonflent, ou si l'enfant a du mal à respirer ou est mou après le lait.",
+  "src": "HAS ; ESPGHAN ; Société française de pédiatrie ; NICE CKS (cows' milk allergy in children) ; Ameli",
+  "age": [
+   [
+    0,
+    0.08,
+    0.8
+   ],
+   [
+    0.08,
+    1,
+    5.0
+   ],
+   [
+    1,
+    3,
+    1.5
+   ],
+   [
+    3,
+    6,
+    0.2
+   ],
+   [
+    6,
+    120,
+    0.01
+   ]
+  ],
+  "risk": {
+   "allergie": 2.0,
+   "fam_allergie": 2.0,
+   "asthme": 1.3,
+   "fam_asthme": 1.3
+  },
+  "note": "Surtout nourrissons non allaités exclusivement, ou allaités avec protéines passant dans le lait."
+ },
+ "enuresie": {
+  "s": {
+   "pipinuit": 0.2,
+   "nuit": 0.1,
+   "incont": 0.95,
+   "pipi": 0.05,
+   "pipifreq": 0.06,
+   "pipitrouble": 0.04,
+   "soif": 0.07,
+   "constip": 0.2,
+   "anal": 0.05,
+   "ronfle": 0.2,
+   "apnees": 0.05,
+   "fievre": 0.01,
+   "ventre": 0.04,
+   "humeur": 0.1,
+   "anxiete": 0.15,
+   "stress": 0.3,
+   "insomnie": 0.04,
+   "concentr": 0.1,
+   "recidive": 0.7,
+   "progress": 0.5,
+   "duree10": 0.95,
+   "collectivite": 0.5,
+   "diabeteconnu": 0.02,
+   "amaigri": 0.01,
+   "pipijet": 0.02,
+   "pipisang": 0.01,
+   "douleurflanc": 0.01,
+   "fatigue": 0.08,
+   "sommeiltrop": 0.05,
+   "debut": 0.05,
+   "jambesagit": 0.03,
+   "eruption": 0.02,
+   "tete": 0.03,
+   "idees": 0.01,
+   "voixrauque": 0.01,
+   "retention": 0.01
+  },
+  "a": "Ce n'est pas de la faute de l'enfant et il ne faut pas le gronder. Fais-le boire normalement dans la journée, un peu moins le soir, et faire pipi avant de dormir.",
+  "m": "Consulte ton médecin si l'enfant a plus de 6 ans, ou si ça recommence après des mois de nuits sèches, ou s'il a très soif, des douleurs en faisant pipi ou des fuites le jour.",
+  "src": "HAS ; NICE CKS (bedwetting) ; Société française de pédiatrie ; Association française d'urologie ; Ameli",
+  "age": [
+   [
+    0,
+    4,
+    0.001
+   ],
+   [
+    4,
+    5,
+    0.5
+   ],
+   [
+    5,
+    10,
+    6.0
+   ],
+   [
+    10,
+    13,
+    2.0
+   ],
+   [
+    13,
+    16,
+    0.5
+   ],
+   [
+    16,
+    120,
+    0.05
+   ]
+  ],
+  "sexe": {
+   "F": 0.6,
+   "M": 1.4
+  },
+  "risk": {
+   "fam_allergie": 1.0
+  },
+  "note": "Le moteur doit d'abord lire le symptome 'incont' ; l'âge (> 5 ans) est la clé. Les symptômes de 'contexte' (nuit) restent faibles car la question 'te réveille' n'est pas typique."
+ }
+}

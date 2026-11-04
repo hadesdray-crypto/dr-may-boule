@@ -1,0 +1,142 @@
+[
+ {
+  "id": "infarctus",
+  "n": "Infarctus du cœur",
+  "c": "",
+  "fam": "cardio",
+  "urg": "15",
+  "grave": true,
+  "p": 0.004,
+  "traumato": false
+ },
+ {
+  "id": "angor",
+  "n": "Angine de poitrine (angor)",
+  "c": "",
+  "fam": "cardio",
+  "urg": "urgences",
+  "grave": true,
+  "p": 0.004,
+  "traumato": false
+ },
+ {
+  "id": "dissection",
+  "n": "Déchirure de l'aorte",
+  "c": "",
+  "fam": "cardio",
+  "urg": "15",
+  "grave": true,
+  "p": 0.0005,
+  "traumato": false
+ },
+ {
+  "id": "hta",
+  "n": "Hypertension artérielle",
+  "c": "",
+  "fam": "cardio",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.03,
+  "traumato": false
+ },
+ {
+  "id": "htasevere",
+  "n": "Poussée de tension très élevée",
+  "c": "",
+  "fam": "cardio",
+  "urg": "urgences",
+  "grave": false,
+  "p": 0.006,
+  "traumato": false
+ },
+ {
+  "id": "fibrillation",
+  "n": "Fibrillation auriculaire (rythme irrégulier)",
+  "c": "",
+  "fam": "cardio",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.006,
+  "traumato": false
+ },
+ {
+  "id": "palpitbenin",
+  "n": "Palpitations bénignes",
+  "c": "",
+  "fam": "cardio",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.02,
+  "traumato": false
+ },
+ {
+  "id": "insuffcard",
+  "n": "Insuffisance cardiaque",
+  "c": "",
+  "fam": "cardio",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.008,
+  "traumato": false
+ },
+ {
+  "id": "phlebite",
+  "n": "Phlébite (caillot dans la jambe)",
+  "c": "",
+  "fam": "cardio",
+  "urg": "urgences",
+  "grave": true,
+  "p": 0.003,
+  "traumato": false
+ },
+ {
+  "id": "malvagal",
+  "n": "Malaise vagal",
+  "c": "",
+  "fam": "cardio",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.02,
+  "traumato": false
+ },
+ {
+  "id": "hypotortho",
+  "n": "Baisse de tension en se levant",
+  "c": "",
+  "fam": "cardio",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.015,
+  "traumato": false
+ },
+ {
+  "id": "pericardite",
+  "n": "Péricardite",
+  "c": "",
+  "fam": "cardio",
+  "urg": "urgences",
+  "grave": false,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "arterite",
+  "n": "Artérite des jambes",
+  "c": "",
+  "fam": "cardio",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.004,
+  "traumato": false
+ },
+ {
+  "id": "varices",
+  "n": "Varices",
+  "c": "",
+  "fam": "cardio",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ }
+]

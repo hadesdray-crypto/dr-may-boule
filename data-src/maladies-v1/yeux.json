@@ -1,0 +1,773 @@
+{
+ "conj": {
+  "s": {
+   "yeuxrouges": 0.9,
+   "yeuxgratte": 0.6,
+   "yeuxlarmes": 0.4,
+   "oeildouleur": 0.04,
+   "visionbaisse": 0.03,
+   "halos": 0.02,
+   "corpsoeil": 0.03,
+   "oeilpaupiere": 0.05,
+   "fievre": 0.1,
+   "nez": 0.4,
+   "gorge": 0.25,
+   "toux": 0.2,
+   "contact": 0.55,
+   "collectivite": 0.4,
+   "debut": 0.35,
+   "progress": 0.5,
+   "duree10": 0.08,
+   "eternue": 0.15,
+   "mouches": 0.02,
+   "yeuxsecs": 0.15,
+   "lumiere": 0.1,
+   "tete": 0.2,
+   "ganglions": 0.1,
+   "oreille": 0.1,
+   "saison": 0.1,
+   "recidive": 0.2,
+   "choc": 0.03
+  },
+  "a": "Lave-toi les mains souvent et nettoie doucement l'œil avec du sérum physiologique et une compresse propre. Ne partage pas ta serviette.",
+  "m": "Consulte un médecin si ça dure plus de 4 à 5 jours, si tu as mal ou si tu vois moins bien. Si tu portes des lentilles, enlève-les et consulte vite.",
+  "src": "HAS ; NICE CKS conjonctivitis infective ; Ameli ; Vidal",
+  "age": [
+   [
+    0,
+    2,
+    1.5
+   ],
+   [
+    2,
+    15,
+    2.0
+   ],
+   [
+    15,
+    65,
+    1.0
+   ],
+   [
+    65,
+    120,
+    0.8
+   ]
+  ],
+  "saison": {
+   "hiver": 1.3,
+   "printemps": 1.1,
+   "ete": 0.8,
+   "automne": 1
+  },
+  "risk": {
+   "allergie": 0.9,
+   "immunodep": 1.2
+  },
+  "inc": [
+   1,
+   3
+  ]
+ },
+ "orgelet": {
+  "s": {
+   "oeilpaupiere": 0.9,
+   "yeuxrouges": 0.4,
+   "yeuxlarmes": 0.2,
+   "yeuxgratte": 0.3,
+   "oeildouleur": 0.1,
+   "visionbaisse": 0.02,
+   "halos": 0.01,
+   "corpsoeil": 0.03,
+   "fievre": 0.04,
+   "debut": 0.2,
+   "progress": 0.7,
+   "duree10": 0.1,
+   "recidive": 0.3,
+   "contact": 0.1,
+   "lumiere": 0.04,
+   "tete": 0.1,
+   "acne": 0.15,
+   "mouches": 0.01,
+   "nez": 0.1,
+   "fievre39": 0.03
+  },
+  "a": "Pose une compresse tiède propre sur la paupière quelques minutes, plusieurs fois par jour. Ne perce pas le bouton et ne frotte pas.",
+  "m": "Consulte si la paupière entière gonfle, si ça touche la vue ou si ça ne part pas en 1 à 2 semaines.",
+  "src": "NICE CKS blepharitis/stye ; Ameli ; American Academy of Ophthalmology",
+  "age": [
+   [
+    0,
+    5,
+    0.6
+   ],
+   [
+    5,
+    15,
+    1.0
+   ],
+   [
+    15,
+    65,
+    1.3
+   ],
+   [
+    65,
+    120,
+    0.9
+   ]
+  ],
+  "risk": {
+   "diabete": 2.0,
+   "immunodep": 1.5
+  }
+ },
+ "chalazion": {
+  "s": {
+   "oeilpaupiere": 0.75,
+   "yeuxrouges": 0.15,
+   "yeuxgratte": 0.15,
+   "yeuxlarmes": 0.1,
+   "oeildouleur": 0.03,
+   "visionbaisse": 0.04,
+   "halos": 0.01,
+   "corpsoeil": 0.02,
+   "fievre": 0.02,
+   "debut": 0.05,
+   "progress": 0.85,
+   "duree10": 0.8,
+   "recidive": 0.35,
+   "acne": 0.15,
+   "tete": 0.08,
+   "lumiere": 0.03,
+   "mouches": 0.01,
+   "contact": 0.05,
+   "yeuxsecs": 0.15
+  },
+  "a": "Pose une compresse tiède plusieurs fois par jour pour aider la boule à se vider. Ne la presse pas.",
+  "m": "Consulte si la boule dure plus de 3 à 4 semaines, grossit ou gêne la vue.",
+  "src": "NICE CKS; American Academy of Ophthalmology ; Ameli",
+  "age": [
+   [
+    0,
+    5,
+    0.4
+   ],
+   [
+    5,
+    20,
+    1.0
+   ],
+   [
+    20,
+    60,
+    1.4
+   ],
+   [
+    60,
+    120,
+    0.8
+   ]
+  ],
+  "risk": {
+   "diabete": 1.5
+  }
+ },
+ "keratite": {
+  "s": {
+   "oeildouleur": 0.85,
+   "yeuxrouges": 0.8,
+   "lumiere": 0.7,
+   "yeuxlarmes": 0.8,
+   "corpsoeil": 0.3,
+   "visionbaisse": 0.35,
+   "halos": 0.1,
+   "yeuxgratte": 0.5,
+   "tete": 0.35,
+   "nausee": 0.05,
+   "fievre": 0.08,
+   "debut": 0.5,
+   "progress": 0.5,
+   "choc": 0.25,
+   "recidive": 0.25,
+   "vesiculesbande": 0.05,
+   "contact": 0.1,
+   "oeilpaupiere": 0.03,
+   "mouches": 0.03,
+   "vuedouble": 0.02,
+   "duree10": 0.05,
+   "yeuxsecs": 0.15,
+   "immuno": 0.1
+  },
+  "a": "Ne frotte pas l'œil. Si tu portes des lentilles, enlève-les et ne les remets pas. Protège l'œil de la lumière en attendant.",
+  "m": "Va aux urgences ophtalmologiques ou chez l'ophtalmologue le jour même : une cornée abîmée peut s'infecter vite.",
+  "src": "HAS ; Société française d'ophtalmologie ; NICE CKS ; Vidal",
+  "age": [
+   [
+    0,
+    10,
+    0.4
+   ],
+   [
+    10,
+    20,
+    1.0
+   ],
+   [
+    20,
+    50,
+    1.5
+   ],
+   [
+    50,
+    120,
+    0.9
+   ]
+  ],
+  "risk": {
+   "immunodep": 2.0,
+   "diabete": 1.5
+  },
+  "note": "Facteur lentilles absent de facteurs.json."
+ },
+ "glaucome": {
+  "s": {
+   "oeildouleur": 0.95,
+   "yeuxrouges": 0.9,
+   "visionbaisse": 0.8,
+   "halos": 0.75,
+   "tete": 0.8,
+   "nausee": 0.7,
+   "vomis": 0.55,
+   "lumiere": 0.4,
+   "debut": 0.8,
+   "progress": 0.1,
+   "yeuxlarmes": 0.3,
+   "yeuxgratte": 0.05,
+   "corpsoeil": 0.02,
+   "mouches": 0.04,
+   "fievre": 0.02,
+   "vuedouble": 0.05,
+   "nez": 0.05,
+   "eternue": 0.02,
+   "contact": 0.03,
+   "collectivite": 0.05,
+   "vertige": 0.1,
+   "malaise": 0.1,
+   "nuit": 0.4,
+   "choc": 0.03,
+   "medocnew": 0.12,
+   "duree10": 0.03
+  },
+  "a": "Reste au calme, assis, dans une pièce pas trop éclairée. Ne prends pas de médicament de ta propre initiative et ne conduis pas.",
+  "m": "Va aux urgences tout de suite (ou appelle le 15) : sans traitement rapide, tu peux perdre la vue de cet œil.",
+  "src": "HAS ; Société française d'ophtalmologie ; NICE CKS ; Merck Manual",
+  "age": [
+   [
+    0,
+    40,
+    0.05
+   ],
+   [
+    40,
+    55,
+    0.8
+   ],
+   [
+    55,
+    70,
+    2.0
+   ],
+   [
+    70,
+    120,
+    2.5
+   ]
+  ],
+  "sexe": {
+   "F": 1.5,
+   "M": 0.7
+  },
+  "risk": {
+   "hta": 1.2,
+   "diabete": 1.2
+  },
+  "note": "Hypermétropie (facteur) non listé."
+ },
+ "uveite": {
+  "s": {
+   "oeildouleur": 0.7,
+   "yeuxrouges": 0.85,
+   "lumiere": 0.8,
+   "visionbaisse": 0.6,
+   "mouches": 0.4,
+   "yeuxlarmes": 0.45,
+   "halos": 0.1,
+   "corpsoeil": 0.03,
+   "yeuxgratte": 0.15,
+   "tete": 0.35,
+   "nausee": 0.05,
+   "fievre": 0.05,
+   "debut": 0.4,
+   "progress": 0.5,
+   "recidive": 0.45,
+   "choc": 0.08,
+   "douleurarticul": 0.25,
+   "dosinflam": 0.12,
+   "eruption": 0.1,
+   "squames": 0.08,
+   "aphtes": 0.1,
+   "diarr2sem": 0.06,
+   "immuno": 0.1,
+   "contact": 0.04,
+   "vuedouble": 0.02,
+   "duree10": 0.2,
+   "yeuxsecs": 0.05
+  },
+  "a": "Évite la lumière forte, ne frotte pas l'œil et ne mets aucun collyre sans avis. Retiens depuis quand tu as mal.",
+  "m": "Va aux urgences ophtalmologiques ou chez l'ophtalmologue dans la journée : il faut traiter vite pour protéger la vue.",
+  "src": "HAS ; Société française d'ophtalmologie ; NICE CKS ; Orphanet",
+  "age": [
+   [
+    0,
+    10,
+    0.15
+   ],
+   [
+    10,
+    20,
+    0.6
+   ],
+   [
+    20,
+    50,
+    1.8
+   ],
+   [
+    50,
+    120,
+    0.8
+   ]
+  ],
+  "risk": {
+   "immunodep": 1.5
+  }
+ },
+ "corpsetoeil": {
+  "s": {
+   "corpsoeil": 0.97,
+   "oeildouleur": 0.5,
+   "yeuxrouges": 0.75,
+   "yeuxlarmes": 0.85,
+   "yeuxgratte": 0.6,
+   "lumiere": 0.4,
+   "visionbaisse": 0.15,
+   "debut": 0.85,
+   "progress": 0.05,
+   "choc": 0.5,
+   "tete": 0.1,
+   "halos": 0.02,
+   "fievre": 0.02,
+   "contact": 0.03,
+   "mouches": 0.03,
+   "oeilpaupiere": 0.03,
+   "duree10": 0.02,
+   "nez": 0.05,
+   "recidive": 0.15,
+   "nausee": 0.02,
+   "yeuxsecs": 0.05
+  },
+  "a": "Ne frotte pas. Rince l'œil à l'eau propre ou au sérum physiologique, et cligne doucement. Ne retire pas toi-même un objet planté dans l'œil.",
+  "m": "Va aux urgences si l'objet ne part pas, si tu as mal ou si tu vois moins bien. Après un choc violent ou un éclat de métal, vas-y tout de suite.",
+  "src": "Société française d'ophtalmologie ; NICE CKS ; Ameli ; American Academy of Ophthalmology",
+  "age": [
+   [
+    0,
+    5,
+    0.5
+   ],
+   [
+    5,
+    15,
+    1.0
+   ],
+   [
+    15,
+    60,
+    1.8
+   ],
+   [
+    60,
+    120,
+    0.7
+   ]
+  ],
+  "sexe": {
+   "F": 0.6,
+   "M": 1.4
+  },
+  "risk": {}
+ },
+ "yeuxsecs": {
+  "s": {
+   "yeuxsecs": 0.95,
+   "yeuxgratte": 0.75,
+   "yeuxrouges": 0.35,
+   "yeuxlarmes": 0.4,
+   "oeildouleur": 0.05,
+   "visionbaisse": 0.12,
+   "halos": 0.03,
+   "corpsoeil": 0.08,
+   "lumiere": 0.15,
+   "progress": 0.9,
+   "debut": 0.03,
+   "duree10": 0.7,
+   "recidive": 0.4,
+   "fievre": 0.02,
+   "contact": 0.04,
+   "collectivite": 0.05,
+   "mouches": 0.02,
+   "tete": 0.2,
+   "sommeilcourt": 0.3,
+   "sedentaire": 0.3,
+   "medocnew": 0.12,
+   "douleurarticul": 0.15,
+   "eternue": 0.1,
+   "nez": 0.15
+  },
+  "a": "Fais des pauses régulières devant les écrans, cligne souvent et mets du sérum physiologique ou des larmes artificielles. Aère la pièce et évite l'air sec.",
+  "m": "Consulte si ça dure plusieurs semaines malgré ces gestes ou si tu vois moins bien.",
+  "src": "HAS ; NICE CKS dry eye ; Société française d'ophtalmologie ; Ameli",
+  "age": [
+   [
+    0,
+    15,
+    0.3
+   ],
+   [
+    15,
+    40,
+    1.0
+   ],
+   [
+    40,
+    65,
+    1.6
+   ],
+   [
+    65,
+    120,
+    2.0
+   ]
+  ],
+  "sexe": {
+   "F": 1.5,
+   "M": 0.8
+  },
+  "saison": {
+   "hiver": 1.3,
+   "printemps": 1,
+   "ete": 0.9,
+   "automne": 1
+  },
+  "risk": {
+   "diabete": 1.3,
+   "allergie": 1.2
+  }
+ },
+ "blepharite": {
+  "s": {
+   "yeuxrouges": 0.6,
+   "yeuxgratte": 0.8,
+   "oeilpaupiere": 0.25,
+   "yeuxsecs": 0.5,
+   "yeuxlarmes": 0.35,
+   "oeildouleur": 0.08,
+   "visionbaisse": 0.05,
+   "halos": 0.02,
+   "corpsoeil": 0.1,
+   "lumiere": 0.15,
+   "progress": 0.9,
+   "debut": 0.03,
+   "duree10": 0.8,
+   "recidive": 0.65,
+   "fievre": 0.02,
+   "contact": 0.05,
+   "acne": 0.2,
+   "squames": 0.15,
+   "plaquessec": 0.2,
+   "cheveux": 0.05,
+   "tete": 0.08,
+   "mouches": 0.01
+  },
+  "a": "Nettoie les bords des paupières chaque jour avec de l'eau tiède et un produit doux pour paupières, après une compresse chaude. Ne mets pas de maquillage pendant ce temps.",
+  "m": "Consulte si ça dure ou revient souvent, ou si l'œil devient douloureux ou la vue change.",
+  "src": "NICE CKS blepharitis ; Société française d'ophtalmologie ; Ameli",
+  "age": [
+   [
+    0,
+    10,
+    0.5
+   ],
+   [
+    10,
+    40,
+    0.9
+   ],
+   [
+    40,
+    120,
+    1.5
+   ]
+  ],
+  "risk": {
+   "diabete": 1.3
+  }
+ },
+ "decolretine": {
+  "s": {
+   "mouches": 0.85,
+   "visionbaisse": 0.6,
+   "oeildouleur": 0.03,
+   "yeuxrouges": 0.04,
+   "halos": 0.02,
+   "vuedouble": 0.05,
+   "tete": 0.08,
+   "lumiere": 0.04,
+   "corpsoeil": 0.02,
+   "choc": 0.12,
+   "debut": 0.45,
+   "progress": 0.4,
+   "yeuxlarmes": 0.04,
+   "yeuxgratte": 0.03,
+   "fievre": 0.02,
+   "nausee": 0.03,
+   "contact": 0.03,
+   "collectivite": 0.03,
+   "recidive": 0.05,
+   "duree10": 0.1,
+   "oeilpaupiere": 0.02,
+   "yeuxsecs": 0.03
+  },
+  "a": "Reste au calme, évite les efforts et les mouvements brusques de la tête. Ne conduis pas.",
+  "m": "Va aux urgences ophtalmologiques tout de suite, sans attendre : un voile qui s'étend ou des éclairs nouveaux peuvent être un décollement, à opérer vite pour sauver la vue.",
+  "src": "HAS ; Société française d'ophtalmologie ; NICE CKS ; Merck Manual",
+  "age": [
+   [
+    0,
+    30,
+    0.15
+   ],
+   [
+    30,
+    50,
+    0.8
+   ],
+   [
+    50,
+    70,
+    2.0
+   ],
+   [
+    70,
+    120,
+    1.8
+   ]
+  ],
+  "sexe": {
+   "F": 0.8,
+   "M": 1.2
+  },
+  "risk": {
+   "diabete": 1.3
+  }
+ },
+ "conjallerg": {
+  "s": {
+   "yeuxgratte": 0.97,
+   "yeuxrouges": 0.7,
+   "yeuxlarmes": 0.65,
+   "eternue": 0.65,
+   "nez": 0.7,
+   "saison": 0.55,
+   "recidive": 0.65,
+   "oeildouleur": 0.02,
+   "visionbaisse": 0.02,
+   "halos": 0.01,
+   "corpsoeil": 0.02,
+   "lumiere": 0.08,
+   "fievre": 0.02,
+   "contact": 0.1,
+   "collectivite": 0.15,
+   "debut": 0.35,
+   "progress": 0.55,
+   "demangeaisons": 0.2,
+   "eruption": 0.1,
+   "toux": 0.12,
+   "gorge": 0.1,
+   "tete": 0.1,
+   "oeilpaupiere": 0.03,
+   "duree10": 0.35,
+   "yeuxsecs": 0.15,
+   "siffle": 0.1,
+   "plaquessec": 0.1,
+   "plisgratt": 0.12
+  },
+  "a": "Ne frotte pas les yeux, lave-toi le visage et pose des compresses fraîches. Évite ce qui déclenche (pollen, poils) et aère quand il y a peu de pollen.",
+  "m": "Consulte si ça revient chaque année, si ça gêne beaucoup ou si tu as mal ou vois moins bien.",
+  "src": "HAS ; NICE CKS allergic conjunctivitis ; Ameli ; Société française d'ophtalmologie",
+  "age": [
+   [
+    0,
+    3,
+    0.3
+   ],
+   [
+    3,
+    15,
+    1.6
+   ],
+   [
+    15,
+    45,
+    1.5
+   ],
+   [
+    45,
+    120,
+    0.7
+   ]
+  ],
+  "saison": {
+   "hiver": 0.5,
+   "printemps": 2.5,
+   "ete": 1.5,
+   "automne": 0.7
+  },
+  "risk": {
+   "allergie": 4,
+   "asthme": 2,
+   "fam_allergie": 1.5
+  }
+ },
+ "sousconj": {
+  "s": {
+   "yeuxrouges": 0.5,
+   "oeildouleur": 0.03,
+   "visionbaisse": 0.02,
+   "halos": 0.01,
+   "corpsoeil": 0.08,
+   "yeuxgratte": 0.1,
+   "yeuxlarmes": 0.05,
+   "lumiere": 0.02,
+   "debut": 0.9,
+   "progress": 0.05,
+   "fievre": 0.02,
+   "contact": 0.02,
+   "collectivite": 0.03,
+   "tete": 0.04,
+   "toux": 0.15,
+   "choc": 0.12,
+   "effort": 0.2,
+   "anticoag": 0.1,
+   "saigne": 0.04,
+   "epistaxis": 0.05,
+   "hypertens": 0.3,
+   "recidive": 0.2,
+   "mouches": 0.01,
+   "nausee": 0.02,
+   "nez": 0.05,
+   "oeilpaupiere": 0.02,
+   "duree10": 0.03,
+   "yeuxsecs": 0.05
+  },
+  "a": "C'est une petite tache de sang sous la surface du blanc de l'œil, souvent sans gravité. Ne frotte pas, ça part tout seul en 1 à 2 semaines.",
+  "m": "Consulte si tu as mal, si tu vois moins bien, après un choc violent, ou si ça revient souvent ou si tu prends un fluidifiant du sang.",
+  "src": "NICE CKS ; Société française d'ophtalmologie ; Ameli",
+  "age": [
+   [
+    0,
+    15,
+    0.4
+   ],
+   [
+    15,
+    50,
+    0.8
+   ],
+   [
+    50,
+    120,
+    1.8
+   ]
+  ],
+  "risk": {
+   "hta": 1.8,
+   "anticoag": 2.5,
+   "diabete": 1.3
+  }
+ },
+ "troublevue": {
+  "s": {
+   "visionbaisse": 0.12,
+   "tete": 0.55,
+   "yeuxsecs": 0.4,
+   "yeuxgratte": 0.2,
+   "yeuxrouges": 0.08,
+   "yeuxlarmes": 0.15,
+   "oeildouleur": 0.04,
+   "halos": 0.04,
+   "corpsoeil": 0.02,
+   "lumiere": 0.2,
+   "vuedouble": 0.1,
+   "mouches": 0.08,
+   "progress": 0.9,
+   "debut": 0.05,
+   "duree10": 0.8,
+   "fievre": 0.01,
+   "contact": 0.03,
+   "nausee": 0.1,
+   "vertige": 0.08,
+   "nuit": 0.02,
+   "sedentaire": 0.3,
+   "sommeilcourt": 0.25,
+   "recidive": 0.3,
+   "diabeteconnu": 0.1,
+   "fatigue": 0.3,
+   "concentr": 0.2
+  },
+  "a": "Fais des pauses toutes les 20 minutes devant l'écran en regardant au loin, et éclaire bien ta lecture. Ne conduis pas si tu vois flou.",
+  "m": "Prends rendez-vous chez l'ophtalmologue ou l'opticien pour contrôler ta vue. Si la vue baisse d'un coup, va aux urgences.",
+  "src": "HAS ; Société française d'ophtalmologie ; Ameli ; NICE CKS",
+  "age": [
+   [
+    0,
+    5,
+    0.3
+   ],
+   [
+    5,
+    15,
+    1.5
+   ],
+   [
+    15,
+    40,
+    0.9
+   ],
+   [
+    40,
+    65,
+    1.8
+   ],
+   [
+    65,
+    120,
+    1.3
+   ]
+  ],
+  "risk": {
+   "diabete": 1.5
+  }
+ }
+}

@@ -1,0 +1,337 @@
+[
+ {
+  "id": "gastro",
+  "nom": "Gastro-entérite",
+  "cas": 4,
+  "top1": 3,
+  "top3": 4,
+  "prisPar": {
+   "intoxalim": 1
+  },
+  "echecs": [
+   {
+    "age": 40,
+    "sexe": "M",
+    "mois": 8,
+    "fact": [],
+    "oui": [
+     "diarrhee",
+     "nausee",
+     "ventre",
+     "alimsuspect",
+     "repascollect"
+    ],
+    "classementObtenu": [
+     "intoxalim 94%",
+     "gastro 6%",
+     "champignons 0%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "repascollect (P dans ton profil: 0.10)"
+    ],
+    "signesAttendusMaisAbsents": [
+     "ventrecrampes (P=0.6)",
+     "fatigue (P=0.6)",
+     "appetit (P=0.7)",
+     "debut (P=0.8)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "alimsuspect",
+     "repascollect"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "appendicite",
+  "nom": "Appendicite",
+  "cas": 4,
+  "top1": 3,
+  "top3": 3,
+  "prisPar": {
+   "gastro": 1
+  },
+  "echecs": [
+   {
+    "age": 9,
+    "sexe": "F",
+    "mois": 11,
+    "fact": [],
+    "oui": [
+     "ventre",
+     "nausee",
+     "fievre",
+     "vomis",
+     "appetit",
+     "diarrhee"
+    ],
+    "classementObtenu": [
+     "gastro 90%",
+     "intoxalim 4%",
+     "deshydratation 2%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "fid (P=0.75)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "diarrhee"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "reflux",
+  "nom": "Reflux gastro-œsophagien",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "gastrite",
+  "nom": "Gastrite",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "ulcere",
+  "nom": "Ulcère de l'estomac",
+  "cas": 4,
+  "top1": 2,
+  "top3": 4,
+  "prisPar": {
+   "gastrite": 2
+  },
+  "echecs": [
+   {
+    "age": 45,
+    "sexe": "M",
+    "mois": 1,
+    "fact": [
+     "fumeur",
+     "reflux_atcd"
+    ],
+    "oui": [
+     "ventre",
+     "ventrehaut",
+     "nuit",
+     "apresrepas",
+     "nausee",
+     "fumeur"
+    ],
+    "classementObtenu": [
+     "gastrite 37%",
+     "reflux 30%",
+     "ulcere 30%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "duree10 (P=0.6)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 55,
+    "sexe": "M",
+    "mois": 11,
+    "fact": [
+     "alcool"
+    ],
+    "oui": [
+     "ventre",
+     "ventrehaut",
+     "nuit",
+     "medocnew",
+     "appetit"
+    ],
+    "classementObtenu": [
+     "gastrite 50%",
+     "ulcere 42%",
+     "reflux 2%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "duree10 (P=0.6)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "coliquehep",
+  "nom": "Colique hépatique (calculs de la vésicule)",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "cholecystite",
+  "nom": "Cholécystite (vésicule infectée)",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "pancreatite",
+  "nom": "Pancréatite",
+  "cas": 4,
+  "top1": 1,
+  "top3": 4,
+  "prisPar": {
+   "coliquehep": 1,
+   "gastrite": 2
+  },
+  "echecs": [
+   {
+    "age": 55,
+    "sexe": "F",
+    "mois": 5,
+    "fact": [
+     "calculs_atcd"
+    ],
+    "oui": [
+     "ventre",
+     "ventrehaut",
+     "apresgras",
+     "douleurdos",
+     "nausee",
+     "vomis",
+     "debut"
+    ],
+    "classementObtenu": [
+     "coliquehep 83%",
+     "gastrite 8%",
+     "pancreatite 6%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "appetit (P=0.8)",
+     "fatigue (P=0.6)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 40,
+    "sexe": "M",
+    "mois": 7,
+    "fact": [
+     "alcool"
+    ],
+    "oui": [
+     "ventre",
+     "ventrehaut",
+     "nausee",
+     "alcool",
+     "douleurdos"
+    ],
+    "classementObtenu": [
+     "gastrite 70%",
+     "ulcere 13%",
+     "pancreatite 7%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "vomis (P=0.7)",
+     "debut (P=0.6)",
+     "appetit (P=0.8)",
+     "fatigue (P=0.6)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 62,
+    "sexe": "F",
+    "mois": 2,
+    "fact": [
+     "obesite"
+    ],
+    "oui": [
+     "ventre",
+     "ventrehaut",
+     "nausee",
+     "vomis",
+     "fievre"
+    ],
+    "classementObtenu": [
+     "gastrite 32%",
+     "pancreatite 15%",
+     "coliquehep 13%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "debut (P=0.6)",
+     "appetit (P=0.8)",
+     "fatigue (P=0.6)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "diverticulite",
+  "nom": "Diverticulite",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "colopathie",
+  "nom": "Colopathie fonctionnelle (ventre sensible)",
+  "cas": 4,
+  "top1": 3,
+  "top3": 4,
+  "prisPar": {
+   "constipation": 1
+  },
+  "echecs": [
+   {
+    "age": 40,
+    "sexe": "M",
+    "mois": 11,
+    "fact": [],
+    "oui": [
+     "ventre",
+     "ventregonfle",
+     "constip",
+     "transitalt"
+    ],
+    "classementObtenu": [
+     "constipation 81%",
+     "colopathie 7%",
+     "hernie 1%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "ventrecrampes (P=0.65)",
+     "recidive (P=0.7)",
+     "duree10 (P=0.8)",
+     "progress (P=0.6)",
+     "stress (P=0.6)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "constip"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "constipation",
+  "nom": "Constipation",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ }
+]

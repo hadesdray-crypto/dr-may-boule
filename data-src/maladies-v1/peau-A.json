@@ -1,0 +1,964 @@
+{
+ "varicelle": {
+  "s": {
+   "boutons": 0.97,
+   "vesicules": 0.9,
+   "eruption": 0.85,
+   "demangeaisons": 0.9,
+   "fievre": 0.7,
+   "fievre39": 0.15,
+   "fatigue": 0.5,
+   "courba": 0.2,
+   "contact": 0.75,
+   "collectivite": 0.6,
+   "debut": 0.3,
+   "vesiculesbande": 0.03,
+   "recidive": 0.03,
+   "purpura": 0.02,
+   "urticaire": 0.05,
+   "plaquessec": 0.05,
+   "plisgratt": 0.1,
+   "squames": 0.02,
+   "acne": 0.02,
+   "croutes": 0.2,
+   "toux": 0.1,
+   "nez": 0.15,
+   "gorge": 0.15,
+   "appetit": 0.4,
+   "aphtes": 0.15,
+   "immuno": 0.05,
+   "rondrouge": 0.02,
+   "demangnuit": 0.1,
+   "duree10": 0.05,
+   "progress": 0.5,
+   "medocnew": 0.05,
+   "gonflevisage": 0.02,
+   "piqure": 0.05,
+   "peauchaude": 0.05,
+   "abcescut": 0.03,
+   "bebeeruption": 0.2,
+   "nuque": 0.02,
+   "confus": 0.02,
+   "detresse": 0.02,
+   "voyage": 0.03,
+   "mycoseplis": 0.02
+  },
+  "a": "Évite de te gratter : ongles courts, bains tièdes, vêtements légers. Reste à la maison tant que les boutons ne sont pas tous croûteux, et évite les gens fragiles et les femmes enceintes.",
+  "m": "Vois un médecin si la fièvre dure plus de 3 jours, si des boutons deviennent rouges, chauds et pleins de pus, ou si tu es enceinte ou fragile. Appelle le 15 si tu as du mal à respirer, une nuque raide ou si tu es confus.",
+  "src": "HAS ; Ameli ; Santé publique France ; Vidal ; NICE CKS Chickenpox",
+  "age": [
+   [
+    0,
+    1,
+    1.0
+   ],
+   [
+    1,
+    10,
+    4.0
+   ],
+   [
+    10,
+    15,
+    1.5
+   ],
+   [
+    15,
+    40,
+    0.5
+   ],
+   [
+    40,
+    120,
+    0.25
+   ]
+  ],
+  "saison": {
+   "hiver": 1.5,
+   "printemps": 1.7,
+   "ete": 0.5,
+   "automne": 0.8
+  },
+  "risk": {
+   "varicelle_deja": 0.03,
+   "immunodep": 1.3
+  },
+  "inc": [
+   10,
+   21
+  ],
+  "note": "Estimation clinique. Chez le tout-petit vaccin non systématique en France."
+ },
+ "eczema": {
+  "s": {
+   "plisgratt": 0.75,
+   "plaquessec": 0.85,
+   "eruption": 0.8,
+   "demangeaisons": 0.95,
+   "demangnuit": 0.15,
+   "boutons": 0.35,
+   "vesicules": 0.2,
+   "croutes": 0.25,
+   "recidive": 0.7,
+   "saison": 0.3,
+   "progress": 0.7,
+   "duree10": 0.7,
+   "nuit": 0.4,
+   "insomnie": 0.2,
+   "squames": 0.15,
+   "urticaire": 0.1,
+   "fievre": 0.03,
+   "fatigue": 0.1,
+   "contact": 0.05,
+   "debut": 0.1,
+   "collectivite": 0.2,
+   "stress": 0.35,
+   "acne": 0.05,
+   "rondrouge": 0.1,
+   "mycoseplis": 0.12,
+   "abcescut": 0.03,
+   "peauchaude": 0.05,
+   "purpura": 0.01,
+   "ganglions": 0.02,
+   "voyage": 0.02,
+   "verrue": 0.03,
+   "poux": 0.02,
+   "ongles": 0.08,
+   "gonflevisage": 0.02,
+   "bebeeruption": 0.4,
+   "medocnew": 0.05,
+   "apresaliment": 0.08,
+   "cheveux": 0.03,
+   "eternue": 0.2,
+   "siffle": 0.12,
+   "yeuxgratte": 0.2,
+   "nez": 0.2
+  },
+  "a": "Mets une crème hydratante épaisse tous les jours, même quand la peau va bien. Prends des douches courtes et tièdes, évite le savon parfumé et les vêtements qui piquent.",
+  "m": "Vois un médecin si ça ne s'améliore pas, si ça empêche de dormir, ou si des croûtes jaunes et du pus apparaissent. Plus vite si de la fièvre arrive.",
+  "src": "HAS ; Ameli ; NICE CKS Atopic eczema ; Société française de dermatologie ; Vidal",
+  "age": [
+   [
+    0,
+    2,
+    4.0
+   ],
+   [
+    2,
+    12,
+    3.0
+   ],
+   [
+    12,
+    25,
+    1.5
+   ],
+   [
+    25,
+    60,
+    0.8
+   ],
+   [
+    60,
+    120,
+    0.6
+   ]
+  ],
+  "saison": {
+   "hiver": 1.5,
+   "printemps": 1,
+   "ete": 0.8,
+   "automne": 1.1
+  },
+  "risk": {
+   "asthme": 3,
+   "allergie": 3,
+   "fam_allergie": 2,
+   "fam_asthme": 1.8
+  }
+ },
+ "urticaire": {
+  "s": {
+   "urticaire": 0.97,
+   "eruption": 0.9,
+   "demangeaisons": 0.95,
+   "boutons": 0.4,
+   "gonflevisage": 0.2,
+   "apresaliment": 0.3,
+   "medocnew": 0.25,
+   "debut": 0.7,
+   "progress": 0.15,
+   "recidive": 0.35,
+   "fievre": 0.1,
+   "fatigue": 0.12,
+   "contact": 0.15,
+   "stress": 0.3,
+   "nuit": 0.3,
+   "siffle": 0.05,
+   "souffle": 0.04,
+   "detresse": 0.02,
+   "malaise": 0.04,
+   "nausee": 0.1,
+   "ventre": 0.1,
+   "vesicules": 0.03,
+   "plaquessec": 0.04,
+   "squames": 0.02,
+   "plisgratt": 0.08,
+   "croutes": 0.02,
+   "purpura": 0.02,
+   "piqure": 0.15,
+   "courba": 0.05,
+   "douleurarticul": 0.05,
+   "duree10": 0.2,
+   "eternue": 0.1,
+   "nez": 0.12,
+   "yeuxgratte": 0.1,
+   "peauchaude": 0.03,
+   "demangnuit": 0.1,
+   "hypotens": 0.02,
+   "tachy": 0.04
+  },
+  "a": "Évite de te gratter, mets du frais sur la peau et des vêtements larges. Essaie de repérer ce qui a précédé (aliment, médicament, piqûre) et évite-le.",
+  "m": "Si ton visage, tes lèvres ou ta langue gonflent, ou si tu as du mal à respirer ou un malaise, appelle le 15 tout de suite. Sinon, parles-en à un médecin ou pharmacien si ça revient ou dure plus de quelques jours.",
+  "src": "HAS ; Ameli ; NICE CKS Urticaria ; Société française de dermatologie ; Vidal",
+  "age": [
+   [
+    0,
+    2,
+    0.8
+   ],
+   [
+    2,
+    15,
+    1.0
+   ],
+   [
+    15,
+    60,
+    1.2
+   ],
+   [
+    60,
+    120,
+    0.7
+   ]
+  ],
+  "risk": {
+   "allergie": 2,
+   "fam_allergie": 1.4,
+   "asthme": 1.3,
+   "immunodep": 1.0
+  }
+ },
+ "psoriasis": {
+  "s": {
+   "squames": 0.85,
+   "plaquessec": 0.85,
+   "eruption": 0.8,
+   "demangeaisons": 0.55,
+   "cheveux": 0.1,
+   "ongles": 0.35,
+   "douleurarticul": 0.2,
+   "articmatin": 0.12,
+   "recidive": 0.7,
+   "progress": 0.7,
+   "duree10": 0.85,
+   "stress": 0.4,
+   "saison": 0.3,
+   "croutes": 0.2,
+   "fievre": 0.03,
+   "fatigue": 0.1,
+   "contact": 0.03,
+   "debut": 0.05,
+   "vesicules": 0.05,
+   "plisgratt": 0.2,
+   "urticaire": 0.03,
+   "boutons": 0.3,
+   "acne": 0.03,
+   "rondrouge": 0.15,
+   "mycoseplis": 0.12,
+   "demangnuit": 0.05,
+   "medocnew": 0.08,
+   "alcool": 0.15,
+   "fumeur": 0.35,
+   "surpoids": 0.3,
+   "nuit": 0.1,
+   "purpura": 0.01,
+   "abcescut": 0.01,
+   "peauchaude": 0.02,
+   "collectivite": 0.15,
+   "ganglions": 0.01,
+   "articgonfle": 0.05,
+   "humeur": 0.12,
+   "anxiete": 0.15,
+   "poux": 0.03
+  },
+  "a": "Hydrate bien la peau tous les jours, un peu de soleil doux peut aider. Évite de gratter ou d'arracher les squames, et limite alcool et tabac.",
+  "m": "Vois un médecin pour confirmer l'hypothèse et choisir un traitement. Parles-en vite si les articulations font mal, ou si la rougeur couvre presque tout le corps.",
+  "src": "HAS ; Ameli ; NICE CKS Psoriasis ; Société française de dermatologie ; Vidal",
+  "age": [
+   [
+    0,
+    10,
+    0.3
+   ],
+   [
+    10,
+    20,
+    0.9
+   ],
+   [
+    20,
+    60,
+    1.3
+   ],
+   [
+    60,
+    120,
+    0.9
+   ]
+  ],
+  "risk": {
+   "fumeur": 1.5,
+   "obesite": 1.6,
+   "alcool": 1.3,
+   "fam_allergie": 1.0
+  },
+  "note": "Antécédents familiaux non listés dans facteurs."
+ },
+ "acne": {
+  "s": {
+   "acne": 0.98,
+   "boutons": 0.85,
+   "eruption": 0.3,
+   "croutes": 0.08,
+   "abcescut": 0.12,
+   "pilule": 0.3,
+   "stress": 0.35,
+   "duree10": 0.9,
+   "progress": 0.8,
+   "recidive": 0.45,
+   "demangeaisons": 0.12,
+   "plaquessec": 0.08,
+   "squames": 0.05,
+   "fievre": 0.02,
+   "fatigue": 0.06,
+   "contact": 0.03,
+   "debut": 0.03,
+   "vesicules": 0.03,
+   "urticaire": 0.02,
+   "plisgratt": 0.03,
+   "poilsplus": 0.1,
+   "cycleirr": 0.15,
+   "reglesabond": 0.06,
+   "saison": 0.1,
+   "rondrouge": 0.03,
+   "mycoseplis": 0.02,
+   "peauchaude": 0.04,
+   "purpura": 0.01,
+   "medocnew": 0.1,
+   "collectivite": 0.1,
+   "verrue": 0.03,
+   "humeur": 0.1,
+   "anxiete": 0.12,
+   "nuit": 0.02,
+   "cheveux": 0.05,
+   "ongles": 0.02,
+   "ganglions": 0.01,
+   "voyage": 0.01,
+   "piqure": 0.02,
+   "gonflevisage": 0.01,
+   "poux": 0.01
+  },
+  "a": "Lave doucement le visage deux fois par jour avec un produit doux, sans frotter. Ne perce pas les boutons, ça laisse des cicatrices.",
+  "m": "Vois un médecin ou un pharmacien si l'acné est étendue, douloureuse ou laisse des marques, ou si elle pèse sur le moral. Tu n'as pas besoin d'urgence.",
+  "src": "HAS ; Ameli ; NICE CKS Acne vulgaris ; Société française de dermatologie ; Vidal",
+  "age": [
+   [
+    0,
+    10,
+    0.1
+   ],
+   [
+    10,
+    13,
+    2.0
+   ],
+   [
+    13,
+    25,
+    5.0
+   ],
+   [
+    25,
+    40,
+    1.0
+   ],
+   [
+    40,
+    120,
+    0.25
+   ]
+  ],
+  "risk": {
+   "fam_allergie": 1.0,
+   "obesite": 1.2
+  }
+ },
+ "impetigo": {
+  "s": {
+   "croutes": 0.92,
+   "eruption": 0.7,
+   "boutons": 0.55,
+   "vesicules": 0.4,
+   "demangeaisons": 0.5,
+   "fievre": 0.1,
+   "fatigue": 0.1,
+   "contact": 0.5,
+   "collectivite": 0.75,
+   "debut": 0.25,
+   "progress": 0.55,
+   "ganglions": 0.1,
+   "abcescut": 0.1,
+   "recidive": 0.08,
+   "plaquessec": 0.15,
+   "squames": 0.03,
+   "plisgratt": 0.1,
+   "urticaire": 0.02,
+   "acne": 0.05,
+   "rondrouge": 0.1,
+   "mycoseplis": 0.05,
+   "peauchaude": 0.1,
+   "purpura": 0.01,
+   "piqure": 0.2,
+   "nez": 0.25,
+   "saison": 0.15,
+   "duree10": 0.15,
+   "poux": 0.1,
+   "verrue": 0.03,
+   "bebeeruption": 0.2,
+   "voyage": 0.03,
+   "stress": 0.05,
+   "immuno": 0.03,
+   "ongles": 0.02,
+   "nuque": 0.01,
+   "detresse": 0.01
+  },
+  "a": "Lave les lésions doucement à l'eau et au savon, ongles courts, ne gratte pas. Lave bien tes mains, ton linge et tes serviettes, et reste à la maison tant que ça croûte (c'est contagieux).",
+  "m": "Vois un médecin dans les 1-2 jours : un traitement est souvent utile. Plus vite si de la fièvre arrive, si ça s'étend vite ou si c'est un bébé.",
+  "src": "HAS ; Ameli ; NICE CKS Impetigo ; Santé publique France ; Vidal",
+  "age": [
+   [
+    0,
+    1,
+    1.5
+   ],
+   [
+    1,
+    10,
+    4.0
+   ],
+   [
+    10,
+    18,
+    1.2
+   ],
+   [
+    18,
+    120,
+    0.4
+   ]
+  ],
+  "saison": {
+   "hiver": 0.8,
+   "printemps": 1,
+   "ete": 1.8,
+   "automne": 1.1
+  },
+  "inc": [
+   1,
+   10
+  ],
+  "risk": {
+   "immunodep": 1.5,
+   "diabete": 1.5
+  }
+ },
+ "mycosepeau": {
+  "s": {
+   "rondrouge": 0.6,
+   "mycoseplis": 0.7,
+   "demangeaisons": 0.7,
+   "eruption": 0.8,
+   "squames": 0.2,
+   "plaquessec": 0.45,
+   "croutes": 0.08,
+   "boutons": 0.15,
+   "vesicules": 0.1,
+   "progress": 0.7,
+   "duree10": 0.75,
+   "contact": 0.15,
+   "collectivite": 0.3,
+   "chaleurext": 0.1,
+   "fievre": 0.02,
+   "fatigue": 0.04,
+   "debut": 0.05,
+   "recidive": 0.3,
+   "ongles": 0.25,
+   "diabeteconnu": 0.15,
+   "surpoids": 0.3,
+   "immuno": 0.06,
+   "demangintime": 0.15,
+   "pertes": 0.03,
+   "piqure": 0.03,
+   "plisgratt": 0.12,
+   "urticaire": 0.03,
+   "acne": 0.02,
+   "abcescut": 0.02,
+   "peauchaude": 0.04,
+   "purpura": 0.01,
+   "cheveux": 0.12,
+   "poux": 0.03,
+   "verrue": 0.05,
+   "saison": 0.1,
+   "nuit": 0.05,
+   "demangnuit": 0.05,
+   "ganglions": 0.01,
+   "stress": 0.05,
+   "medocnew": 0.04,
+   "bebeeruption": 0.05
+  },
+  "a": "Garde la zone propre et bien sèche, surtout entre les orteils et dans les plis. Ne prête pas ta serviette, change de chaussettes tous les jours.",
+  "m": "Vois un pharmacien ou un médecin : un produit antifongique est souvent nécessaire. Consulte si ça s'étend, touche le cuir chevelu, ou si tu es diabétique ou fragile.",
+  "src": "HAS ; Ameli ; NICE CKS Fungal skin infection ; Société française de dermatologie ; Vidal",
+  "age": [
+   [
+    0,
+    5,
+    0.5
+   ],
+   [
+    5,
+    12,
+    1.0
+   ],
+   [
+    12,
+    60,
+    1.2
+   ],
+   [
+    60,
+    120,
+    1.0
+   ]
+  ],
+  "saison": {
+   "hiver": 0.8,
+   "printemps": 1,
+   "ete": 1.5,
+   "automne": 1
+  },
+  "risk": {
+   "diabete": 2,
+   "obesite": 1.5,
+   "immunodep": 2
+  }
+ },
+ "mycoseongle": {
+  "s": {
+   "ongles": 0.98,
+   "mycoseplis": 0.4,
+   "demangeaisons": 0.1,
+   "douleurarticul": 0.01,
+   "duree10": 0.95,
+   "progress": 0.9,
+   "recidive": 0.1,
+   "eruption": 0.15,
+   "rondrouge": 0.08,
+   "plaquessec": 0.1,
+   "squames": 0.12,
+   "fievre": 0.01,
+   "fatigue": 0.03,
+   "contact": 0.05,
+   "debut": 0.02,
+   "boutons": 0.03,
+   "vesicules": 0.02,
+   "urticaire": 0.01,
+   "acne": 0.01,
+   "croutes": 0.02,
+   "abcescut": 0.03,
+   "peauchaude": 0.03,
+   "purpura": 0.01,
+   "diabeteconnu": 0.15,
+   "claudication": 0.06,
+   "collectivite": 0.1,
+   "immuno": 0.05,
+   "saison": 0.05,
+   "nuit": 0.02,
+   "cheveux": 0.03,
+   "verrue": 0.05,
+   "demangnuit": 0.02,
+   "piqure": 0.02,
+   "poux": 0.01,
+   "stress": 0.05,
+   "medocnew": 0.03,
+   "ganglions": 0.01,
+   "surpoids": 0.3,
+   "choc": 0.1
+  },
+  "a": "Garde les ongles courts et secs, porte des chaussures qui respirent et des tongs aux douches publiques. Ne partage pas tes coupe-ongles.",
+  "m": "Vois un médecin ou un pharmacien : le traitement est long, il faut confirmer l'hypothèse avant. Consulte plus vite si l'ongle fait mal, ou si tu es diabétique.",
+  "src": "HAS ; Ameli ; NICE CKS Fungal nail infection ; Société française de dermatologie ; Vidal",
+  "age": [
+   [
+    0,
+    10,
+    0.1
+   ],
+   [
+    10,
+    30,
+    0.5
+   ],
+   [
+    30,
+    60,
+    1.2
+   ],
+   [
+    60,
+    120,
+    2.5
+   ]
+  ],
+  "sexe": {
+   "F": 0.8,
+   "M": 1.2
+  },
+  "risk": {
+   "diabete": 2,
+   "immunodep": 2,
+   "fumeur": 1.1
+  }
+ },
+ "zona": {
+  "s": {
+   "vesiculesbande": 0.9,
+   "vesicules": 0.9,
+   "eruption": 0.9,
+   "boutons": 0.4,
+   "demangeaisons": 0.3,
+   "fievre": 0.2,
+   "fatigue": 0.4,
+   "debut": 0.2,
+   "progress": 0.7,
+   "nuit": 0.4,
+   "tete": 0.2,
+   "fourmill": 0.3,
+   "nevralgie": 0.2,
+   "douleurthor": 0.1,
+   "douleurdos": 0.15,
+   "stress": 0.3,
+   "immuno": 0.15,
+   "duree10": 0.15,
+   "croutes": 0.3,
+   "courba": 0.1,
+   "contact": 0.05,
+   "collectivite": 0.05,
+   "recidive": 0.03,
+   "oeildouleur": 0.04,
+   "visionbaisse": 0.03,
+   "oreille": 0.03,
+   "visagetombe": 0.02,
+   "urticaire": 0.02,
+   "plaquessec": 0.03,
+   "purpura": 0.01,
+   "peauchaude": 0.08,
+   "abcescut": 0.02,
+   "acne": 0.01,
+   "plisgratt": 0.01,
+   "mycoseplis": 0.01,
+   "nuque": 0.01,
+   "confus": 0.01,
+   "ganglions": 0.05,
+   "appetit": 0.15,
+   "insomnie": 0.2,
+   "squames": 0.02
+  },
+  "a": "Garde les cloques propres et sèches, ne les perce pas, et évite le contact avec bébés, femmes enceintes et personnes fragiles. Un vêtement doux et du frais sur la zone calment la douleur.",
+  "m": "Vois un médecin dans les 24 à 72 heures : un traitement est plus utile s'il est pris tôt. Va aux urgences tout de suite si les cloques touchent l'œil ou le front, ou si ta vue baisse.",
+  "src": "HAS ; Ameli ; NICE CKS Shingles ; Santé publique France ; Vidal",
+  "age": [
+   [
+    0,
+    15,
+    0.1
+   ],
+   [
+    15,
+    40,
+    0.4
+   ],
+   [
+    40,
+    60,
+    1.5
+   ],
+   [
+    60,
+    120,
+    4.0
+   ]
+  ],
+  "risk": {
+   "immunodep": 3,
+   "diabete": 1.3
+  },
+  "note": "Le facteur varicelle_deja n'est pas informatif (presque tous les adultes). squares retiré."
+ },
+ "herpeslab": {
+  "s": {
+   "vesicules": 0.8,
+   "boutons": 0.5,
+   "eruption": 0.4,
+   "croutes": 0.45,
+   "demangeaisons": 0.5,
+   "fievre": 0.12,
+   "fatigue": 0.2,
+   "stress": 0.4,
+   "recidive": 0.75,
+   "saison": 0.2,
+   "chaleurext": 0.15,
+   "debut": 0.2,
+   "progress": 0.5,
+   "contact": 0.3,
+   "aphtes": 0.2,
+   "gorge": 0.12,
+   "ganglions": 0.12,
+   "duree10": 0.1,
+   "ulcerationgen": 0.02,
+   "vesiculesbande": 0.03,
+   "courba": 0.1,
+   "dentmal": 0.05,
+   "nez": 0.15,
+   "rondrouge": 0.03,
+   "urticaire": 0.03,
+   "plaquessec": 0.08,
+   "squames": 0.03,
+   "acne": 0.05,
+   "purpura": 0.01,
+   "peauchaude": 0.08,
+   "abcescut": 0.03,
+   "immuno": 0.06,
+   "plisgratt": 0.01,
+   "mycoseplis": 0.01,
+   "gonflevisage": 0.05,
+   "piqure": 0.03,
+   "oeildouleur": 0.01,
+   "verrue": 0.03,
+   "collectivite": 0.2
+  },
+  "a": "Ne touche pas le bouton, lave-toi les mains, ne partage pas verres ni couverts et n'embrasse pas les bébés. Protège tes lèvres du soleil.",
+  "m": "C'est souvent sans gravité et ça passe en une à deux semaines. Vois un médecin si ça touche l'œil, si ça dure plus de 2 semaines, si c'est un bébé ou si tu es fragile.",
+  "src": "HAS ; Ameli ; NICE CKS Herpes simplex oral ; Santé publique France ; Vidal",
+  "age": [
+   [
+    0,
+    1,
+    0.3
+   ],
+   [
+    1,
+    5,
+    1.5
+   ],
+   [
+    5,
+    15,
+    1.0
+   ],
+   [
+    15,
+    50,
+    1.2
+   ],
+   [
+    50,
+    120,
+    0.8
+   ]
+  ],
+  "saison": {
+   "hiver": 1.2,
+   "printemps": 1,
+   "ete": 1.3,
+   "automne": 1
+  },
+  "risk": {
+   "immunodep": 2,
+   "grossesse": 1.0
+  },
+  "inc": [
+   2,
+   12
+  ]
+ },
+ "gale": {
+  "s": {
+   "demangeaisons": 0.98,
+   "demangnuit": 0.9,
+   "boutons": 0.7,
+   "eruption": 0.7,
+   "vesicules": 0.25,
+   "croutes": 0.2,
+   "contact": 0.5,
+   "collectivite": 0.6,
+   "progress": 0.7,
+   "duree10": 0.7,
+   "nuit": 0.7,
+   "insomnie": 0.3,
+   "plisgratt": 0.2,
+   "plaquessec": 0.15,
+   "squames": 0.05,
+   "urticaire": 0.08,
+   "fievre": 0.02,
+   "fatigue": 0.1,
+   "debut": 0.05,
+   "recidive": 0.05,
+   "voyage": 0.05,
+   "immuno": 0.06,
+   "stress": 0.05,
+   "acne": 0.02,
+   "rondrouge": 0.05,
+   "mycoseplis": 0.12,
+   "abcescut": 0.04,
+   "peauchaude": 0.03,
+   "purpura": 0.01,
+   "poux": 0.1,
+   "ganglions": 0.03,
+   "verrue": 0.02,
+   "ongles": 0.03,
+   "demangintime": 0.15,
+   "testicule": 0.01,
+   "bebeeruption": 0.2,
+   "medocnew": 0.03,
+   "piqure": 0.1,
+   "saison": 0.05,
+   "cheveux": 0.01,
+   "yeuxgratte": 0.02
+  },
+  "a": "Évite de te gratter et ne partage ni linge ni lit. En cas de gale, toutes les personnes de la maison doivent être soignées en même temps, et le linge lavé à haute température.",
+  "m": "Vois un médecin dans les jours qui viennent pour confirmer l'hypothèse et recevoir le traitement, ainsi que tes proches. Ce n'est pas une urgence.",
+  "src": "HAS ; Ameli ; Santé publique France ; NICE CKS Scabies ; Vidal",
+  "age": [
+   [
+    0,
+    2,
+    1.2
+   ],
+   [
+    2,
+    15,
+    1.3
+   ],
+   [
+    15,
+    60,
+    0.9
+   ],
+   [
+    60,
+    120,
+    1.5
+   ]
+  ],
+  "saison": {
+   "hiver": 1.3,
+   "printemps": 1,
+   "ete": 0.7,
+   "automne": 1
+  },
+  "inc": [
+   7,
+   21
+  ],
+  "risk": {
+   "immunodep": 2
+  }
+ },
+ "poux": {
+  "s": {
+   "poux": 0.98,
+   "demangeaisons": 0.7,
+   "collectivite": 0.85,
+   "contact": 0.5,
+   "boutons": 0.1,
+   "eruption": 0.1,
+   "croutes": 0.1,
+   "ganglions": 0.08,
+   "progress": 0.6,
+   "duree10": 0.4,
+   "demangnuit": 0.1,
+   "fievre": 0.01,
+   "fatigue": 0.03,
+   "debut": 0.03,
+   "cheveux": 0.03,
+   "plaquessec": 0.05,
+   "squames": 0.12,
+   "vesicules": 0.02,
+   "urticaire": 0.02,
+   "acne": 0.02,
+   "rondrouge": 0.03,
+   "mycoseplis": 0.02,
+   "abcescut": 0.02,
+   "peauchaude": 0.02,
+   "purpura": 0.01,
+   "saison": 0.05,
+   "recidive": 0.3,
+   "stress": 0.02,
+   "immuno": 0.02,
+   "insomnie": 0.04,
+   "nuit": 0.08,
+   "piqure": 0.05,
+   "verrue": 0.02,
+   "ongles": 0.01,
+   "voyage": 0.02
+  },
+  "a": "Passe un peigne fin sur cheveux mouillés, mèche par mèche, et vérifie toute la famille. Lave draps, bonnets et peluches, ou isole-les en sac fermé plusieurs jours.",
+  "m": "Va voir un pharmacien : il te conseillera un traitement contre les poux. Consulte un médecin seulement si la peau du crâne s'infecte ou que ça revient sans cesse.",
+  "src": "HAS ; Ameli ; NICE CKS Head lice ; Santé publique France ; Vidal",
+  "age": [
+   [
+    0,
+    3,
+    0.3
+   ],
+   [
+    3,
+    12,
+    4.0
+   ],
+   [
+    12,
+    18,
+    0.8
+   ],
+   [
+    18,
+    120,
+    0.5
+   ]
+  ],
+  "sexe": {
+   "F": 1.3,
+   "M": 0.8
+  },
+  "saison": {
+   "hiver": 1,
+   "printemps": 1,
+   "ete": 0.8,
+   "automne": 1.3
+  }
+ }
+}

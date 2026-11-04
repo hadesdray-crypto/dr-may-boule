@@ -1,0 +1,970 @@
+{
+ "rhume": {
+  "s": {
+   "fievre": 0.2,
+   "fievre39": 0.03,
+   "debut": 0.3,
+   "courba": 0.2,
+   "fatigue": 0.4,
+   "toux": 0.5,
+   "nez": 0.97,
+   "eternue": 0.7,
+   "gorge": 0.55,
+   "ganglions": 0.1,
+   "oreille": 0.1,
+   "visage": 0.15,
+   "odorat": 0.2,
+   "tete": 0.35,
+   "yeuxgratte": 0.1,
+   "contact": 0.6,
+   "nezpurulent": 0.3,
+   "voixrauque": 0.2,
+   "souffle": 0.05,
+   "frissons": 0.2,
+   "duree10": 0.1,
+   "progress": 0.5,
+   "collectivite": 0.3,
+   "plaquesgorge": 0.02,
+   "avaler": 0.05,
+   "spo2bas": 0.01,
+   "frhaute": 0.01,
+   "touxsang": 0.01,
+   "nuque": 0.01,
+   "appetit": 0.2,
+   "touxnuit": 0.15,
+   "siffle": 0.05,
+   "diarrhee": 0.05,
+   "detresse": 0.01
+  },
+  "a": "Repose-toi, bois beaucoup et mouche-toi souvent avec des mouchoirs jetables. Ça passe tout seul en 7 à 10 jours.",
+  "m": "Vois un médecin si ça dure plus de 10 jours, si la fièvre est forte ou si tu as mal à l'oreille ou du mal à respirer.",
+  "src": "HAS ; NICE CKS (Common cold) ; Ameli",
+  "age": [
+   [
+    0,
+    2,
+    2.0
+   ],
+   [
+    2,
+    6,
+    1.8
+   ],
+   [
+    6,
+    15,
+    1.3
+   ],
+   [
+    15,
+    65,
+    0.8
+   ],
+   [
+    65,
+    120,
+    0.6
+   ]
+  ],
+  "saison": {
+   "hiver": 1.5,
+   "printemps": 0.8,
+   "ete": 0.5,
+   "automne": 1.5
+  },
+  "risk": {
+   "tabacmaison": 1.3,
+   "asthme": 1.2
+  },
+  "inc": [
+   1,
+   3
+  ]
+ },
+ "grippe": {
+  "s": {
+   "fievre": 0.93,
+   "fievre39": 0.6,
+   "debut": 0.8,
+   "courba": 0.85,
+   "fatigue": 0.9,
+   "toux": 0.8,
+   "nez": 0.5,
+   "eternue": 0.2,
+   "gorge": 0.5,
+   "tete": 0.75,
+   "frissons": 0.7,
+   "contact": 0.6,
+   "appetit": 0.7,
+   "souffle": 0.15,
+   "odorat": 0.1,
+   "nausee": 0.2,
+   "diarrhee": 0.1,
+   "poitrine": 0.25,
+   "ganglions": 0.1,
+   "oreille": 0.05,
+   "visage": 0.1,
+   "voixrauque": 0.2,
+   "plaquesgorge": 0.02,
+   "duree10": 0.05,
+   "progress": 0.1,
+   "spo2bas": 0.03,
+   "frhaute": 0.05,
+   "tachy": 0.15,
+   "sueursnuit": 0.1,
+   "lumiere": 0.2,
+   "eruption": 0.02,
+   "nuque": 0.02,
+   "nezpurulent": 0.1,
+   "touxgrasse": 0.1,
+   "collectivite": 0.3,
+   "confus": 0.03,
+   "somnolent": 0.03,
+   "detresse": 0.01
+  },
+  "a": "Reste au chaud et au repos, bois beaucoup et évite de contaminer les autres (masque, lavage des mains). Surveille ta fièvre.",
+  "m": "Vois un médecin si tu es fragile (âgé, enceinte, maladie chronique) ou si tu respires mal. Appelle le 15 si tu as très du mal à respirer ou si tu es confus.",
+  "src": "HAS ; Santé publique France (surveillance grippe) ; Ameli ; NICE CKS (Influenza)",
+  "age": [
+   [
+    0,
+    2,
+    1.5
+   ],
+   [
+    2,
+    15,
+    1.5
+   ],
+   [
+    15,
+    65,
+    1.0
+   ],
+   [
+    65,
+    120,
+    0.9
+   ]
+  ],
+  "saison": {
+   "hiver": 3,
+   "printemps": 0.7,
+   "ete": 0.1,
+   "automne": 0.6
+  },
+  "risk": {
+   "vaccgrippe": 0.4,
+   "asthme": 1.2,
+   "bpco": 1.3,
+   "immunodep": 1.2
+  },
+  "inc": [
+   1,
+   3
+  ],
+  "note": "Forte variation saisonnière (épidémie)."
+ },
+ "covid": {
+  "s": {
+   "fievre": 0.7,
+   "fievre39": 0.25,
+   "debut": 0.4,
+   "courba": 0.55,
+   "fatigue": 0.8,
+   "toux": 0.65,
+   "nez": 0.55,
+   "eternue": 0.2,
+   "gorge": 0.5,
+   "tete": 0.6,
+   "odorat": 0.35,
+   "souffle": 0.2,
+   "frissons": 0.45,
+   "contact": 0.6,
+   "diarrhee": 0.2,
+   "nausee": 0.2,
+   "appetit": 0.45,
+   "poitrine": 0.2,
+   "soufflerepos": 0.08,
+   "spo2bas": 0.05,
+   "frhaute": 0.05,
+   "tachy": 0.12,
+   "duree10": 0.15,
+   "progress": 0.4,
+   "ganglions": 0.05,
+   "voixrauque": 0.15,
+   "sueursnuit": 0.1,
+   "detresse": 0.01,
+   "confus": 0.03,
+   "nuque": 0.01,
+   "eruption": 0.02,
+   "collectivite": 0.3,
+   "voyage": 0.03
+  },
+  "a": "Reste chez toi, repose-toi, bois beaucoup et porte un masque près des autres. Aère la pièce souvent.",
+  "m": "Vois un médecin si tu es fragile ou si tu es essoufflé. Appelle le 15 si tu as du mal à respirer au repos, des lèvres bleues ou si tu es confus.",
+  "src": "HAS ; Santé publique France ; Ameli ; OMS",
+  "age": [
+   [
+    0,
+    2,
+    1.0
+   ],
+   [
+    2,
+    15,
+    0.8
+   ],
+   [
+    15,
+    65,
+    1.0
+   ],
+   [
+    65,
+    120,
+    1.0
+   ]
+  ],
+  "saison": {
+   "hiver": 1.5,
+   "printemps": 0.8,
+   "ete": 1.0,
+   "automne": 1.0
+  },
+  "risk": {
+   "immunodep": 1.2,
+   "obesite": 1.2,
+   "diabete": 1.1
+  },
+  "inc": [
+   2,
+   6
+  ],
+  "note": "Valeurs approximatives des variants récents."
+ },
+ "angv": {
+  "s": {
+   "fievre": 0.4,
+   "fievre39": 0.1,
+   "gorge": 0.98,
+   "avaler": 0.35,
+   "plaquesgorge": 0.05,
+   "nez": 0.6,
+   "toux": 0.5,
+   "voixrauque": 0.3,
+   "ganglions": 0.3,
+   "courba": 0.3,
+   "fatigue": 0.4,
+   "tete": 0.35,
+   "debut": 0.3,
+   "contact": 0.5,
+   "eternue": 0.3,
+   "oreille": 0.15,
+   "odorat": 0.1,
+   "yeuxrouges": 0.1,
+   "nausee": 0.1,
+   "frissons": 0.2,
+   "appetit": 0.3,
+   "touxgrasse": 0.05,
+   "eruption": 0.05,
+   "aphtes": 0.06,
+   "collectivite": 0.3,
+   "progress": 0.4,
+   "duree10": 0.05,
+   "detresse": 0.01
+  },
+  "a": "Bois frais ou tiède, mange des choses douces. Ça passe seul en quelques jours, c'est un virus donc pas d'antibiotique.",
+  "m": "Vois un médecin si tu as du mal à avaler ta salive, si la fièvre dure plus de 3 jours ou si ça dure plus d'une semaine.",
+  "src": "HAS (angine) ; NICE CKS (Sore throat) ; Ameli",
+  "age": [
+   [
+    0,
+    3,
+    0.4
+   ],
+   [
+    3,
+    15,
+    1.3
+   ],
+   [
+    15,
+    45,
+    1.0
+   ],
+   [
+    45,
+    120,
+    0.6
+   ]
+  ],
+  "saison": {
+   "hiver": 1.4,
+   "printemps": 1.0,
+   "ete": 0.6,
+   "automne": 1.0
+  },
+  "inc": [
+   1,
+   4
+  ],
+  "note": "Score de Mac Isaac : toux et nez coulant orientent vers une origine virale."
+ },
+ "angs": {
+  "s": {
+   "fievre": 0.8,
+   "fievre39": 0.25,
+   "gorge": 0.98,
+   "avaler": 0.6,
+   "plaquesgorge": 0.45,
+   "ganglions": 0.65,
+   "toux": 0.08,
+   "nez": 0.1,
+   "eternue": 0.03,
+   "voixrauque": 0.05,
+   "debut": 0.75,
+   "tete": 0.5,
+   "ventre": 0.25,
+   "nausee": 0.25,
+   "vomis": 0.15,
+   "eruption": 0.08,
+   "langueframb": 0.06,
+   "courba": 0.3,
+   "fatigue": 0.5,
+   "frissons": 0.35,
+   "contact": 0.35,
+   "collectivite": 0.5,
+   "odorat": 0.02,
+   "yeuxgratte": 0.02,
+   "yeuxrouges": 0.03,
+   "oreille": 0.15,
+   "appetit": 0.5,
+   "duree10": 0.03,
+   "progress": 0.2,
+   "aphtes": 0.03
+  },
+  "a": "Bois, mange doux, repose-toi et lave-toi les mains souvent. Reste à la maison tant que tu n'as pas vu le médecin.",
+  "m": "Va voir un médecin dans les 24 à 48 h : il peut faire un test rapide de la gorge et, si besoin, donner un traitement. Consulte vite si tu as du mal à avaler ta salive ou à ouvrir la bouche.",
+  "src": "HAS (angine, TROD) ; NICE CKS ; Ameli ; Vidal",
+  "age": [
+   [
+    0,
+    3,
+    0.1
+   ],
+   [
+    3,
+    5,
+    0.6
+   ],
+   [
+    5,
+    15,
+    2.0
+   ],
+   [
+    15,
+    45,
+    0.8
+   ],
+   [
+    45,
+    120,
+    0.3
+   ]
+  ],
+  "saison": {
+   "hiver": 1.4,
+   "printemps": 1.2,
+   "ete": 0.6,
+   "automne": 0.9
+  },
+  "inc": [
+   2,
+   5
+  ],
+  "note": "Pas de streptocoque avant 3 ans en pratique."
+ },
+ "otite": {
+  "s": {
+   "oreille": 0.97,
+   "fievre": 0.6,
+   "fievre39": 0.15,
+   "otorrhee": 0.15,
+   "surdite": 0.45,
+   "acouphene": 0.1,
+   "nez": 0.7,
+   "toux": 0.4,
+   "gorge": 0.3,
+   "debut": 0.4,
+   "nuit": 0.6,
+   "tete": 0.3,
+   "refusbib": 0.1,
+   "nausee": 0.1,
+   "fatigue": 0.4,
+   "contact": 0.35,
+   "collectivite": 0.4,
+   "vertige": 0.05,
+   "recidive": 0.35,
+   "visage": 0.05,
+   "duree10": 0.05,
+   "progress": 0.35,
+   "frissons": 0.15,
+   "appetit": 0.3,
+   "equilibre": 0.03,
+   "voixrauque": 0.05,
+   "ganglions": 0.1,
+   "gonflejoue": 0.01
+  },
+  "a": "Repose-toi et traite la fièvre et la douleur avec les conseils de ton médecin ou pharmacien. Ne mets rien dans l'oreille.",
+  "m": "Va voir un médecin dans les 24 à 48 h, plus vite pour un bébé de moins de 2 ans ou si la fièvre est forte. Consulte tout de suite si l'arrière de l'oreille gonfle ou si tu as un visage de travers.",
+  "src": "HAS (otite moyenne aiguë) ; NICE CKS ; Ameli ; Vidal",
+  "age": [
+   [
+    0,
+    2,
+    3.0
+   ],
+   [
+    2,
+    7,
+    2.5
+   ],
+   [
+    7,
+    15,
+    1.0
+   ],
+   [
+    15,
+    120,
+    0.35
+   ]
+  ],
+  "saison": {
+   "hiver": 1.6,
+   "printemps": 1.0,
+   "ete": 0.6,
+   "automne": 1.0
+  },
+  "risk": {
+   "tabacmaison": 1.4
+  },
+  "inc": [
+   1,
+   3
+  ]
+ },
+ "sinus": {
+  "s": {
+   "visage": 0.95,
+   "nez": 0.95,
+   "nezpurulent": 0.75,
+   "fievre": 0.3,
+   "fievre39": 0.05,
+   "tete": 0.6,
+   "dentmal": 0.3,
+   "odorat": 0.55,
+   "toux": 0.45,
+   "gorge": 0.3,
+   "oreille": 0.12,
+   "duree10": 0.55,
+   "progress": 0.6,
+   "debut": 0.1,
+   "fatigue": 0.45,
+   "voixrauque": 0.1,
+   "lumiere": 0.1,
+   "nuque": 0.01,
+   "tetecote": 0.25,
+   "aggeffort": 0.15,
+   "contact": 0.3,
+   "recidive": 0.3,
+   "eternue": 0.2,
+   "gonflejoue": 0.03,
+   "yeuxlarmes": 0.1,
+   "ronfle": 0.3,
+   "courba": 0.1,
+   "touxnuit": 0.25,
+   "yeuxrouges": 0.03
+  },
+  "a": "Rince-toi le nez avec du sérum physiologique, bois beaucoup et respire de la vapeur d'eau tiède. Ne mets pas de gouttes décongestionnantes plus de quelques jours.",
+  "m": "Vois un médecin si la douleur est forte d'un seul côté avec de la fièvre, si ça dure plus de 10 jours. Consulte vite si l'œil ou la joue gonfle, si tu vois double ou si la nuque est raide.",
+  "src": "HAS (rhinosinusite) ; NICE CKS ; Ameli ; EPOS",
+  "age": [
+   [
+    0,
+    3,
+    0.2
+   ],
+   [
+    3,
+    15,
+    0.8
+   ],
+   [
+    15,
+    65,
+    1.2
+   ],
+   [
+    65,
+    120,
+    0.8
+   ]
+  ],
+  "saison": {
+   "hiver": 1.4,
+   "printemps": 1.0,
+   "ete": 0.7,
+   "automne": 1.0
+  },
+  "risk": {
+   "allergie": 1.5,
+   "fumeur": 1.3,
+   "asthme": 1.4,
+   "immunodep": 1.5
+  },
+  "note": "Beaucoup de rhumes se compliquent en sinusite bactérienne : environ 1 à 2 %."
+ },
+ "rhinite": {
+  "s": {
+   "nez": 0.95,
+   "eternue": 0.9,
+   "yeuxgratte": 0.75,
+   "yeuxrouges": 0.15,
+   "yeuxlarmes": 0.45,
+   "fievre": 0.02,
+   "fievre39": 0.01,
+   "courba": 0.03,
+   "fatigue": 0.35,
+   "toux": 0.3,
+   "gorge": 0.3,
+   "odorat": 0.3,
+   "tete": 0.25,
+   "saison": 0.65,
+   "recidive": 0.6,
+   "contact": 0.1,
+   "debut": 0.2,
+   "nezpurulent": 0.05,
+   "visage": 0.1,
+   "ganglions": 0.02,
+   "voixrauque": 0.05,
+   "siffle": 0.15,
+   "souffle": 0.1,
+   "touxnuit": 0.3,
+   "ronfle": 0.35,
+   "demangeaisons": 0.1,
+   "urticaire": 0.05,
+   "duree10": 0.6,
+   "progress": 0.35,
+   "oreille": 0.1,
+   "collectivite": 0.2,
+   "nuit": 0.2,
+   "frissons": 0.01,
+   "appetit": 0.05
+  },
+  "a": "Évite ce qui déclenche (pollen, poussière, poils), rince-toi le nez au sérum physiologique et lave-toi les cheveux le soir en saison.",
+  "m": "Vois un médecin ou un pharmacien si ça revient chaque année ou te gêne pour dormir. Consulte si tu siffles en respirant.",
+  "src": "HAS ; ARIA ; NICE CKS (Allergic rhinitis) ; Ameli",
+  "age": [
+   [
+    0,
+    2,
+    0.1
+   ],
+   [
+    2,
+    6,
+    0.6
+   ],
+   [
+    6,
+    40,
+    1.8
+   ],
+   [
+    40,
+    65,
+    0.9
+   ],
+   [
+    65,
+    120,
+    0.4
+   ]
+  ],
+  "saison": {
+   "hiver": 0.5,
+   "printemps": 2.5,
+   "ete": 1.2,
+   "automne": 0.8
+  },
+  "risk": {
+   "allergie": 4,
+   "asthme": 2.5,
+   "fam_allergie": 2.0,
+   "fam_asthme": 1.5
+  }
+ },
+ "laryngite": {
+  "s": {
+   "voixrauque": 0.98,
+   "toux": 0.75,
+   "touxaboie": 0.15,
+   "gorge": 0.55,
+   "fievre": 0.3,
+   "fievre39": 0.05,
+   "nez": 0.5,
+   "avaler": 0.1,
+   "debut": 0.3,
+   "progress": 0.5,
+   "fatigue": 0.3,
+   "courba": 0.1,
+   "souffle": 0.08,
+   "siffle": 0.05,
+   "ganglions": 0.08,
+   "duree10": 0.2,
+   "contact": 0.45,
+   "fumeur": 0.3,
+   "reflux": 0.15,
+   "plaquesgorge": 0.02,
+   "detresse": 0.01,
+   "touxsemaines": 0.1,
+   "alcool": 0.1,
+   "nuit": 0.15,
+   "tete": 0.2,
+   "oreille": 0.08,
+   "eternue": 0.25
+  },
+  "a": "Repose ta voix : parle peu, ne chuchote pas, bois tiède et évite la fumée. Ça passe en quelques jours.",
+  "m": "Vois un médecin si la voix reste rauque plus de 2 à 3 semaines, surtout si tu fumes. Appelle le 15 si tu as du mal à respirer ou si un enfant a un bruit strident en respirant.",
+  "src": "HAS ; NICE CKS (Laryngitis) ; Ameli ; Société française d'ORL",
+  "age": [
+   [
+    0,
+    2,
+    0.8
+   ],
+   [
+    2,
+    8,
+    1.3
+   ],
+   [
+    8,
+    15,
+    0.8
+   ],
+   [
+    15,
+    120,
+    1.0
+   ]
+  ],
+  "saison": {
+   "hiver": 1.5,
+   "printemps": 1.0,
+   "ete": 0.6,
+   "automne": 1.0
+  },
+  "risk": {
+   "fumeur": 1.5,
+   "alcool": 1.2
+  },
+  "note": "Voix rauque virale bénigne ; croup de l'enfant (touxaboie) non exclu."
+ },
+ "oteext": {
+  "s": {
+   "oreille": 0.97,
+   "otorrhee": 0.45,
+   "surdite": 0.35,
+   "acouphene": 0.15,
+   "fievre": 0.08,
+   "fievre39": 0.01,
+   "nez": 0.08,
+   "toux": 0.05,
+   "gorge": 0.05,
+   "ganglions": 0.15,
+   "tete": 0.15,
+   "debut": 0.3,
+   "progress": 0.6,
+   "nuit": 0.35,
+   "contact": 0.03,
+   "recidive": 0.3,
+   "duree10": 0.1,
+   "collectivite": 0.1,
+   "courba": 0.03,
+   "fatigue": 0.1,
+   "visage": 0.03,
+   "gonflejoue": 0.04,
+   "dentmal": 0.06
+  },
+  "a": "Garde l'oreille au sec (pas d'eau, pas de coton-tige) et ne mets rien dedans sans avis médical.",
+  "m": "Vois un médecin dans les 2 jours : la douleur au toucher du pavillon et l'écoulement demandent souvent des gouttes. Consulte vite si tu es diabétique ou si la douleur est très forte.",
+  "src": "HAS ; NICE CKS (Otitis externa) ; Ameli ; Vidal",
+  "age": [
+   [
+    0,
+    2,
+    0.2
+   ],
+   [
+    2,
+    15,
+    1.2
+   ],
+   [
+    15,
+    65,
+    1.0
+   ],
+   [
+    65,
+    120,
+    1.0
+   ]
+  ],
+  "saison": {
+   "hiver": 0.6,
+   "printemps": 1.0,
+   "ete": 2.5,
+   "automne": 0.9
+  },
+  "risk": {
+   "diabete": 2.0,
+   "immunodep": 1.5
+  },
+  "note": "Baignade fréquente en été."
+ },
+ "bouchon": {
+  "s": {
+   "surdite": 0.45,
+   "oreille": 0.3,
+   "acouphene": 0.3,
+   "otorrhee": 0.02,
+   "fievre": 0.02,
+   "nez": 0.08,
+   "toux": 0.05,
+   "gorge": 0.03,
+   "vertige": 0.1,
+   "tete": 0.08,
+   "debut": 0.25,
+   "progress": 0.5,
+   "duree10": 0.4,
+   "recidive": 0.45,
+   "ganglions": 0.02,
+   "equilibre": 0.04,
+   "fatigue": 0.05,
+   "contact": 0.02,
+   "frissons": 0.01
+  },
+  "a": "Ne te gratte pas l'oreille avec un coton-tige ou un objet : ça pousse le bouchon. Évite les bouchons d'oreille répétés.",
+  "m": "Vois un médecin ou un pharmacien : on peut ramollir et enlever le bouchon. Consulte si tu as mal, un écoulement ou si tu entends moins bien d'un coup sans bouchon.",
+  "src": "HAS ; NICE CKS (Earwax) ; Ameli ; Société française d'ORL",
+  "age": [
+   [
+    0,
+    2,
+    0.2
+   ],
+   [
+    2,
+    10,
+    0.6
+   ],
+   [
+    10,
+    50,
+    1.0
+   ],
+   [
+    50,
+    120,
+    2.0
+   ]
+  ],
+  "risk": {
+   "allergie": 1.0
+  },
+  "note": "Surdité brutale: toujours éliminer une surdité brusque par avis médical."
+ },
+ "epistaxis": {
+  "s": {
+   "epistaxis": 0.98,
+   "nez": 0.4,
+   "hta140": 0.2,
+   "hta180": 0.05,
+   "anticoag": 0.2,
+   "choc": 0.12,
+   "tete": 0.12,
+   "fievre": 0.05,
+   "eternue": 0.15,
+   "debut": 0.8,
+   "recidive": 0.5,
+   "malaise": 0.03,
+   "pale": 0.05,
+   "alcool": 0.1,
+   "tachy": 0.05,
+   "saigne": 0.08,
+   "medocnew": 0.1,
+   "toux": 0.05,
+   "touxsang": 0.02,
+   "nezpurulent": 0.05,
+   "hypertens": 0.25,
+   "effort": 0.1,
+   "chaleurext": 0.1,
+   "vertigedebout": 0.05,
+   "hypotens": 0.02
+  },
+  "a": "Assieds-toi, penche la tête en avant et pince tes narines 10 minutes sans lâcher. Ne penche pas la tête en arrière.",
+  "m": "Si ça saigne encore après 20 minutes, si tu prends un anticoagulant ou si tu te sens faible, va aux urgences. Vois un médecin si ça revient souvent.",
+  "src": "HAS ; NICE CKS (Nosebleed) ; Ameli ; Société française d'ORL",
+  "age": [
+   [
+    0,
+    2,
+    0.3
+   ],
+   [
+    2,
+    10,
+    1.5
+   ],
+   [
+    10,
+    50,
+    0.6
+   ],
+   [
+    50,
+    120,
+    1.5
+   ]
+  ],
+  "saison": {
+   "hiver": 1.5,
+   "printemps": 0.9,
+   "ete": 0.9,
+   "automne": 1.0
+  },
+  "risk": {
+   "anticoag": 3,
+   "hta": 1.8,
+   "alcool": 1.3,
+   "allergie": 1.2
+  }
+ },
+ "abcesdent": {
+  "s": {
+   "dentmal": 0.98,
+   "gonflejoue": 0.65,
+   "fievre": 0.45,
+   "fievre39": 0.1,
+   "ganglions": 0.4,
+   "visage": 0.25,
+   "gorge": 0.15,
+   "avaler": 0.15,
+   "oreille": 0.25,
+   "tete": 0.4,
+   "nuit": 0.7,
+   "debut": 0.15,
+   "progress": 0.65,
+   "duree10": 0.3,
+   "appetit": 0.4,
+   "fatigue": 0.4,
+   "frissons": 0.2,
+   "aphtes": 0.05,
+   "recidive": 0.15,
+   "immuno": 0.05,
+   "plaquesgorge": 0.01,
+   "nausee": 0.1,
+   "detresse": 0.02
+  },
+  "a": "Rince-toi doucement la bouche à l'eau tiède, évite le chaud, le froid et le sucre. Ne pose pas de chaud sur la joue.",
+  "m": "Va voir un dentiste dans la journée : l'abcès doit être drainé et soigné. Va aux urgences si la joue gonfle vite, si tu as du mal à avaler, à ouvrir la bouche ou à respirer.",
+  "src": "HAS ; ANSM (antibiothérapie bucco-dentaire) ; NICE CKS (Dental abscess) ; Ameli",
+  "age": [
+   [
+    0,
+    3,
+    0.1
+   ],
+   [
+    3,
+    15,
+    0.6
+   ],
+   [
+    15,
+    65,
+    1.2
+   ],
+   [
+    65,
+    120,
+    0.9
+   ]
+  ],
+  "risk": {
+   "diabete": 1.8,
+   "immunodep": 1.8,
+   "fumeur": 1.3
+  },
+  "note": "Estimation : un abcès sans gonflement visible reste possible."
+ },
+ "dentaire": {
+  "s": {
+   "dentmal": 0.98,
+   "gonflejoue": 0.12,
+   "fievre": 0.05,
+   "fievre39": 0.01,
+   "ganglions": 0.05,
+   "visage": 0.15,
+   "oreille": 0.2,
+   "tete": 0.35,
+   "nuit": 0.55,
+   "progress": 0.6,
+   "duree10": 0.35,
+   "aphtes": 0.08,
+   "fatigue": 0.15,
+   "appetit": 0.15,
+   "recidive": 0.3,
+   "debut": 0.15,
+   "gorge": 0.05,
+   "nez": 0.05,
+   "contact": 0.03,
+   "frissons": 0.02,
+   "voyage": 0.01
+  },
+  "a": "Brosse-toi doucement les dents, évite le sucre, le très chaud et le très froid. Un antalgique usuel peut aider selon l'avis du pharmacien.",
+  "m": "Prends rendez-vous chez le dentiste sous quelques jours. Va plus vite chez lui si la joue gonfle ou si tu as de la fièvre.",
+  "src": "HAS ; Ameli ; UFSBD ; NICE CKS (Toothache)",
+  "age": [
+   [
+    0,
+    3,
+    0.1
+   ],
+   [
+    3,
+    12,
+    1.2
+   ],
+   [
+    12,
+    65,
+    1.1
+   ],
+   [
+    65,
+    120,
+    0.9
+   ]
+  ],
+  "risk": {
+   "fumeur": 1.3,
+   "diabete": 1.3
+  }
+ }
+}

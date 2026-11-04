@@ -1,0 +1,1071 @@
+{
+ "infarctus": {
+  "s": {
+   "douleurthor": 0.9,
+   "douleurecras": 0.75,
+   "douleurbras": 0.6,
+   "douleureffort": 0.15,
+   "douleurpique": 0.04,
+   "douleurpos": 0.03,
+   "douleurdechire": 0.07,
+   "souffle": 0.5,
+   "soufflerepos": 0.4,
+   "nausee": 0.5,
+   "vomis": 0.2,
+   "sueursfroides": 0.55,
+   "malaise": 0.3,
+   "perteconn": 0.1,
+   "tachy": 0.25,
+   "brady": 0.08,
+   "debut": 0.6,
+   "fatigue": 0.35,
+   "fievre": 0.05,
+   "toux": 0.07,
+   "atcdcoeur": 0.3,
+   "hypertens": 0.4,
+   "fumeur": 0.5,
+   "diabeteconnu": 0.2,
+   "effort": 0.25,
+   "stress": 0.25,
+   "anxiete": 0.2,
+   "palpit": 0.2,
+   "poitrine": 0.08,
+   "aggeffort": 0.3,
+   "reflux": 0.12,
+   "oedemejambes": 0.07,
+   "jambeunique": 0.01,
+   "touxsang": 0.01,
+   "spo2bas": 0.12,
+   "hypotens": 0.1,
+   "nuit": 0.2
+  },
+  "a": "Arrête tout effort, assieds-toi ou allonge-toi à moitié, desserre tes vêtements et ne mange ni ne bois rien. Reste avec quelqu'un si possible et ne conduis pas.",
+  "m": "Appelle le 15 (ou le 112) tout de suite, sans attendre que ça passe. Ne va pas aux urgences par tes propres moyens.",
+  "src": "HAS ; Société française de cardiologie ; Ameli ; ESC (recommandations syndromes coronaires aigus) ; Fédération française de cardiologie",
+  "age": [
+   [
+    0,
+    30,
+    0.02
+   ],
+   [
+    30,
+    40,
+    0.3
+   ],
+   [
+    40,
+    55,
+    1.5
+   ],
+   [
+    55,
+    75,
+    3
+   ],
+   [
+    75,
+    120,
+    3.5
+   ]
+  ],
+  "sexe": {
+   "F": 0.6,
+   "M": 1.2
+  },
+  "saison": {
+   "hiver": 1.3,
+   "printemps": 0.9,
+   "ete": 0.9,
+   "automne": 1
+  },
+  "risk": {
+   "fumeur": 2,
+   "gros_fumeur": 1.5,
+   "hta": 2,
+   "diabete": 2,
+   "cholesterol": 1.8,
+   "cardiopathie": 4,
+   "fam_coeur": 2,
+   "obesite": 1.4,
+   "sedentaire": 1.3
+  },
+  "note": "Estimations cliniques. Formes atypiques (femme, diabétique, âgé) volontairement prévues."
+ },
+ "angor": {
+  "s": {
+   "douleurthor": 0.9,
+   "douleurecras": 0.6,
+   "douleurbras": 0.4,
+   "douleureffort": 0.85,
+   "douleurpique": 0.04,
+   "douleurpos": 0.02,
+   "douleurdechire": 0.03,
+   "souffle": 0.35,
+   "soufflerepos": 0.15,
+   "aggeffort": 0.8,
+   "nausee": 0.12,
+   "sueursfroides": 0.15,
+   "malaise": 0.06,
+   "tachy": 0.1,
+   "debut": 0.25,
+   "progress": 0.4,
+   "fatigue": 0.2,
+   "fievre": 0.03,
+   "toux": 0.06,
+   "atcdcoeur": 0.3,
+   "hypertens": 0.4,
+   "fumeur": 0.45,
+   "diabeteconnu": 0.2,
+   "effort": 0.6,
+   "stress": 0.25,
+   "apresrepas": 0.2,
+   "poitrine": 0.05,
+   "recidive": 0.6,
+   "nuit": 0.1,
+   "palpit": 0.1,
+   "hypotens": 0.03,
+   "oedemejambes": 0.05,
+   "duree10": 0.35
+  },
+  "a": "Arrête-toi et repose-toi tout de suite, assis. Ne reprends pas l'effort tant que la douleur n'est pas passée.",
+  "m": "Parle-en vite à un médecin ou va aux urgences. Si la douleur dure plus de quelques minutes au repos, appelle le 15 (ou le 112).",
+  "src": "HAS ; Société française de cardiologie ; Ameli ; NICE CKS (angine stable) ; ESC",
+  "age": [
+   [
+    0,
+    35,
+    0.02
+   ],
+   [
+    35,
+    50,
+    0.6
+   ],
+   [
+    50,
+    70,
+    2
+   ],
+   [
+    70,
+    120,
+    2.5
+   ]
+  ],
+  "sexe": {
+   "F": 0.6,
+   "M": 1.2
+  },
+  "risk": {
+   "fumeur": 2,
+   "gros_fumeur": 1.5,
+   "hta": 2,
+   "diabete": 2,
+   "cholesterol": 1.8,
+   "cardiopathie": 4,
+   "fam_coeur": 2,
+   "obesite": 1.3,
+   "sedentaire": 1.2
+  },
+  "note": "Distingué de l'infarctus par douleur à l'effort qui cède au repos."
+ },
+ "dissection": {
+  "s": {
+   "douleurthor": 0.85,
+   "douleurdechire": 0.7,
+   "douleurecras": 0.2,
+   "douleurbras": 0.3,
+   "douleureffort": 0.05,
+   "douleurpique": 0.05,
+   "douleurpos": 0.02,
+   "debut": 0.9,
+   "sueursfroides": 0.4,
+   "malaise": 0.3,
+   "perteconn": 0.25,
+   "souffle": 0.3,
+   "soufflerepos": 0.3,
+   "nausee": 0.3,
+   "faiblessecote": 0.1,
+   "parole": 0.05,
+   "douleurdos": 0.5,
+   "hypertens": 0.65,
+   "hta180": 0.4,
+   "hypotens": 0.1,
+   "tachy": 0.3,
+   "fievre": 0.05,
+   "fumeur": 0.4,
+   "atcdcoeur": 0.15,
+   "ventre": 0.2,
+   "jambeunique": 0.01,
+   "fatigue": 0.2,
+   "anxiete": 0.15,
+   "toux": 0.05,
+   "cyanose": 0.05,
+   "confus": 0.1
+  },
+  "a": "Reste allongé ou à moitié assis, immobile, sans manger ni boire. Ne fais aucun effort.",
+  "m": "Appelle le 15 (ou le 112) tout de suite : c'est une urgence vitale. Ne conduis pas.",
+  "src": "HAS ; ESC (recommandations maladies de l'aorte) ; Société française de cardiologie ; Orphanet (Marfan) ; Merck Manual",
+  "age": [
+   [
+    0,
+    30,
+    0.05
+   ],
+   [
+    30,
+    50,
+    0.5
+   ],
+   [
+    50,
+    80,
+    2.5
+   ],
+   [
+    80,
+    120,
+    1.5
+   ]
+  ],
+  "sexe": {
+   "F": 0.5,
+   "M": 1.3
+  },
+  "risk": {
+   "hta": 3,
+   "fumeur": 1.5,
+   "cardiopathie": 1.5,
+   "cholesterol": 1.3
+  },
+  "note": "Maladie rare ; douleur brutale maximale d'emblée, souvent dans le dos."
+ },
+ "hta": {
+  "s": {
+   "hta140": 0.85,
+   "hta180": 0.04,
+   "hypertens": 0.7,
+   "tete": 0.15,
+   "epistaxis": 0.06,
+   "acouphene": 0.1,
+   "vertige": 0.08,
+   "palpit": 0.08,
+   "fatigue": 0.15,
+   "surpoids": 0.5,
+   "fievre": 0.03,
+   "debut": 0.08,
+   "progress": 0.5,
+   "douleurthor": 0.04,
+   "souffle": 0.1,
+   "oedemejambes": 0.06,
+   "ronfle": 0.3,
+   "apnees": 0.1,
+   "sedentaire": 0.4,
+   "alcool": 0.15,
+   "diabeteconnu": 0.12,
+   "fumeur": 0.3,
+   "stress": 0.2,
+   "hypotens": 0.01,
+   "malaise": 0.03,
+   "vertigedebout": 0.05,
+   "toux": 0.08,
+   "nausee": 0.04,
+   "visionbaisse": 0.01,
+   "duree10": 0.4,
+   "insomnie": 0.1
+  },
+  "a": "Mange moins salé, bouge un peu chaque jour et évite l'alcool en excès. Mesure ta tension au calme, assis, plusieurs jours de suite.",
+  "m": "Prends rendez-vous avec ton médecin pour confirmer et suivre ça. Si tu as très mal à la tête, un trouble de la vue ou une douleur dans la poitrine, va aux urgences.",
+  "src": "HAS (prise en charge de l'HTA) ; Ameli ; Fédération française de cardiologie ; ESC/ESH ; NICE CKS hypertension",
+  "age": [
+   [
+    0,
+    18,
+    0.05
+   ],
+   [
+    18,
+    35,
+    0.3
+   ],
+   [
+    35,
+    50,
+    1
+   ],
+   [
+    50,
+    70,
+    2.5
+   ],
+   [
+    70,
+    120,
+    3
+   ]
+  ],
+  "risk": {
+   "hta": 6,
+   "fam_hta": 1.8,
+   "obesite": 2,
+   "surpoids": 1.4,
+   "diabete": 1.8,
+   "alcool": 1.5,
+   "sedentaire": 1.4,
+   "cholesterol": 1.5,
+   "cardiopathie": 1.5
+  }
+ },
+ "htasevere": {
+  "s": {
+   "hta180": 0.9,
+   "hta140": 0.95,
+   "hypertens": 0.8,
+   "tete": 0.6,
+   "epistaxis": 0.2,
+   "vertige": 0.3,
+   "visionbaisse": 0.1,
+   "mouches": 0.12,
+   "nausee": 0.25,
+   "vomis": 0.2,
+   "douleurthor": 0.15,
+   "souffle": 0.2,
+   "soufflerepos": 0.1,
+   "palpit": 0.2,
+   "anxiete": 0.3,
+   "confus": 0.07,
+   "acouphene": 0.15,
+   "debut": 0.35,
+   "fievre": 0.03,
+   "fatigue": 0.2,
+   "malaise": 0.08,
+   "faiblessecote": 0.03,
+   "convulsion": 0.01,
+   "hypotens": 0.005,
+   "oedemejambes": 0.07,
+   "stress": 0.3,
+   "medocnew": 0.1,
+   "grossesse": 0.05,
+   "tachy": 0.15,
+   "brady": 0.03,
+   "fumeur": 0.3
+  },
+  "a": "Assieds-toi au calme, respire doucement et ne fais aucun effort. Ne prends pas de médicament de ta propre initiative et ne conduis pas.",
+  "m": "Va aux urgences rapidement (ou appelle le 15) surtout si tu as mal à la tête, mal à la poitrine, du mal à voir, à parler ou à bouger un côté. Appelle le 15 (ou le 112) tout de suite si ces signes sont forts.",
+  "src": "HAS ; Société française d'hypertension artérielle ; ESC/ESH ; Ameli ; NICE CKS",
+  "age": [
+   [
+    0,
+    18,
+    0.02
+   ],
+   [
+    18,
+    35,
+    0.3
+   ],
+   [
+    35,
+    55,
+    1
+   ],
+   [
+    55,
+    120,
+    2
+   ]
+  ],
+  "risk": {
+   "hta": 8,
+   "fam_hta": 1.4,
+   "diabete": 1.4,
+   "obesite": 1.4,
+   "cardiopathie": 1.5,
+   "grossesse": 1.5
+  },
+  "note": "Regroupe poussée tensionnelle et urgence hypertensive."
+ },
+ "fibrillation": {
+  "s": {
+   "palpit": 0.85,
+   "tachy": 0.55,
+   "brady": 0.05,
+   "souffle": 0.45,
+   "souffleeffort": 0.4,
+   "soufflerepos": 0.15,
+   "fatigue": 0.5,
+   "malaise": 0.2,
+   "perteconn": 0.08,
+   "vertigedebout": 0.15,
+   "douleurthor": 0.2,
+   "douleurecras": 0.15,
+   "hypertens": 0.55,
+   "atcdcoeur": 0.35,
+   "oedemejambes": 0.15,
+   "anxiete": 0.2,
+   "alcool": 0.2,
+   "fievre": 0.03,
+   "debut": 0.4,
+   "recidive": 0.45,
+   "faiblessecote": 0.03,
+   "parole": 0.02,
+   "visagetombe": 0.02,
+   "hta140": 0.35,
+   "hypotens": 0.06,
+   "sueursfroides": 0.06,
+   "nausee": 0.08,
+   "aggeffort": 0.3,
+   "effort": 0.1,
+   "stress": 0.2,
+   "chaleurmal": 0.1,
+   "toux": 0.06,
+   "sedentaire": 0.1
+  },
+  "a": "Assieds-toi au calme et note si ça bat vite ou irrégulièrement. Évite café, alcool et excitants en attendant.",
+  "m": "Consulte ton médecin dans les jours qui viennent, ou aujourd'hui si tu es essoufflé ou fatigué. Appelle le 15 (ou le 112) si tu as une douleur à la poitrine, un malaise, un visage de travers ou une faiblesse d'un côté.",
+  "src": "HAS (fibrillation atriale) ; ESC ; Ameli ; Fédération française de cardiologie ; NICE CKS",
+  "age": [
+   [
+    0,
+    40,
+    0.03
+   ],
+   [
+    40,
+    60,
+    0.5
+   ],
+   [
+    60,
+    75,
+    2.5
+   ],
+   [
+    75,
+    120,
+    5
+   ]
+  ],
+  "sexe": {
+   "F": 0.8,
+   "M": 1.2
+  },
+  "risk": {
+   "hta": 2.5,
+   "cardiopathie": 4,
+   "alcool": 1.8,
+   "obesite": 1.6,
+   "diabete": 1.4,
+   "thyroide": 2.5,
+   "fam_coeur": 1.2
+  }
+ },
+ "palpitbenin": {
+  "s": {
+   "palpit": 0.95,
+   "tachy": 0.15,
+   "brady": 0.03,
+   "anxiete": 0.5,
+   "stress": 0.6,
+   "panique": 0.15,
+   "sommeilcourt": 0.35,
+   "insomnie": 0.2,
+   "fatigue": 0.2,
+   "souffle": 0.1,
+   "douleurthor": 0.08,
+   "douleurpique": 0.2,
+   "douleurecras": 0.02,
+   "douleurbras": 0.01,
+   "malaise": 0.05,
+   "perteconn": 0.03,
+   "sueursfroides": 0.03,
+   "fievre": 0.03,
+   "atcdcoeur": 0.04,
+   "hypertens": 0.1,
+   "hta140": 0.1,
+   "debut": 0.35,
+   "recidive": 0.5,
+   "alcool": 0.15,
+   "effort": 0.15,
+   "aggeffort": 0.05,
+   "oedemejambes": 0.02,
+   "vertigedebout": 0.05,
+   "nausee": 0.05,
+   "pale": 0.05,
+   "chaleurmal": 0.05,
+   "humeur": 0.1,
+   "epuisement": 0.2,
+   "concentr": 0.15,
+   "duree10": 0.3
+  },
+  "a": "Respire lentement, assis. Évite café, tabac, alcool, boissons énergisantes et le manque de sommeil.",
+  "m": "Parle-en à ton médecin si ça revient souvent. Va vite aux urgences si ça s'accompagne d'une douleur dans la poitrine, d'un malaise ou d'un gros essoufflement.",
+  "src": "HAS ; Ameli ; Fédération française de cardiologie ; NICE CKS (palpitations) ; Vidal",
+  "age": [
+   [
+    0,
+    10,
+    0.1
+   ],
+   [
+    10,
+    45,
+    2
+   ],
+   [
+    45,
+    65,
+    1
+   ],
+   [
+    65,
+    120,
+    0.6
+   ]
+  ],
+  "sexe": {
+   "F": 1.3,
+   "M": 0.8
+  },
+  "risk": {
+   "depression_atcd": 1.6,
+   "alcool": 1.3,
+   "fumeur": 1.3,
+   "thyroide": 1.5,
+   "cardiopathie": 0.7
+  },
+  "note": "Diagnostic d'exclusion ; nécessite avis médical si répété."
+ },
+ "insuffcard": {
+  "s": {
+   "souffle": 0.9,
+   "souffleeffort": 0.8,
+   "soufflerepos": 0.3,
+   "orthopnee": 0.55,
+   "oedemejambes": 0.65,
+   "fatigue": 0.65,
+   "toux": 0.35,
+   "touxnuit": 0.4,
+   "nuit": 0.35,
+   "palpit": 0.3,
+   "tachy": 0.25,
+   "prisepoids": 0.35,
+   "pipinuit": 0.4,
+   "appetit": 0.25,
+   "nausee": 0.15,
+   "ventregonfle": 0.2,
+   "atcdcoeur": 0.6,
+   "hypertens": 0.55,
+   "fumeur": 0.4,
+   "diabeteconnu": 0.25,
+   "fievre": 0.05,
+   "progress": 0.65,
+   "debut": 0.1,
+   "douleurthor": 0.12,
+   "malaise": 0.12,
+   "confus": 0.08,
+   "spo2bas": 0.3,
+   "frhaute": 0.2,
+   "cyanose": 0.08,
+   "siffle": 0.15,
+   "jambeunique": 0.03,
+   "touxgrasse": 0.12,
+   "amaigri": 0.1,
+   "duree10": 0.7,
+   "aggeffort": 0.6,
+   "vertigedebout": 0.15,
+   "hypotens": 0.08
+  },
+  "a": "Repose-toi, surélève tes jambes et dors à moitié assis si tu es essoufflé. Pèse-toi chaque matin et note ton poids.",
+  "m": "Vois ton médecin rapidement, dans les 24 à 48 heures. Va aux urgences ou appelle le 15 si tu manques d'air au repos ou si ton poids monte vite.",
+  "src": "HAS (insuffisance cardiaque) ; ESC ; Ameli ; Fédération française de cardiologie ; NICE CKS",
+  "age": [
+   [
+    0,
+    40,
+    0.03
+   ],
+   [
+    40,
+    60,
+    0.5
+   ],
+   [
+    60,
+    75,
+    3
+   ],
+   [
+    75,
+    120,
+    6
+   ]
+  ],
+  "risk": {
+   "cardiopathie": 6,
+   "hta": 2,
+   "diabete": 1.8,
+   "fumeur": 1.5,
+   "obesite": 1.4,
+   "alcool": 1.4,
+   "cholesterol": 1.3
+  }
+ },
+ "phlebite": {
+  "s": {
+   "jambeunique": 0.85,
+   "oedemejambes": 0.1,
+   "claudication": 0.05,
+   "fievre": 0.2,
+   "immobil": 0.5,
+   "souffle": 0.12,
+   "soufflebrutal": 0.05,
+   "poitrine": 0.08,
+   "touxsang": 0.02,
+   "douleurthor": 0.06,
+   "tachy": 0.15,
+   "peauchaude": 0.15,
+   "debut": 0.2,
+   "progress": 0.6,
+   "torsion": 0.05,
+   "choc": 0.08,
+   "effort": 0.05,
+   "pilule": 0.25,
+   "enceinte": 0.08,
+   "grossesse": 0.05,
+   "amaigri": 0.04,
+   "fatigue": 0.12,
+   "anticoag": 0.03,
+   "surpoids": 0.4,
+   "duree10": 0.15,
+   "eruption": 0.1,
+   "sedentaire": 0.3,
+   "malaise": 0.03,
+   "hypotens": 0.01,
+   "fumeur": 0.3,
+   "voyage": 0.15
+  },
+  "a": "Ne masse pas la jambe et ne la frotte pas. Repose-la, surélevée, et évite de marcher longtemps.",
+  "m": "Va aux urgences ou chez ton médecin aujourd'hui pour un examen de la jambe. Appelle le 15 (ou le 112) si tu as soudain du mal à respirer, une douleur dans la poitrine ou si tu craches du sang.",
+  "src": "HAS (maladie thromboembolique veineuse) ; Ameli ; Société française de médecine vasculaire ; NICE CKS ; Vidal",
+  "age": [
+   [
+    0,
+    18,
+    0.05
+   ],
+   [
+    18,
+    40,
+    0.6
+   ],
+   [
+    40,
+    60,
+    1
+   ],
+   [
+    60,
+    120,
+    2.5
+   ]
+  ],
+  "sexe": {
+   "F": 1.1,
+   "M": 1
+  },
+  "risk": {
+   "tvp_atcd": 8,
+   "obesite": 1.8,
+   "grossesse": 3,
+   "sedentaire": 1.4,
+   "immunodep": 1.3,
+   "fumeur": 1.2,
+   "cardiopathie": 1.5
+  }
+ },
+ "malvagal": {
+  "s": {
+   "malaise": 0.95,
+   "perteconn": 0.5,
+   "vertigedebout": 0.35,
+   "sueursfroides": 0.5,
+   "nausee": 0.45,
+   "pale": 0.6,
+   "chaleurext": 0.2,
+   "jeun": 0.15,
+   "stress": 0.3,
+   "anxiete": 0.15,
+   "brady": 0.3,
+   "tachy": 0.05,
+   "debut": 0.7,
+   "douleurthor": 0.03,
+   "palpit": 0.08,
+   "souffle": 0.06,
+   "fievre": 0.03,
+   "atcdcoeur": 0.04,
+   "convulsion": 0.03,
+   "confus": 0.04,
+   "faiblessecote": 0.01,
+   "parole": 0.01,
+   "effort": 0.05,
+   "aggeffort": 0.03,
+   "hypotens": 0.35,
+   "recidive": 0.45,
+   "fatigue": 0.2,
+   "vertige": 0.15,
+   "douleurdechire": 0.01,
+   "douleurecras": 0.01,
+   "vomis": 0.1,
+   "tete": 0.2,
+   "alcool": 0.05,
+   "hta140": 0.03
+  },
+  "a": "Allonge-toi tout de suite, jambes surélevées, dans un endroit aéré. Reste couché quelques minutes, puis relève-toi doucement.",
+  "m": "Pas d'urgence si ça passe vite et que tu vas bien après. Consulte si c'est la première fois, si ça revient, ou si tu as eu mal à la poitrine ou le cœur qui bat de travers.",
+  "src": "HAS ; Ameli ; ESC (syncope) ; NICE CKS (syncope) ; Fédération française de cardiologie",
+  "age": [
+   [
+    0,
+    5,
+    0.2
+   ],
+   [
+    5,
+    15,
+    1.5
+   ],
+   [
+    15,
+    35,
+    2
+   ],
+   [
+    35,
+    60,
+    0.8
+   ],
+   [
+    60,
+    120,
+    0.6
+   ]
+  ],
+  "sexe": {
+   "F": 1.3,
+   "M": 0.8
+  },
+  "saison": {
+   "hiver": 0.8,
+   "printemps": 1,
+   "ete": 1.5,
+   "automne": 0.9
+  },
+  "risk": {
+   "cardiopathie": 0.6
+  }
+ },
+ "hypotortho": {
+  "s": {
+   "vertigedebout": 0.95,
+   "malaise": 0.4,
+   "perteconn": 0.1,
+   "hypotens": 0.35,
+   "fatigue": 0.3,
+   "vertige": 0.12,
+   "vertigepos": 0.03,
+   "tete": 0.15,
+   "nausee": 0.12,
+   "sueursfroides": 0.12,
+   "deshydrat": 0.15,
+   "medocnew": 0.3,
+   "diabeteconnu": 0.15,
+   "hypertens": 0.2,
+   "atcdcoeur": 0.1,
+   "palpit": 0.12,
+   "tachy": 0.15,
+   "douleurthor": 0.02,
+   "fievre": 0.05,
+   "diarrhee": 0.1,
+   "jeun": 0.08,
+   "chaleurext": 0.1,
+   "alcool": 0.08,
+   "recidive": 0.5,
+   "pale": 0.12,
+   "debut": 0.4,
+   "souffle": 0.05,
+   "mouches": 0.12,
+   "acouphene": 0.1,
+   "maigre": 0.2,
+   "appetit": 0.12,
+   "convulsion": 0.01
+  },
+  "a": "Lève-toi en deux temps : assieds-toi un moment avant de te mettre debout. Bois assez d'eau et évite les bains très chauds.",
+  "m": "Parle-en à ton médecin, surtout si tu prends de nouveaux médicaments ou si tu es tombé. Consulte vite en cas de perte de connaissance ou de douleur dans la poitrine.",
+  "src": "HAS ; Ameli ; ESC (syncope) ; NICE CKS (hypotension orthostatique) ; Vidal",
+  "age": [
+   [
+    0,
+    15,
+    0.2
+   ],
+   [
+    15,
+    40,
+    0.6
+   ],
+   [
+    40,
+    65,
+    1
+   ],
+   [
+    65,
+    120,
+    3
+   ]
+  ],
+  "risk": {
+   "diabete": 1.8,
+   "hta": 1.4,
+   "cardiopathie": 1.3
+  }
+ },
+ "pericardite": {
+  "s": {
+   "douleurthor": 0.95,
+   "douleurpos": 0.7,
+   "douleurpique": 0.35,
+   "douleurecras": 0.15,
+   "douleurbras": 0.15,
+   "douleurdechire": 0.04,
+   "douleureffort": 0.04,
+   "poitrine": 0.6,
+   "fievre": 0.45,
+   "fievre39": 0.15,
+   "courba": 0.3,
+   "fatigue": 0.4,
+   "toux": 0.3,
+   "nez": 0.25,
+   "gorge": 0.15,
+   "contact": 0.3,
+   "souffle": 0.35,
+   "soufflerepos": 0.15,
+   "palpit": 0.2,
+   "tachy": 0.25,
+   "debut": 0.5,
+   "sueursfroides": 0.1,
+   "nausee": 0.1,
+   "atcdcoeur": 0.07,
+   "recidive": 0.15,
+   "hta140": 0.1,
+   "orthopnee": 0.2,
+   "frissons": 0.15,
+   "malaise": 0.05,
+   "hypotens": 0.04,
+   "spo2bas": 0.05,
+   "touxsang": 0.01,
+   "jambeunique": 0.01,
+   "oedemejambes": 0.08
+  },
+  "a": "Repose-toi, assis penché légèrement en avant, ce qui soulage souvent. Évite les efforts.",
+  "m": "Va aux urgences aujourd'hui pour vérifier le cœur. Appelle le 15 (ou le 112) si tu manques d'air, as un malaise ou une douleur écrasante.",
+  "src": "HAS ; ESC (maladies du péricarde) ; Ameli ; NICE CKS ; Société française de cardiologie",
+  "age": [
+   [
+    0,
+    15,
+    0.2
+   ],
+   [
+    15,
+    50,
+    2
+   ],
+   [
+    50,
+    70,
+    0.8
+   ],
+   [
+    70,
+    120,
+    0.5
+   ]
+  ],
+  "sexe": {
+   "F": 0.7,
+   "M": 1.3
+  },
+  "saison": {
+   "hiver": 1.3,
+   "printemps": 1,
+   "ete": 0.7,
+   "automne": 1
+  },
+  "risk": {
+   "immunodep": 1.3,
+   "fumeur": 0.9
+  }
+ },
+ "arterite": {
+  "s": {
+   "claudication": 0.9,
+   "douleurarticul": 0.05,
+   "crampes": 0.4,
+   "aggeffort": 0.5,
+   "effort": 0.3,
+   "nuit": 0.3,
+   "fumeur": 0.8,
+   "diabeteconnu": 0.3,
+   "hypertens": 0.55,
+   "atcdcoeur": 0.3,
+   "douleurthor": 0.12,
+   "douleurecras": 0.05,
+   "douleureffort": 0.1,
+   "fourmill": 0.2,
+   "jambeunique": 0.02,
+   "oedemejambes": 0.1,
+   "fievre": 0.02,
+   "debut": 0.05,
+   "progress": 0.8,
+   "duree10": 0.7,
+   "fatigue": 0.15,
+   "ongles": 0.06,
+   "peauchaude": 0.01,
+   "plaquessec": 0.1,
+   "dosjambe": 0.1,
+   "dosbas": 0.12,
+   "torsion": 0.02,
+   "choc": 0.03,
+   "sedentaire": 0.3,
+   "surpoids": 0.35,
+   "alcool": 0.15,
+   "recidive": 0.3,
+   "souffle": 0.1,
+   "malaise": 0.02,
+   "tachy": 0.05
+  },
+  "a": "Marche régulièrement, jusqu'à la gêne, puis repose-toi et recommence : c'est utile. Arrête le tabac, protège tes pieds et inspecte-les chaque jour.",
+  "m": "Prends rendez-vous avec ton médecin dans les jours qui viennent. Va aux urgences si la jambe devient froide, pâle, très douloureuse ou si une plaie ne guérit pas.",
+  "src": "HAS (artériopathie des membres inférieurs) ; Ameli ; Société française de médecine vasculaire ; ESC ; NICE CKS",
+  "age": [
+   [
+    0,
+    40,
+    0.03
+   ],
+   [
+    40,
+    55,
+    0.5
+   ],
+   [
+    55,
+    70,
+    2.5
+   ],
+   [
+    70,
+    120,
+    4
+   ]
+  ],
+  "sexe": {
+   "F": 0.5,
+   "M": 1.4
+  },
+  "risk": {
+   "fumeur": 3,
+   "gros_fumeur": 2,
+   "diabete": 3,
+   "hta": 1.8,
+   "cholesterol": 2,
+   "cardiopathie": 2,
+   "sedentaire": 1.2,
+   "fam_coeur": 1.5
+  }
+ },
+ "varices": {
+  "s": {
+   "oedemejambes": 0.45,
+   "jambeunique": 0.03,
+   "claudication": 0.04,
+   "crampes": 0.45,
+   "nuit": 0.3,
+   "fourmill": 0.2,
+   "jambesagit": 0.3,
+   "sedentaire": 0.35,
+   "surpoids": 0.4,
+   "grossesse": 0.1,
+   "enceinte": 0.05,
+   "pilule": 0.2,
+   "fievre": 0.02,
+   "debut": 0.05,
+   "progress": 0.85,
+   "duree10": 0.8,
+   "recidive": 0.4,
+   "eruption": 0.1,
+   "demangeaisons": 0.15,
+   "peauchaude": 0.03,
+   "fatigue": 0.15,
+   "chaleurext": 0.12,
+   "douleurthor": 0.01,
+   "souffle": 0.03,
+   "palpit": 0.03,
+   "aggeffort": 0.15,
+   "immobil": 0.1,
+   "douleurarticul": 0.05,
+   "plaquessec": 0.12,
+   "tique": 0.01,
+   "hta140": 0.1,
+   "atcdcoeur": 0.05,
+   "effort": 0.05,
+   "piqure": 0.03,
+   "choc": 0.04
+  },
+  "a": "Surélève tes jambes le soir et marche tous les jours. Évite la chaleur forte, les stations debout longues et les vêtements qui serrent.",
+  "m": "Parle-en à ton médecin si ça gêne ou si la peau change. Va le voir vite si une jambe devient rouge, chaude, très douloureuse ou si une veine saigne.",
+  "src": "HAS ; Ameli ; Société française de médecine vasculaire ; NICE CKS (varices) ; Vidal",
+  "age": [
+   [
+    0,
+    20,
+    0.05
+   ],
+   [
+    20,
+    40,
+    0.8
+   ],
+   [
+    40,
+    60,
+    2
+   ],
+   [
+    60,
+    120,
+    2.5
+   ]
+  ],
+  "sexe": {
+   "F": 1.6,
+   "M": 0.6
+  },
+  "saison": {
+   "hiver": 0.8,
+   "printemps": 1,
+   "ete": 1.3,
+   "automne": 1
+  },
+  "risk": {
+   "obesite": 1.8,
+   "surpoids": 1.3,
+   "grossesse": 2,
+   "sedentaire": 1.3,
+   "tvp_atcd": 1.8
+  }
+ }
+}

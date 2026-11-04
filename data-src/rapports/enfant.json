@@ -1,0 +1,487 @@
+[
+ {
+  "id": "roseole",
+  "nom": "Roséole",
+  "cas": 4,
+  "top1": 3,
+  "top3": 4,
+  "prisPar": {
+   "convfebrile": 1
+  },
+  "echecs": [
+   {
+    "age": 1,
+    "sexe": "M",
+    "mois": 6,
+    "fact": [],
+    "oui": [
+     "fievre",
+     "fievre39",
+     "eruption",
+     "convulsion"
+    ],
+    "classementObtenu": [
+     "convfebrile 82%",
+     "roseole 6%",
+     "meningite 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "convulsion (P dans ton profil: 0.07)"
+    ],
+    "signesAttendusMaisAbsents": [
+     "debut (P=0.8)",
+     "boutons (P=0.6)",
+     "bebeeruption (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "convulsion"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "megalery",
+  "nom": "Mégalérythème épidémique (5e maladie)",
+  "cas": 4,
+  "top1": 3,
+  "top3": 3,
+  "prisPar": {
+   "rubeole": 1
+  },
+  "echecs": [
+   {
+    "age": 30,
+    "sexe": "F",
+    "mois": 4,
+    "fact": [],
+    "oui": [
+     "joues",
+     "eruption",
+     "douleurarticul",
+     "contact"
+    ],
+    "classementObtenu": [
+     "rubeole 5%",
+     "fracture 4%",
+     "allergiemedoc 4%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "douleurarticul (P dans ton profil: 0.10)"
+    ],
+    "signesAttendusMaisAbsents": [
+     "boutons (P=0.6)",
+     "collectivite (P=0.6)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "douleurarticul"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "piedmainbouche",
+  "nom": "Syndrome pieds-mains-bouche",
+  "cas": 4,
+  "top1": 3,
+  "top3": 3,
+  "prisPar": {
+   "covid": 1
+  },
+  "echecs": [
+   {
+    "age": 1,
+    "sexe": "F",
+    "mois": 6,
+    "fact": [],
+    "oui": [
+     "bouchemainpied",
+     "appetit",
+     "fievre",
+     "collectivite"
+    ],
+    "classementObtenu": [
+     "covid 9%",
+     "otite 9%",
+     "rhume 6%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "aphtes (P=0.8)",
+     "vesicules (P=0.7)",
+     "eruption (P=0.6)",
+     "refusbib (P=0.6)",
+     "contact (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "coliquenourr",
+  "nom": "Coliques du nourrisson",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "refluxnourr",
+  "nom": "Reflux du nourrisson",
+  "cas": 4,
+  "top1": 2,
+  "top3": 4,
+  "prisPar": {
+   "coliquenourr": 1,
+   "allergielait": 1
+  },
+  "echecs": [
+   {
+    "age": 0.1,
+    "sexe": "M",
+    "mois": 6,
+    "fact": [],
+    "oui": [
+     "regurg",
+     "pleurs",
+     "pleursoir",
+     "nuit"
+    ],
+    "classementObtenu": [
+     "coliquenourr 75%",
+     "refluxnourr 24%",
+     "allergielait 1%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "nuit (P dans ton profil: 0.05, absent => bruit de fond)"
+    ],
+    "signesAttendusMaisAbsents": [
+     "apresrepas (P=0.7)",
+     "progress (P=0.6)",
+     "duree10 (P=0.65)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "pleurs",
+     "pleursoir"
+    ]
+   },
+   {
+    "age": 0.3,
+    "sexe": "F",
+    "mois": 1,
+    "fact": [],
+    "oui": [
+     "regurg",
+     "apresaliment",
+     "nuit",
+     "pleurs"
+    ],
+    "classementObtenu": [
+     "allergielait 92%",
+     "refluxnourr 4%",
+     "coliquenourr 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "apresaliment (P dans ton profil: 0.02, absent => bruit de fond)",
+     "nuit (P dans ton profil: 0.05, absent => bruit de fond)"
+    ],
+    "signesAttendusMaisAbsents": [
+     "apresrepas (P=0.7)",
+     "progress (P=0.6)",
+     "duree10 (P=0.65)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "apresaliment"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bronchiolite",
+  "nom": "Bronchiolite",
+  "cas": 4,
+  "top1": 3,
+  "top3": 4,
+  "prisPar": {
+   "rhume": 1
+  },
+  "echecs": [
+   {
+    "age": 1,
+    "sexe": "F",
+    "mois": 2,
+    "fact": [],
+    "oui": [
+     "nez",
+     "toux",
+     "siffle",
+     "contact",
+     "collectivite"
+    ],
+    "classementObtenu": [
+     "rhume 53%",
+     "bronchite 26%",
+     "bronchiolite 11%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "souffle (P=0.6)",
+     "refusbib (P=0.6)",
+     "appetit (P=0.65)",
+     "progress (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "croup",
+  "nom": "Laryngite aiguë de l'enfant (croup)",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "invagination",
+  "nom": "Invagination intestinale",
+  "cas": 4,
+  "top1": 2,
+  "top3": 3,
+  "prisPar": {
+   "gastro": 2
+  },
+  "echecs": [
+   {
+    "age": 1,
+    "sexe": "M",
+    "mois": 9,
+    "fact": [],
+    "oui": [
+     "ventre",
+     "ventrecrampes",
+     "vomis",
+     "nausee",
+     "sellesang",
+     "pale"
+    ],
+    "classementObtenu": [
+     "gastro 72%",
+     "intoxalim 14%",
+     "invagination 2%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "pleurs (P=0.9)",
+     "refusbib (P=0.75)",
+     "appetit (P=0.7)",
+     "debut (P=0.8)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 1.5,
+    "sexe": "M",
+    "mois": 11,
+    "fact": [],
+    "oui": [
+     "ventre",
+     "ventrecrampes",
+     "nausee",
+     "vomis",
+     "pale"
+    ],
+    "classementObtenu": [
+     "gastro 81%",
+     "intoxalim 8%",
+     "deshydratation 2%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "pleurs (P=0.9)",
+     "refusbib (P=0.75)",
+     "appetit (P=0.7)",
+     "debut (P=0.8)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "fievrenourr",
+  "nom": "Fièvre du nourrisson de moins de 3 mois",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "dentition",
+  "nom": "Poussée dentaire",
+  "cas": 4,
+  "top1": 3,
+  "top3": 3,
+  "prisPar": {
+   "refluxnourr": 1
+  },
+  "echecs": [
+   {
+    "age": 0.4,
+    "sexe": "M",
+    "mois": 2,
+    "fact": [],
+    "oui": [
+     "dentsbebe",
+     "nuit",
+     "pleurs",
+     "regurg"
+    ],
+    "classementObtenu": [
+     "refluxnourr 82%",
+     "coliquenourr 9%",
+     "allergielait 5%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "nuit (P dans ton profil: 0.05, absent => bruit de fond)",
+     "regurg (P dans ton profil: 0.03, absent => bruit de fond)"
+    ],
+    "signesAttendusMaisAbsents": [
+     "progress (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "regurg"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "erythemefess",
+  "nom": "Érythème fessier",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "allergielait",
+  "nom": "Allergie au lait de vache",
+  "cas": 4,
+  "top1": 2,
+  "top3": 3,
+  "prisPar": {
+   "refluxnourr": 1,
+   "candidose": 1
+  },
+  "echecs": [
+   {
+    "age": 0.2,
+    "sexe": "M",
+    "mois": 10,
+    "fact": [],
+    "oui": [
+     "bebeeruption",
+     "sellesang",
+     "pleurs",
+     "regurg"
+    ],
+    "classementObtenu": [
+     "refluxnourr 81%",
+     "coliquenourr 15%",
+     "allergielait 2%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "intolait (P=0.6)",
+     "apresaliment (P=0.6)",
+     "duree10 (P=0.6)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 0.5,
+    "sexe": "F",
+    "mois": 6,
+    "fact": [],
+    "oui": [
+     "diarrhee",
+     "bebeeruption",
+     "refusbib",
+     "apresaliment"
+    ],
+    "classementObtenu": [
+     "candidose 4%",
+     "cystite 2%",
+     "reflux 2%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "intolait (P=0.6)",
+     "duree10 (P=0.6)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "enuresie",
+  "nom": "Pipi au lit",
+  "cas": 4,
+  "top1": 2,
+  "top3": 3,
+  "prisPar": {
+   "cystite": 1,
+   "contracture": 1
+  },
+  "echecs": [
+   {
+    "age": 6,
+    "sexe": "F",
+    "mois": 3,
+    "fact": [],
+    "oui": [
+     "incont",
+     "recidive",
+     "collectivite",
+     "sommeiltrop"
+    ],
+    "classementObtenu": [
+     "cystite 8%",
+     "herpeslab 5%",
+     "enuresie 4%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "sommeiltrop (P dans ton profil: 0.05)"
+    ],
+    "signesAttendusMaisAbsents": [
+     "duree10 (P=0.95)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 10,
+    "sexe": "M",
+    "mois": 6,
+    "fact": [],
+    "oui": [
+     "incont",
+     "recidive",
+     "stress",
+     "collectivite"
+    ],
+    "classementObtenu": [
+     "contracture 6%",
+     "eczema 5%",
+     "constipation 5%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "duree10 (P=0.95)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ }
+]

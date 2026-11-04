@@ -1,0 +1,172 @@
+[
+ {
+  "id": "anxiete",
+  "n": "Anxiété",
+  "fam": "psy-sommeil"
+ },
+ {
+  "id": "panique",
+  "n": "Crise de panique",
+  "fam": "psy-sommeil"
+ },
+ {
+  "id": "depression",
+  "n": "Dépression",
+  "fam": "psy-sommeil"
+ },
+ {
+  "id": "burnout",
+  "n": "Burn-out (épuisement)",
+  "fam": "psy-sommeil"
+ },
+ {
+  "id": "insomnie",
+  "n": "Insomnie",
+  "fam": "psy-sommeil"
+ },
+ {
+  "id": "apnee",
+  "n": "Apnée du sommeil",
+  "fam": "psy-sommeil"
+ },
+ {
+  "id": "tdah",
+  "n": "Trouble de l'attention (TDAH)",
+  "fam": "psy-sommeil"
+ },
+ {
+  "id": "detresse",
+  "n": "Détresse psychologique sévère",
+  "fam": "psy-sommeil"
+ },
+ {
+  "id": "jambesimp",
+  "n": "Jambes sans repos",
+  "fam": "psy-sommeil"
+ },
+ {
+  "id": "alcoolabus",
+  "n": "Consommation d'alcool excessive",
+  "fam": "psy-sommeil"
+ },
+ {
+  "id": "co",
+  "n": "Intoxication au monoxyde de carbone",
+  "fam": "toxique-urgence"
+ },
+ {
+  "id": "anaphylaxie",
+  "n": "Allergie sévère (anaphylaxie)",
+  "fam": "toxique-urgence"
+ },
+ {
+  "id": "angioedeme",
+  "n": "Gonflement brutal du visage ou de la gorge",
+  "fam": "toxique-urgence"
+ },
+ {
+  "id": "coupchaleur",
+  "n": "Coup de chaleur",
+  "fam": "toxique-urgence"
+ },
+ {
+  "id": "intoxalim",
+  "n": "Intoxication alimentaire",
+  "fam": "toxique-urgence"
+ },
+ {
+  "id": "brulure",
+  "n": "Brûlure",
+  "fam": "toxique-urgence"
+ },
+ {
+  "id": "coupsoleil",
+  "n": "Coup de soleil",
+  "fam": "toxique-urgence"
+ },
+ {
+  "id": "hypothermie",
+  "n": "Hypothermie",
+  "fam": "toxique-urgence"
+ },
+ {
+  "id": "intoxmedoc",
+  "n": "Prise excessive de médicaments",
+  "fam": "toxique-urgence"
+ },
+ {
+  "id": "intoxalcool",
+  "n": "Ivresse sévère",
+  "fam": "toxique-urgence"
+ },
+ {
+  "id": "champignons",
+  "n": "Intoxication aux champignons",
+  "fam": "toxique-urgence"
+ },
+ {
+  "id": "roseole",
+  "n": "Roséole",
+  "fam": "enfant"
+ },
+ {
+  "id": "megalery",
+  "n": "Mégalérythème épidémique (5e maladie)",
+  "fam": "enfant"
+ },
+ {
+  "id": "piedmainbouche",
+  "n": "Syndrome pieds-mains-bouche",
+  "fam": "enfant"
+ },
+ {
+  "id": "coliquenourr",
+  "n": "Coliques du nourrisson",
+  "fam": "enfant"
+ },
+ {
+  "id": "refluxnourr",
+  "n": "Reflux du nourrisson",
+  "fam": "enfant"
+ },
+ {
+  "id": "bronchiolite",
+  "n": "Bronchiolite",
+  "fam": "enfant"
+ },
+ {
+  "id": "croup",
+  "n": "Laryngite aiguë de l'enfant (croup)",
+  "fam": "enfant"
+ },
+ {
+  "id": "invagination",
+  "n": "Invagination intestinale",
+  "fam": "enfant"
+ },
+ {
+  "id": "fievrenourr",
+  "n": "Fièvre du nourrisson de moins de 3 mois",
+  "fam": "enfant"
+ },
+ {
+  "id": "dentition",
+  "n": "Poussée dentaire",
+  "fam": "enfant"
+ },
+ {
+  "id": "erythemefess",
+  "n": "Érythème fessier",
+  "fam": "enfant"
+ },
+ {
+  "id": "allergielait",
+  "n": "Allergie au lait de vache",
+  "fam": "enfant"
+ },
+ {
+  "id": "enuresie",
+  "n": "Pipi au lit",
+  "fam": "enfant"
+ }
+]

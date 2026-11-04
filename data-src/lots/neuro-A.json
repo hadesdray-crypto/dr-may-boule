@@ -1,0 +1,112 @@
+[
+ {
+  "id": "migraine",
+  "n": "Migraine",
+  "c": "8A80",
+  "fam": "neuro",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.04,
+  "traumato": false
+ },
+ {
+  "id": "tension",
+  "n": "Mal de tête de tension",
+  "c": "8A81",
+  "fam": "neuro",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.05,
+  "traumato": false
+ },
+ {
+  "id": "meningite",
+  "n": "Méningite",
+  "c": "",
+  "fam": "neuro",
+  "urg": "15",
+  "grave": true,
+  "p": 0.001,
+  "traumato": false
+ },
+ {
+  "id": "avc",
+  "n": "AVC (accident vasculaire cérébral)",
+  "c": "",
+  "fam": "neuro",
+  "urg": "15",
+  "grave": true,
+  "p": 0.003,
+  "traumato": false
+ },
+ {
+  "id": "ait",
+  "n": "AIT (mini-AVC)",
+  "c": "",
+  "fam": "neuro",
+  "urg": "15",
+  "grave": true,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "hemorragiemen",
+  "n": "Hémorragie cérébrale ou méningée",
+  "c": "",
+  "fam": "neuro",
+  "urg": "15",
+  "grave": true,
+  "p": 0.0008,
+  "traumato": false
+ },
+ {
+  "id": "migraineaura",
+  "n": "Migraine avec aura",
+  "c": "",
+  "fam": "neuro",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "grappe",
+  "n": "Céphalée en grappe",
+  "c": "",
+  "fam": "neuro",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.003,
+  "traumato": false
+ },
+ {
+  "id": "vppb",
+  "n": "Vertige positionnel",
+  "c": "",
+  "fam": "neuro",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.015,
+  "traumato": false
+ },
+ {
+  "id": "nevritevest",
+  "n": "Névrite vestibulaire",
+  "c": "",
+  "fam": "neuro",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.005,
+  "traumato": false
+ },
+ {
+  "id": "meniere",
+  "n": "Maladie de Ménière",
+  "c": "",
+  "fam": "neuro",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.002,
+  "traumato": false
+ }
+]

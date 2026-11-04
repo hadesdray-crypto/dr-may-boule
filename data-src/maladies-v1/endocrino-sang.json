@@ -1,0 +1,777 @@
+{
+ "diabete1": {
+  "s": {
+   "soif": 0.9,
+   "pipifreq": 0.55,
+   "pipinuit": 0.6,
+   "amaigri": 0.75,
+   "fatigue": 0.85,
+   "nausee": 0.5,
+   "vomis": 0.35,
+   "ventre": 0.4,
+   "appetit": 0.3,
+   "deshydrat": 0.5,
+   "confus": 0.2,
+   "somnolent": 0.2,
+   "frhaute": 0.35,
+   "tachy": 0.3,
+   "debut": 0.2,
+   "progress": 0.7,
+   "duree10": 0.5,
+   "fievre": 0.1,
+   "toux": 0.05,
+   "nez": 0.05,
+   "gorge": 0.04,
+   "diarrhee": 0.06,
+   "surpoids": 0.1,
+   "maigre": 0.2,
+   "diabeteconnu": 0.35,
+   "yeuxgratte": 0.05,
+   "visionbaisse": 0.05,
+   "hypotens": 0.2,
+   "malaise": 0.15,
+   "fumeur": 0.1,
+   "demangintime": 0.15,
+   "recidive": 0.05,
+   "tete": 0.2,
+   "pipi": 0.1,
+   "hypogly": 0.1
+  },
+  "a": "Bois de l'eau en petites gorgées et repose-toi. Ne fais pas d'effort et ne reste pas seul si tu te sens mal.",
+  "m": "Si tu as très soif, tu fais beaucoup pipi et tu maigris, va aux urgences ou appelle le 15 si tu vomis, respires vite ou es confus.",
+  "src": "HAS ; Ameli ; Société francophone du diabète ; NICE CKS ; Vidal",
+  "age": [
+   [
+    0,
+    2,
+    0.3
+   ],
+   [
+    2,
+    15,
+    3.0
+   ],
+   [
+    15,
+    40,
+    1.5
+   ],
+   [
+    40,
+    60,
+    0.4
+   ],
+   [
+    60,
+    120,
+    0.2
+   ]
+  ],
+  "saison": {
+   "hiver": 1.3,
+   "printemps": 1,
+   "ete": 0.8,
+   "automne": 1
+  },
+  "risk": {
+   "fam_diabete": 1.5,
+   "diabete": 6,
+   "obesite": 0.7
+  },
+  "note": "Estimations cliniques ; diabeteconnu peut inclure un type 1 connu en décompensation."
+ },
+ "diabete2": {
+  "s": {
+   "soif": 0.4,
+   "pipifreq": 0.35,
+   "pipinuit": 0.4,
+   "fatigue": 0.6,
+   "surpoids": 0.75,
+   "amaigri": 0.15,
+   "prisepoids": 0.25,
+   "sedentaire": 0.55,
+   "yeuxlarmes": 0.05,
+   "visionbaisse": 0.1,
+   "fourmill": 0.3,
+   "demangintime": 0.25,
+   "mycoseplis": 0.2,
+   "claudication": 0.1,
+   "hta140": 0.45,
+   "hypertens": 0.5,
+   "diabeteconnu": 0.7,
+   "progress": 0.7,
+   "duree10": 0.6,
+   "fievre": 0.05,
+   "debut": 0.05,
+   "vomis": 0.03,
+   "deshydrat": 0.1,
+   "confus": 0.02,
+   "nausee": 0.05,
+   "toux": 0.06,
+   "gorge": 0.04,
+   "contact": 0.15,
+   "maigre": 0.02,
+   "atcdcoeur": 0.15,
+   "abcescut": 0.08,
+   "pipi": 0.1,
+   "ongles": 0.1,
+   "frhaute": 0.03,
+   "ventre": 0.08,
+   "hypogly": 0.08
+  },
+  "a": "Marche un peu chaque jour, mange moins de sucre et de produits gras. Ça aide beaucoup, mais ça ne remplace pas l'avis du médecin.",
+  "m": "Prends rendez-vous avec ton médecin pour une prise de sang (glycémie). Va plus vite si tu as très soif, tu maigris ou tu vois moins bien.",
+  "src": "HAS ; Ameli ; Société francophone du diabète ; NICE CKS ; Santé publique France",
+  "age": [
+   [
+    0,
+    15,
+    0.02
+   ],
+   [
+    15,
+    30,
+    0.2
+   ],
+   [
+    30,
+    45,
+    0.8
+   ],
+   [
+    45,
+    70,
+    2.0
+   ],
+   [
+    70,
+    120,
+    1.8
+   ]
+  ],
+  "sexe": {
+   "F": 0.9,
+   "M": 1.1
+  },
+  "risk": {
+   "obesite": 3.0,
+   "surpoids": 1.6,
+   "fam_diabete": 2.5,
+   "hta": 1.8,
+   "cholesterol": 1.6,
+   "sedentaire": 1.5,
+   "diabete": 8,
+   "cardiopathie": 1.5
+  },
+  "note": "Dépistage souvent fortuit : beaucoup de patients sont sans symptôme."
+ },
+ "hypoglycemie": {
+  "s": {
+   "hypogly": 0.9,
+   "sueursfroides": 0.55,
+   "tremblement": 0.45,
+   "malaise": 0.45,
+   "fatigue": 0.6,
+   "confus": 0.3,
+   "concentr": 0.4,
+   "palpit": 0.4,
+   "tachy": 0.3,
+   "tete": 0.4,
+   "nausee": 0.3,
+   "vertigedebout": 0.2,
+   "jeun": 0.45,
+   "diabeteconnu": 0.55,
+   "effort": 0.3,
+   "debut": 0.6,
+   "apresrepas": 0.2,
+   "perteconn": 0.1,
+   "convulsion": 0.05,
+   "somnolent": 0.15,
+   "anxiete": 0.35,
+   "alcool": 0.15,
+   "fievre": 0.03,
+   "toux": 0.03,
+   "soif": 0.1,
+   "pipifreq": 0.05,
+   "amaigri": 0.08,
+   "vuedouble": 0.08,
+   "fourmill": 0.12,
+   "appetit": 0.05,
+   "douleurthor": 0.04,
+   "ventre": 0.12
+  },
+  "a": "Assieds-toi tout de suite et mange ou bois quelque chose de sucré (jus, sucre). Si tu ne te sens pas mieux au bout de quinze minutes, demande de l'aide.",
+  "m": "Si tu es confus, si tu n'arrives pas à avaler ou si tu perds connaissance, appelle le 15. Sinon parles-en à ton médecin si ça revient.",
+  "src": "HAS ; Ameli ; Société francophone du diabète ; NICE CKS",
+  "age": [
+   [
+    0,
+    5,
+    0.3
+   ],
+   [
+    5,
+    40,
+    0.8
+   ],
+   [
+    40,
+    120,
+    1.3
+   ]
+  ],
+  "risk": {
+   "diabete": 10,
+   "alcool": 1.8,
+   "fam_diabete": 1.2
+  },
+  "note": "Surtout chez les diabétiques traités ; hors diabète c'est plus rare."
+ },
+ "hypothyroidie": {
+  "s": {
+   "fatigue": 0.85,
+   "frilosite": 0.8,
+   "prisepoids": 0.6,
+   "constip": 0.5,
+   "cheveux": 0.4,
+   "plaquessec": 0.35,
+   "goitre": 0.2,
+   "sommeiltrop": 0.35,
+   "humeur": 0.35,
+   "memoire": 0.3,
+   "concentr": 0.3,
+   "crampes": 0.25,
+   "douleurdiffuse": 0.2,
+   "brady": 0.2,
+   "voixrauque": 0.15,
+   "oedemejambes": 0.15,
+   "progress": 0.85,
+   "duree10": 0.8,
+   "fievre": 0.03,
+   "debut": 0.03,
+   "amaigri": 0.03,
+   "chaleurmal": 0.03,
+   "tachy": 0.03,
+   "palpit": 0.05,
+   "tremblement": 0.04,
+   "diarrhee": 0.03,
+   "surpoids": 0.45,
+   "maigre": 0.03,
+   "appetit": 0.08,
+   "cycleirr": 0.2,
+   "fourmillmain": 0.15,
+   "hta140": 0.2,
+   "insomnie": 0.08,
+   "contact": 0.1,
+   "toux": 0.05,
+   "hypotherm": 0.02
+  },
+  "a": "Couvre-toi bien et garde un rythme de vie régulier. Ne prends pas de compléments pour la thyroïde sans avis médical.",
+  "m": "Prends rendez-vous avec ton médecin pour une prise de sang (thyroïde). Fais-le vite si tu es très ralenti, très froid ou confus.",
+  "src": "HAS ; Ameli ; NICE CKS ; Société française d'endocrinologie ; Vidal",
+  "age": [
+   [
+    0,
+    15,
+    0.1
+   ],
+   [
+    15,
+    35,
+    0.6
+   ],
+   [
+    35,
+    60,
+    1.5
+   ],
+   [
+    60,
+    120,
+    2.0
+   ]
+  ],
+  "sexe": {
+   "F": 1.0,
+   "M": 0.2
+  },
+  "risk": {
+   "thyroide": 6,
+   "fam_thyroide": 2.5,
+   "depression_atcd": 1.2,
+   "obesite": 1.3
+  },
+  "note": "cyclerr retiré, voir cycleirr."
+ },
+ "hyperthyroidie": {
+  "s": {
+   "amaigri": 0.7,
+   "chaleurmal": 0.75,
+   "palpit": 0.65,
+   "tachy": 0.5,
+   "tremblement": 0.5,
+   "anxiete": 0.6,
+   "insomnie": 0.5,
+   "fatigue": 0.65,
+   "diarrhee": 0.3,
+   "goitre": 0.4,
+   "sueursnuit": 0.3,
+   "concentr": 0.4,
+   "cheveux": 0.25,
+   "yeuxlarmes": 0.15,
+   "crampes": 0.15,
+   "appetit": 0.1,
+   "cycleirr": 0.25,
+   "progress": 0.85,
+   "duree10": 0.8,
+   "fievre": 0.06,
+   "debut": 0.05,
+   "frilosite": 0.03,
+   "prisepoids": 0.1,
+   "constip": 0.04,
+   "brady": 0.02,
+   "surpoids": 0.1,
+   "maigre": 0.2,
+   "sommeiltrop": 0.06,
+   "toux": 0.05,
+   "nez": 0.05,
+   "contact": 0.08,
+   "humeur": 0.2,
+   "panique": 0.12,
+   "demangeaisons": 0.12,
+   "souffleeffort": 0.2,
+   "vuedouble": 0.05,
+   "douleurthor": 0.05,
+   "souffle": 0.3
+  },
+  "a": "Évite le café et les boissons énergisantes et essaie de te reposer. Ne prends pas de produits « pour la thyroïde » sans avis médical.",
+  "m": "Prends rendez-vous avec ton médecin pour une prise de sang (thyroïde). Va plus vite si ton cœur bat très vite ou si tu as une douleur à la poitrine.",
+  "src": "HAS ; Ameli ; NICE CKS ; Société française d'endocrinologie ; Vidal",
+  "age": [
+   [
+    0,
+    15,
+    0.1
+   ],
+   [
+    15,
+    30,
+    0.9
+   ],
+   [
+    30,
+    60,
+    1.5
+   ],
+   [
+    60,
+    120,
+    1.1
+   ]
+  ],
+  "sexe": {
+   "F": 1.0,
+   "M": 0.2
+  },
+  "risk": {
+   "thyroide": 6,
+   "fam_thyroide": 2.5,
+   "fumeur": 1.2
+  },
+  "note": "Chez la personne âgée le tableau est souvent atypique (fatigue, rythme irrégulier)."
+ },
+ "deshydratation": {
+  "s": {
+   "deshydrat": 0.9,
+   "soif": 0.75,
+   "fatigue": 0.7,
+   "tete": 0.5,
+   "vertigedebout": 0.5,
+   "malaise": 0.3,
+   "hypotens": 0.25,
+   "tachy": 0.35,
+   "diarrhee": 0.5,
+   "nausee": 0.55,
+   "vomis": 0.4,
+   "fievre": 0.35,
+   "chaleurext": 0.3,
+   "crampes": 0.25,
+   "confus": 0.15,
+   "somnolent": 0.12,
+   "couches": 0.05,
+   "pipi": 0.05,
+   "pipifreq": 0.03,
+   "appetit": 0.4,
+   "debut": 0.3,
+   "progress": 0.55,
+   "contact": 0.35,
+   "alimsuspect": 0.15,
+   "ventre": 0.35,
+   "ventrecrampes": 0.25,
+   "toux": 0.1,
+   "nez": 0.08,
+   "amaigri": 0.1,
+   "perteconn": 0.04,
+   "palpit": 0.15,
+   "hta140": 0.05,
+   "frhaute": 0.1,
+   "duree10": 0.1,
+   "sueursfroides": 0.1
+  },
+  "a": "Bois souvent de petites gorgées d'eau ou de solution de réhydratation, et repose-toi au frais. Mange léger.",
+  "m": "Consulte vite si tu n'arrives plus à boire, si tu es très fatigué ou confus, ou si le bébé ou une personne âgée a très peu de pipi. Dans ce cas, appelle le 15 si la personne est difficile à réveiller.",
+  "src": "HAS ; Ameli ; Santé publique France (canicule) ; NICE CKS ; OMS",
+  "age": [
+   [
+    0,
+    3,
+    2.5
+   ],
+   [
+    3,
+    15,
+    1.0
+   ],
+   [
+    15,
+    65,
+    0.7
+   ],
+   [
+    65,
+    120,
+    2.0
+   ]
+  ],
+  "saison": {
+   "hiver": 0.9,
+   "printemps": 0.9,
+   "ete": 1.8,
+   "automne": 0.9
+  },
+  "risk": {
+   "diabete": 1.5,
+   "alcool": 1.2
+  },
+  "note": "Souvent secondaire (gastro, chaleur) ; le a/m gère l'urgence."
+ },
+ "obesite": {
+  "s": {
+   "surpoids": 0.97,
+   "prisepoids": 0.4,
+   "sedentaire": 0.65,
+   "souffleeffort": 0.4,
+   "fatigue": 0.45,
+   "ronfle": 0.5,
+   "apnees": 0.15,
+   "douleurarticul": 0.35,
+   "articmeca": 0.3,
+   "dosbas": 0.3,
+   "douleurdos": 0.35,
+   "reflux": 0.25,
+   "hta140": 0.4,
+   "hypertens": 0.4,
+   "diabeteconnu": 0.2,
+   "sommeiltrop": 0.15,
+   "mycoseplis": 0.15,
+   "oedemejambes": 0.15,
+   "progress": 0.8,
+   "duree10": 0.6,
+   "maigre": 0.01,
+   "amaigri": 0.03,
+   "fievre": 0.07,
+   "debut": 0.05,
+   "humeur": 0.12,
+   "sommeilcourt": 0.3,
+   "soif": 0.1,
+   "toux": 0.1,
+   "contact": 0.2,
+   "plaquessec": 0.08,
+   "souffle": 0.5
+  },
+  "a": "Marche un peu chaque jour et change les habitudes petit à petit : moins de boissons sucrées et de grignotage. Pas de régime miracle.",
+  "m": "Prends rendez-vous avec ton médecin pour faire le point et être accompagné. Consulte vite si tu es essoufflé au repos ou si tu as une douleur à la poitrine.",
+  "src": "HAS ; Ameli ; Santé publique France ; OMS ; Inserm (Obépi)",
+  "age": [
+   [
+    0,
+    5,
+    0.1
+   ],
+   [
+    5,
+    15,
+    0.5
+   ],
+   [
+    15,
+    30,
+    0.8
+   ],
+   [
+    30,
+    65,
+    1.5
+   ],
+   [
+    65,
+    120,
+    1.1
+   ]
+  ],
+  "risk": {
+   "fam_diabete": 1.4,
+   "sedentaire": 2.0,
+   "diabete": 2.0,
+   "obesite": 8,
+   "surpoids": 2.0
+  },
+  "note": "Maladie chronique ; p reflète la prévalence ~17 %, diluée dans une consultation."
+ },
+ "anemiefer": {
+  "s": {
+   "fatigue": 0.9,
+   "pale": 0.65,
+   "souffleeffort": 0.4,
+   "palpit": 0.35,
+   "tachy": 0.2,
+   "tete": 0.4,
+   "vertigedebout": 0.4,
+   "cheveux": 0.35,
+   "ongles": 0.25,
+   "jambesagit": 0.2,
+   "reglesabond": 0.4,
+   "sellesang": 0.1,
+   "sellenoires": 0.04,
+   "concentr": 0.35,
+   "frilosite": 0.3,
+   "aphtes": 0.12,
+   "crampes": 0.1,
+   "progress": 0.85,
+   "duree10": 0.8,
+   "fievre": 0.03,
+   "debut": 0.04,
+   "amaigri": 0.08,
+   "appetit": 0.12,
+   "grossesse": 0.12,
+   "enceinte": 0.08,
+   "malaise": 0.12,
+   "douleurthor": 0.07,
+   "aggeffort": 0.35,
+   "fourmill": 0.1,
+   "saigne": 0.1,
+   "toux": 0.04,
+   "nez": 0.05,
+   "contact": 0.08,
+   "soif": 0.05,
+   "surpoids": 0.2,
+   "jaunisse": 0.02,
+   "humeur": 0.12,
+   "insomnie": 0.1,
+   "acouphene": 0.08,
+   "ganglions": 0.02,
+   "souffle": 0.5
+  },
+  "a": "Mange des aliments riches en fer (viande rouge, lentilles, poisson) avec un fruit riche en vitamine C. Ne prends pas de fer sans avis, il faut d'abord chercher la cause.",
+  "m": "Prends rendez-vous avec ton médecin pour une prise de sang. Consulte vite si tu es essoufflé au repos, si tu as des selles noires ou du sang dans les selles.",
+  "src": "HAS ; Ameli ; NICE CKS ; Vidal ; OMS",
+  "age": [
+   [
+    0,
+    1,
+    0.5
+   ],
+   [
+    1,
+    3,
+    1.5
+   ],
+   [
+    3,
+    12,
+    0.5
+   ],
+   [
+    12,
+    50,
+    1.8
+   ],
+   [
+    50,
+    70,
+    0.8
+   ],
+   [
+    70,
+    120,
+    1.0
+   ]
+  ],
+  "sexe": {
+   "F": 3.0,
+   "M": 0.5
+  },
+  "risk": {
+   "grossesse": 2.0
+  },
+  "note": "Chez l'homme ou après 50 ans, chercher un saignement digestif : sellenoires et sellesang à surveiller."
+ },
+ "anemie": {
+  "s": {
+   "fatigue": 0.9,
+   "pale": 0.8,
+   "souffleeffort": 0.55,
+   "soufflerepos": 0.2,
+   "palpit": 0.4,
+   "tachy": 0.35,
+   "tete": 0.35,
+   "vertigedebout": 0.4,
+   "malaise": 0.25,
+   "douleurthor": 0.1,
+   "jaunisse": 0.12,
+   "sellenoires": 0.1,
+   "sellesang": 0.12,
+   "saigne": 0.2,
+   "purpura": 0.05,
+   "reglesabond": 0.25,
+   "amaigri": 0.2,
+   "fievre": 0.1,
+   "ganglionsaut": 0.08,
+   "ganglions": 0.04,
+   "progress": 0.75,
+   "duree10": 0.7,
+   "debut": 0.1,
+   "aggeffort": 0.45,
+   "concentr": 0.3,
+   "frilosite": 0.25,
+   "cheveux": 0.15,
+   "acouphene": 0.1,
+   "oedemejambes": 0.1,
+   "orthopnee": 0.05,
+   "toux": 0.05,
+   "nez": 0.04,
+   "contact": 0.06,
+   "immuno": 0.1,
+   "anticoag": 0.15,
+   "appetit": 0.2,
+   "cyanose": 0.02,
+   "confus": 0.06,
+   "hta180": 0.01,
+   "souffle": 0.65
+  },
+  "a": "Repose-toi et évite les gros efforts en attendant le rendez-vous. Ne prends pas de fer ou de vitamines sans avis.",
+  "m": "Consulte ton médecin rapidement pour une prise de sang, la cause doit être cherchée. Appelle le 15 si tu as une douleur à la poitrine, un malaise ou du mal à respirer au repos.",
+  "src": "HAS ; Ameli ; NICE CKS ; Vidal ; Société française d'hématologie",
+  "age": [
+   [
+    0,
+    2,
+    0.8
+   ],
+   [
+    2,
+    15,
+    0.4
+   ],
+   [
+    15,
+    50,
+    1.0
+   ],
+   [
+    50,
+    70,
+    1.2
+   ],
+   [
+    70,
+    120,
+    2.0
+   ]
+  ],
+  "sexe": {
+   "F": 1.8,
+   "M": 0.8
+  },
+  "risk": {
+   "anticoag": 1.8,
+   "immunodep": 1.5,
+   "grossesse": 1.5
+  },
+  "note": "Anémie non précisée (hors carence martiale seule) : causes variées, profil volontairement large."
+ },
+ "carenceb12": {
+  "s": {
+   "fatigue": 0.85,
+   "pale": 0.4,
+   "fourmill": 0.55,
+   "equilibre": 0.25,
+   "memoire": 0.3,
+   "concentr": 0.35,
+   "humeur": 0.3,
+   "langueframb": 0.12,
+   "aphtes": 0.2,
+   "jaunisse": 0.1,
+   "souffleeffort": 0.25,
+   "palpit": 0.2,
+   "vertigedebout": 0.2,
+   "tete": 0.25,
+   "appetit": 0.2,
+   "amaigri": 0.2,
+   "diarrhee": 0.15,
+   "constip": 0.12,
+   "progress": 0.9,
+   "duree10": 0.85,
+   "debut": 0.03,
+   "fievre": 0.03,
+   "toux": 0.04,
+   "nez": 0.04,
+   "contact": 0.06,
+   "reglesabond": 0.1,
+   "cheveux": 0.15,
+   "glutenmal": 0.12,
+   "alcool": 0.2,
+   "reflux": 0.2,
+   "confus": 0.05,
+   "lenteur": 0.08,
+   "fourmillmain": 0.1,
+   "vuedouble": 0.03,
+   "douleurdiffuse": 0.1,
+   "anxiete": 0.15,
+   "souffle": 0.3
+  },
+  "a": "Mange des aliments riches en B12 (viande, poisson, œufs, produits laitiers). Si tu ne manges aucun produit animal, parles-en à ton médecin.",
+  "m": "Prends rendez-vous avec ton médecin pour une prise de sang. Consulte plus vite si tu as des fourmillements qui montent, des troubles de l'équilibre ou de la mémoire.",
+  "src": "HAS ; Ameli ; NICE CKS ; Vidal ; Société nationale française de médecine interne",
+  "age": [
+   [
+    0,
+    15,
+    0.1
+   ],
+   [
+    15,
+    40,
+    0.5
+   ],
+   [
+    40,
+    60,
+    1.0
+   ],
+   [
+    60,
+    120,
+    2.5
+   ]
+  ],
+  "risk": {
+   "alcool": 1.8,
+   "reflux_atcd": 1.5,
+   "diabete": 1.5,
+   "thyroide": 1.5,
+   "fam_thyroide": 1.2
+  },
+  "note": "Facteurs: metformine, IPP, végétalisme non listés dans facteurs.json."
+ }
+}

@@ -1,0 +1,108 @@
+/* ---------- MOTEUR MÉDICAL (voir engine.js, données dans base.js) ---------- */
+const E=window.MBE;E.setData(window.MB_DATA);
+const D=window.MB_DATA.D,S=window.MB_DATA.S,SRC_GEN=window.MB_DATA.SRC_GEN||"";
+let SESS=null;
+const PE=()=>Object.assign({},P,{varicelle_deja:!!P.varicelle,fam:P.fam||{}});
+const FLAGS=[
+ "Tu as énormément de mal à respirer, ou tes lèvres deviennent bleues.",
+ "Tu as de la fièvre et le cou tout raide : tu n'arrives pas à poser le menton sur ta poitrine.",
+ "Tu as des taches rouges ou violettes sur la peau qui ne s'effacent pas quand on appuie dessus avec un verre.",
+ "Tu as un mal de ventre terrible et le ventre est dur comme du bois.",
+ "Tu es très endormi, tu as du mal à rester réveillé ou tu dis des choses bizarres.",
+ "Tu t'es cogné la tête très fort, ou tu as vomi après un coup sur la tête.",
+ "Tu vomis tout ce que tu bois depuis des heures et tu ne fais presque plus pipi.",
+ "Tu as une douleur forte dans la poitrine, ou une faiblesse soudaine d'un côté du visage ou du corps."
+];
+function newSess(){SESS=E.session(PE());return SESS;}
+function measures(){
+  const m={},v=P.vit||{};
+  ["temp","fc","fr","spo2","sys","dia"].forEach(k=>{const t=v[k];if(t&&t.v!==""&&t.v!=null&&!t.demo&&!isNaN(+t.v))m[k]=+t.v;});
+  const last=t=>{const a=dataOf(t).filter(d=>!d.demo);return a.length?a[a.length-1].v:null;};
+  if(m.fc==null&&last("fc")!=null)m.fc=+last("fc");
+  if(m.spo2==null&&last("spo2")!=null)m.spo2=+last("spo2");
+  if(m.temp==null&&last("temp")!=null)m.temp=+last("temp");
+  if(last("pas")!=null)m.pas=+last("pas");
+  if(last("som")!=null)m.sommeil=+last("som");
+  if(P.poids&&P.taille)m.imc=E.imc(P);
+  return m;
+}
+function startBoard(){
+  show("s-tableau");newSess();
+  $("#bt").textContent="D'abord, l'essentiel";$("#ent").textContent=Math.round(E.H(SESS.post)*100)+" %";
+  $("#bb").innerHTML=`<p class="qq" style="font-size:24px">« Avant tout : est-ce qu'un de ces signes est vrai ? »</p>
+   <div class="flags">${FLAGS.map((f,i)=>`<label><input type="checkbox" id="fl${i}"><span>${f}</span></label>`).join("")}</div>
+   <div class="row"><button id="b-flags">Rien de tout ça, on continue</button></div>
+   <p class="disc">Ces signes d'alerte passent avant tout calcul de probabilité.</p>`;
+  $("#b-flags").onclick=()=>{if($$(".flags input").some(c=>c.checked))return redFlag();choosePath();};
+  $$(".flags input").forEach(c=>c.onchange=()=>{$("#b-flags").textContent=$$(".flags input").some(c=>c.checked)?"Montrer au docteur":"Rien de tout ça, on continue";});
+}
+function redFlag(){
+  $("#bt").textContent="ALERTE";$("#ent").textContent="—";SND.clonk();
+  $("#bb").innerHTML=`<div class="alert">
+    <div class="row" style="align-items:center;flex-wrap:nowrap"><img class="minidoc" src="${IMG.alerte||IMG.face}" alt=""><h3>« Ça, ce n'est pas pour moi ! »</h3></div>
+    <p style="margin:0;line-height:1.5">Le docteur lâche son balai. Ce signe peut être grave. <b>Appelle le 15 (ou le 112) tout de suite</b>, ou va voir un adulte et montre-lui cet écran.</p>
+    <div><div class="small" style="color:#f7cfc9">Urgence médicale</div><div class="num">15</div><div class="small" style="color:#f7cfc9">SAMU, en France. Numéro d'urgence européen : <b>112</b>. Détresse morale : <b>3114</b>.</div></div>
+  </div><div class="row"><button class="ghost" id="b-again">Retour</button></div>`;
+  $("#b-again").onclick=()=>{show("s-cabinet");deskMenu();};
+}
+function choosePath(){
+  $("#bt").textContent="Qu'est-ce qui t'arrive ?";
+  $("#bb").innerHTML=`<p class="qq">« Alors ? Tu es malade, ou tu t'es fait mal ? »</p>
+   <div class="ans"><button id="c-mal">Je suis malade</button><button class="no" id="c-bob">Je me suis fait mal</button></div>
+   <p class="why">Un mal de tête après un choc n'a rien à voir avec un mal de tête de maladie : le docteur ne raisonne pas pareil.</p>`;
+  $("#c-mal").onclick=()=>{SND.bip();motifScreen();};$("#c-bob").onclick=()=>{SND.bip();trauma();};
+}
+function motifScreen(){
+  $("#bt").textContent="Qu'est-ce qui te gêne ?";
+  $("#bb").innerHTML=`<p class="qq">« Qu'est-ce qui te gêne le plus ? Touche tout ce qui est vrai. »</p>
+   <div class="chips" id="motifs">${E.MOTIFS.map(m=>`<button type="button" class="chip" data-m="${m.id}" aria-pressed="false">${m.t}</button>`).join("")}</div>
+   <div class="row"><button id="b-motif">Je ne sais pas trop, on commence</button></div>
+   <p class="why">Ça évite de te poser des questions qui n'ont rien à voir.</p>`;
+  const upd=()=>{$("#b-motif").textContent=$$("#motifs .chip").some(c=>c.getAttribute("aria-pressed")==="true")?"C'est parti":"Je ne sais pas trop, on commence";};
+  $$("#motifs .chip").forEach(c=>c.onclick=()=>{c.setAttribute("aria-pressed",c.getAttribute("aria-pressed")!=="true");upd();});
+  $("#b-motif").onclick=()=>{const ids=$$("#motifs .chip").filter(c=>c.getAttribute("aria-pressed")==="true").map(c=>c.dataset.m);E.motif(SESS,ids);applyZones();nextQ();};
+}
+function drawBars(){$("#bars").innerHTML=E.rank(SESS,5).map(k=>`<div class="bar"><span class="t">${D[k].n}</span><span class="p">${(SESS.post[k]*100).toFixed(1)} %</span><span class="tr"><i style="width:${(SESS.post[k]*100).toFixed(1)}%"></i></span></div>`).join("");}
+function nextQ(){
+  const b=E.best(SESS),nq=SESS.ans.filter(a=>!a.auto).length;
+  $("#ent").textContent=Math.round(E.H(SESS.post)*100)+" %";
+  if(E.done(SESS,b))return verdict();
+  $("#bt").textContent=`Question ${nq+1}`;
+  const why=`<p class="why">Pourquoi cette question ? C'est celle qui réduit le plus l'incertitude maintenant.</p>`;
+  const prof=nq===0&&SESS.mods.length?`<div class="disc"><b>Ton profil a déjà déplacé les probabilités :</b><br>${SESS.mods.map(esc).join("<br>")}</div>`:"";
+  if(b.s==="incub"){
+    $("#bb").innerHTML=`<p class="qq">La personne malade autour de toi, c'était il y a combien de temps ?</p>${why}
+     <div class="ans">${E.BUKL.map((l,i)=>`<button data-b="${i}"${i%2?' class="no"':''}>${l}</button>`).join("")}<button class="idk" id="a-i">Je ne sais pas</button></div><div class="bars" id="bars"></div>`;
+    drawBars();
+    $$("#bb .ans button[data-b]").forEach(x=>x.onclick=()=>{E.answerIncub(SESS,+x.dataset.b);SND.bip();nextQ();});
+    $("#a-i").onclick=()=>{SESS.asked.incub=true;nextQ();};return;
+  }
+  $("#bb").innerHTML=`<p class="qq">${esc(S[b.s].q)}</p>${why}
+   <div class="ans"><button id="a-y">Oui</button><button class="no" id="a-n">Non</button><button class="idk" id="a-i">Je ne sais pas</button></div>
+   <div class="bars" id="bars"></div>${prof}`;
+  drawBars();
+  const go=v=>{E.answer(SESS,b.s,v);SND.bip();nextQ();};
+  $("#a-y").onclick=()=>go(true);$("#a-n").onclick=()=>go(false);$("#a-i").onclick=()=>go(null);
+}
+function evText(a){return a.s==="incub"?`Délai depuis le contact : <b>${E.BUKL[a.b].toLowerCase()}</b>`:`${esc(S[a.s].q.replace(/^Tu /,"").replace(/ \?$/,""))} : <b>${a.v?"oui":"non"}</b>`;}
+function verdict(){
+  const r=E.result(SESS),w=r.main,pw=r.p,rest=r.ids.slice(1,4);SND.plaf();
+  $("#bt").textContent="Pistes";$("#ent").textContent=Math.round(E.H(SESS.post)*100)+" %";
+  const sure=pw>=.8?"Je suis assez sûr de moi.":pw>=.5?"C'est le plus probable, mais je n'en suis pas certain.":"Franchement, j'hésite. Il faudrait un examen.";
+  const ev=E.evidence(SESS,w).map(e=>`<li>${evText(e.a)} (×${e.lr.toFixed(1)})</li>`).join("");
+  const urgCls=r.urgence==="15"?"alert":"";
+  const gr=r.alerts.map(k=>`${D[k].n} (${(SESS.post[k]*100).toFixed(0)} %) : ${D[k].m}`);
+  const autre=r.pAutre>=.15?`<p class="disc">Il y a environ <b>${Math.round(r.pAutre*100)} %</b> de chances qu'aucune de ces pistes ne convienne. Dans le doute, vois un médecin.</p>`:"";
+  $("#bb").innerHTML=`${stampHTML(w,pw)}<div class="row" style="align-items:center;flex-wrap:nowrap"><img class="minidoc" src="${IMG.face}" alt=""><p class="qq" style="font-size:22px;margin:0">« ${sure} Et vous me devez trente euros. »</p></div>
+   <div class="${urgCls||"verdict"}" style="padding:12px"><b>Quand consulter :</b> ${E.URG_TXT[r.urgence]}</div>
+   ${gr.length?`<div class="alert" style="padding:12px"><b style="color:#fff">À ne pas rater</b><p style="margin:0;line-height:1.45">${gr.join("<br>")}</p></div>`:""}
+   <div class="verdict"><span class="small" style="color:var(--chalkdim)">Piste principale · code CIM-11 ${D[w].c}</span><h3>${D[w].n} · ${(pw*100).toFixed(0)} %</h3>
+    <p style="margin:0;line-height:1.5">${D[w].a}</p><p style="margin:0;line-height:1.5"><b>Que faire :</b> ${D[w].m}</p>
+    ${ev?`<div><b>Indices qui ont compté</b><ul>${ev}</ul></div>`:""}</div>
+   <div><b>Autres pistes</b><div class="bars" style="margin-top:8px">${rest.map(k=>`<div class="bar"><span class="t">${D[k].n}</span><span class="p">${(SESS.post[k]*100).toFixed(1)} %</span><span class="tr"><i style="width:${(SESS.post[k]*100).toFixed(1)}%"></i></span></div>`).join("")}</div></div>${autre}
+   <p class="disc"><b>Le pourcentage</b> est la confiance calculée à partir de tes réponses : ce n'est pas une garantie et ce n'est pas un diagnostic. <b>Sources :</b> ${esc(D[w].src||"")} ${esc(SRC_GEN)} Les probabilités sont des estimations cliniques, non validées par une étude sur de vrais patients.</p>
+   ${AVIS_HTML}
+   <div class="row"><button id="b-new">Nouvelle consultation</button><button class="ghost" id="b-ency2">Voir la fiche de cette maladie</button></div>${endButtons()}`;
+  $("#b-new").onclick=()=>{show("s-cabinet");deskMenu();};
+  $("#b-ency2").onclick=()=>{show("s-ordi");setTab("maladies");$("#q").value=D[w].n;renderEncy();};bindEnd();
+}

@@ -1,0 +1,2202 @@
+[
+ {
+  "id": "rhume",
+  "n": "Rhume",
+  "c": "CA00",
+  "fam": "infectieux-orl",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.2,
+  "traumato": false
+ },
+ {
+  "id": "grippe",
+  "n": "Grippe",
+  "c": "1E32",
+  "fam": "infectieux-orl",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.07,
+  "traumato": false
+ },
+ {
+  "id": "covid",
+  "n": "Covid-19",
+  "c": "RA01",
+  "fam": "infectieux-orl",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.05,
+  "traumato": false
+ },
+ {
+  "id": "angv",
+  "n": "Angine virale",
+  "c": "CA02",
+  "fam": "infectieux-orl",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.08,
+  "traumato": false
+ },
+ {
+  "id": "angs",
+  "n": "Angine à streptocoque",
+  "c": "1B51",
+  "fam": "infectieux-orl",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.04,
+  "traumato": false
+ },
+ {
+  "id": "otite",
+  "n": "Otite moyenne aiguë",
+  "c": "AB00",
+  "fam": "infectieux-orl",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.06,
+  "traumato": false
+ },
+ {
+  "id": "sinus",
+  "n": "Sinusite",
+  "c": "CA01",
+  "fam": "infectieux-orl",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.04,
+  "traumato": false
+ },
+ {
+  "id": "bronchite",
+  "n": "Bronchite aiguë",
+  "c": "CA42",
+  "fam": "respiratoire",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.06,
+  "traumato": false
+ },
+ {
+  "id": "pneumo",
+  "n": "Pneumonie",
+  "c": "CA40",
+  "fam": "respiratoire",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.02,
+  "traumato": false
+ },
+ {
+  "id": "asthme",
+  "n": "Crise d'asthme",
+  "c": "CA23",
+  "fam": "respiratoire",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.03,
+  "traumato": false
+ },
+ {
+  "id": "rhinite",
+  "n": "Rhinite allergique",
+  "c": "CA08.0",
+  "fam": "infectieux-orl",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.05,
+  "traumato": false
+ },
+ {
+  "id": "gastro",
+  "n": "Gastro-entérite",
+  "c": "1A40",
+  "fam": "digestif",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.08,
+  "traumato": false
+ },
+ {
+  "id": "appendicite",
+  "n": "Appendicite",
+  "c": "DB10",
+  "fam": "digestif",
+  "urg": "urgences",
+  "grave": true,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "cystite",
+  "n": "Infection urinaire (cystite)",
+  "c": "GC00",
+  "fam": "uro-genital",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.04,
+  "traumato": false
+ },
+ {
+  "id": "migraine",
+  "n": "Migraine",
+  "c": "8A80",
+  "fam": "neuro",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.04,
+  "traumato": false
+ },
+ {
+  "id": "tension",
+  "n": "Mal de tête de tension",
+  "c": "8A81",
+  "fam": "neuro",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.05,
+  "traumato": false
+ },
+ {
+  "id": "conj",
+  "n": "Conjonctivite",
+  "c": "9A60",
+  "fam": "yeux",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.03,
+  "traumato": false
+ },
+ {
+  "id": "varicelle",
+  "n": "Varicelle",
+  "c": "1E90",
+  "fam": "peau",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "autre",
+  "n": "Autre chose (inconnu)",
+  "c": "—",
+  "fam": "autre",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.08,
+  "traumato": false
+ },
+ {
+  "id": "laryngite",
+  "n": "Laryngite (voix rauque)",
+  "c": "",
+  "fam": "infectieux-orl",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.015,
+  "traumato": false
+ },
+ {
+  "id": "oteext",
+  "n": "Otite externe (oreille de nageur)",
+  "c": "",
+  "fam": "infectieux-orl",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.012,
+  "traumato": false
+ },
+ {
+  "id": "bouchon",
+  "n": "Bouchon de cérumen",
+  "c": "",
+  "fam": "infectieux-orl",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "epistaxis",
+  "n": "Saignement de nez",
+  "c": "",
+  "fam": "infectieux-orl",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "abcesdent",
+  "n": "Abcès dentaire",
+  "c": "",
+  "fam": "infectieux-orl",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.02,
+  "traumato": false
+ },
+ {
+  "id": "dentaire",
+  "n": "Carie ou rage de dent",
+  "c": "",
+  "fam": "infectieux-orl",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.03,
+  "traumato": false
+ },
+ {
+  "id": "aphtes",
+  "n": "Aphtes",
+  "c": "",
+  "fam": "infectieux-orl",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.03,
+  "traumato": false
+ },
+ {
+  "id": "mono",
+  "n": "Mononucléose",
+  "c": "",
+  "fam": "infectieux-orl",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "scarlatine",
+  "n": "Scarlatine",
+  "c": "",
+  "fam": "infectieux-orl",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.004,
+  "traumato": false
+ },
+ {
+  "id": "oreillons",
+  "n": "Oreillons",
+  "c": "",
+  "fam": "infectieux-orl",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "rougeole",
+  "n": "Rougeole",
+  "c": "",
+  "fam": "infectieux-orl",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "rubeole",
+  "n": "Rubéole",
+  "c": "",
+  "fam": "infectieux-orl",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.001,
+  "traumato": false
+ },
+ {
+  "id": "coqueluche",
+  "n": "Coqueluche",
+  "c": "",
+  "fam": "respiratoire",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.003,
+  "traumato": false
+ },
+ {
+  "id": "epiglottite",
+  "n": "Épiglottite (gorge qui gonfle)",
+  "c": "",
+  "fam": "infectieux-orl",
+  "urg": "15",
+  "grave": true,
+  "p": 0.0005,
+  "traumato": false
+ },
+ {
+  "id": "candidose",
+  "n": "Muguet (mycose de la bouche)",
+  "c": "",
+  "fam": "infectieux-orl",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.004,
+  "traumato": false
+ },
+ {
+  "id": "lyme",
+  "n": "Maladie de Lyme (piqûre de tique)",
+  "c": "",
+  "fam": "infectieux-orl",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "meningite",
+  "n": "Méningite",
+  "c": "",
+  "fam": "neuro",
+  "urg": "15",
+  "grave": true,
+  "p": 0.001,
+  "traumato": false
+ },
+ {
+  "id": "purpurafulm",
+  "n": "Infection grave avec taches violettes",
+  "c": "",
+  "fam": "infectieux-orl",
+  "urg": "15",
+  "grave": true,
+  "p": 0.0005,
+  "traumato": false
+ },
+ {
+  "id": "septicemie",
+  "n": "Infection généralisée grave",
+  "c": "",
+  "fam": "infectieux-orl",
+  "urg": "15",
+  "grave": true,
+  "p": 0.001,
+  "traumato": false
+ },
+ {
+  "id": "paludisme",
+  "n": "Paludisme (après un voyage)",
+  "c": "",
+  "fam": "infectieux-orl",
+  "urg": "urgences",
+  "grave": true,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "dengue",
+  "n": "Dengue ou fièvre après voyage",
+  "c": "",
+  "fam": "infectieux-orl",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "hepatite",
+  "n": "Hépatite virale",
+  "c": "",
+  "fam": "infectieux-orl",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "tuberculose",
+  "n": "Tuberculose",
+  "c": "",
+  "fam": "respiratoire",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.001,
+  "traumato": false
+ },
+ {
+  "id": "bpco",
+  "n": "BPCO (bronches abîmées par le tabac)",
+  "c": "",
+  "fam": "respiratoire",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "embolie",
+  "n": "Embolie pulmonaire (caillot dans le poumon)",
+  "c": "",
+  "fam": "respiratoire",
+  "urg": "15",
+  "grave": true,
+  "p": 0.003,
+  "traumato": false
+ },
+ {
+  "id": "pneumothorax",
+  "n": "Pneumothorax (poumon qui se décolle)",
+  "c": "",
+  "fam": "respiratoire",
+  "urg": "15",
+  "grave": true,
+  "p": 0.001,
+  "traumato": false
+ },
+ {
+  "id": "oedemepulm",
+  "n": "Œdème pulmonaire (eau dans les poumons)",
+  "c": "",
+  "fam": "respiratoire",
+  "urg": "15",
+  "grave": true,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "pleuresie",
+  "n": "Pleurésie",
+  "c": "",
+  "fam": "respiratoire",
+  "urg": "urgences",
+  "grave": false,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "fausseroute",
+  "n": "Fausse route ou objet inhalé",
+  "c": "",
+  "fam": "respiratoire",
+  "urg": "15",
+  "grave": true,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "touxpost",
+  "n": "Toux qui traîne après une infection",
+  "c": "",
+  "fam": "respiratoire",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "infarctus",
+  "n": "Infarctus du cœur",
+  "c": "",
+  "fam": "cardio",
+  "urg": "15",
+  "grave": true,
+  "p": 0.004,
+  "traumato": false
+ },
+ {
+  "id": "angor",
+  "n": "Angine de poitrine (angor)",
+  "c": "",
+  "fam": "cardio",
+  "urg": "urgences",
+  "grave": true,
+  "p": 0.004,
+  "traumato": false
+ },
+ {
+  "id": "dissection",
+  "n": "Déchirure de l'aorte",
+  "c": "",
+  "fam": "cardio",
+  "urg": "15",
+  "grave": true,
+  "p": 0.0005,
+  "traumato": false
+ },
+ {
+  "id": "hta",
+  "n": "Hypertension artérielle",
+  "c": "",
+  "fam": "cardio",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.03,
+  "traumato": false
+ },
+ {
+  "id": "htasevere",
+  "n": "Poussée de tension très élevée",
+  "c": "",
+  "fam": "cardio",
+  "urg": "urgences",
+  "grave": false,
+  "p": 0.006,
+  "traumato": false
+ },
+ {
+  "id": "fibrillation",
+  "n": "Fibrillation auriculaire (rythme irrégulier)",
+  "c": "",
+  "fam": "cardio",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.006,
+  "traumato": false
+ },
+ {
+  "id": "palpitbenin",
+  "n": "Palpitations bénignes",
+  "c": "",
+  "fam": "cardio",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.02,
+  "traumato": false
+ },
+ {
+  "id": "insuffcard",
+  "n": "Insuffisance cardiaque",
+  "c": "",
+  "fam": "cardio",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.008,
+  "traumato": false
+ },
+ {
+  "id": "phlebite",
+  "n": "Phlébite (caillot dans la jambe)",
+  "c": "",
+  "fam": "cardio",
+  "urg": "urgences",
+  "grave": true,
+  "p": 0.003,
+  "traumato": false
+ },
+ {
+  "id": "malvagal",
+  "n": "Malaise vagal",
+  "c": "",
+  "fam": "cardio",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.02,
+  "traumato": false
+ },
+ {
+  "id": "hypotortho",
+  "n": "Baisse de tension en se levant",
+  "c": "",
+  "fam": "cardio",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.015,
+  "traumato": false
+ },
+ {
+  "id": "pericardite",
+  "n": "Péricardite",
+  "c": "",
+  "fam": "cardio",
+  "urg": "urgences",
+  "grave": false,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "arterite",
+  "n": "Artérite des jambes",
+  "c": "",
+  "fam": "cardio",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.004,
+  "traumato": false
+ },
+ {
+  "id": "varices",
+  "n": "Varices",
+  "c": "",
+  "fam": "cardio",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "reflux",
+  "n": "Reflux gastro-œsophagien",
+  "c": "",
+  "fam": "digestif",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.04,
+  "traumato": false
+ },
+ {
+  "id": "gastrite",
+  "n": "Gastrite",
+  "c": "",
+  "fam": "digestif",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.02,
+  "traumato": false
+ },
+ {
+  "id": "ulcere",
+  "n": "Ulcère de l'estomac",
+  "c": "",
+  "fam": "digestif",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.008,
+  "traumato": false
+ },
+ {
+  "id": "coliquehep",
+  "n": "Colique hépatique (calculs de la vésicule)",
+  "c": "",
+  "fam": "digestif",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.008,
+  "traumato": false
+ },
+ {
+  "id": "cholecystite",
+  "n": "Cholécystite (vésicule infectée)",
+  "c": "",
+  "fam": "digestif",
+  "urg": "urgences",
+  "grave": true,
+  "p": 0.003,
+  "traumato": false
+ },
+ {
+  "id": "pancreatite",
+  "n": "Pancréatite",
+  "c": "",
+  "fam": "digestif",
+  "urg": "urgences",
+  "grave": true,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "diverticulite",
+  "n": "Diverticulite",
+  "c": "",
+  "fam": "digestif",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.004,
+  "traumato": false
+ },
+ {
+  "id": "colopathie",
+  "n": "Colopathie fonctionnelle (ventre sensible)",
+  "c": "",
+  "fam": "digestif",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.04,
+  "traumato": false
+ },
+ {
+  "id": "constipation",
+  "n": "Constipation",
+  "c": "",
+  "fam": "digestif",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.05,
+  "traumato": false
+ },
+ {
+  "id": "occlusion",
+  "n": "Occlusion intestinale",
+  "c": "",
+  "fam": "digestif",
+  "urg": "urgences",
+  "grave": true,
+  "p": 0.001,
+  "traumato": false
+ },
+ {
+  "id": "peritonite",
+  "n": "Péritonite",
+  "c": "",
+  "fam": "digestif",
+  "urg": "15",
+  "grave": true,
+  "p": 0.001,
+  "traumato": false
+ },
+ {
+  "id": "hemorroides",
+  "n": "Hémorroïdes",
+  "c": "",
+  "fam": "digestif",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.02,
+  "traumato": false
+ },
+ {
+  "id": "fissure",
+  "n": "Fissure anale",
+  "c": "",
+  "fam": "digestif",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "intolactose",
+  "n": "Intolérance au lactose",
+  "c": "",
+  "fam": "digestif",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "coeliaque",
+  "n": "Intolérance au gluten (maladie cœliaque)",
+  "c": "",
+  "fam": "digestif",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.004,
+  "traumato": false
+ },
+ {
+  "id": "mici",
+  "n": "Maladie de Crohn ou colite inflammatoire",
+  "c": "",
+  "fam": "digestif",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.003,
+  "traumato": false
+ },
+ {
+  "id": "hernie",
+  "n": "Hernie",
+  "c": "",
+  "fam": "digestif",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.008,
+  "traumato": false
+ },
+ {
+  "id": "hemodig",
+  "n": "Saignement digestif grave",
+  "c": "",
+  "fam": "digestif",
+  "urg": "15",
+  "grave": true,
+  "p": 0.001,
+  "traumato": false
+ },
+ {
+  "id": "oxyures",
+  "n": "Oxyures (vers)",
+  "c": "",
+  "fam": "digestif",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.006,
+  "traumato": false
+ },
+ {
+  "id": "colique_rein",
+  "n": "Colique néphrétique (calcul du rein)",
+  "c": "",
+  "fam": "uro-genital",
+  "urg": "urgences",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "pyelo",
+  "n": "Pyélonéphrite (infection du rein)",
+  "c": "",
+  "fam": "uro-genital",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.006,
+  "traumato": false
+ },
+ {
+  "id": "prostatite",
+  "n": "Prostatite",
+  "c": "",
+  "fam": "uro-genital",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.003,
+  "traumato": false
+ },
+ {
+  "id": "epididymite",
+  "n": "Épididymite",
+  "c": "",
+  "fam": "uro-genital",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.004,
+  "traumato": false
+ },
+ {
+  "id": "torsion",
+  "n": "Torsion du testicule",
+  "c": "",
+  "fam": "uro-genital",
+  "urg": "urgences",
+  "grave": true,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "istbact",
+  "n": "IST fréquente (chlamydia, gonocoque)",
+  "c": "",
+  "fam": "uro-genital",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.008,
+  "traumato": false
+ },
+ {
+  "id": "herpesgen",
+  "n": "Herpès génital",
+  "c": "",
+  "fam": "uro-genital",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.004,
+  "traumato": false
+ },
+ {
+  "id": "balanite",
+  "n": "Balanite (irritation du gland)",
+  "c": "",
+  "fam": "uro-genital",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.006,
+  "traumato": false
+ },
+ {
+  "id": "retenturine",
+  "n": "Rétention d'urine",
+  "c": "",
+  "fam": "uro-genital",
+  "urg": "urgences",
+  "grave": false,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "incontinence",
+  "n": "Fuites urinaires",
+  "c": "",
+  "fam": "uro-genital",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "vaginose",
+  "n": "Vaginose bactérienne",
+  "c": "",
+  "fam": "femme-grossesse",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.015,
+  "traumato": false
+ },
+ {
+  "id": "mycosevag",
+  "n": "Mycose vaginale",
+  "c": "",
+  "fam": "femme-grossesse",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.03,
+  "traumato": false
+ },
+ {
+  "id": "endometriose",
+  "n": "Endométriose",
+  "c": "",
+  "fam": "femme-grossesse",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "sopk",
+  "n": "Syndrome des ovaires polykystiques",
+  "c": "",
+  "fam": "femme-grossesse",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "dysmenorrhee",
+  "n": "Règles douloureuses",
+  "c": "",
+  "fam": "femme-grossesse",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.04,
+  "traumato": false
+ },
+ {
+  "id": "menorragie",
+  "n": "Règles très abondantes",
+  "c": "",
+  "fam": "femme-grossesse",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "kysteovaire",
+  "n": "Kyste de l'ovaire",
+  "c": "",
+  "fam": "femme-grossesse",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.008,
+  "traumato": false
+ },
+ {
+  "id": "infpelv",
+  "n": "Infection pelvienne (annexite)",
+  "c": "",
+  "fam": "femme-grossesse",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.004,
+  "traumato": false
+ },
+ {
+  "id": "menopause",
+  "n": "Ménopause",
+  "c": "",
+  "fam": "femme-grossesse",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.015,
+  "traumato": false
+ },
+ {
+  "id": "grossessedeb",
+  "n": "Grossesse débutante",
+  "c": "",
+  "fam": "femme-grossesse",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.03,
+  "traumato": false
+ },
+ {
+  "id": "nauseegross",
+  "n": "Nausées de grossesse",
+  "c": "",
+  "fam": "femme-grossesse",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "fausscouche",
+  "n": "Fausse couche possible",
+  "c": "",
+  "fam": "femme-grossesse",
+  "urg": "urgences",
+  "grave": false,
+  "p": 0.003,
+  "traumato": false
+ },
+ {
+  "id": "geu",
+  "n": "Grossesse extra-utérine",
+  "c": "",
+  "fam": "femme-grossesse",
+  "urg": "15",
+  "grave": true,
+  "p": 0.001,
+  "traumato": false
+ },
+ {
+  "id": "preeclampsie",
+  "n": "Pré-éclampsie (grossesse avec tension haute)",
+  "c": "",
+  "fam": "femme-grossesse",
+  "urg": "urgences",
+  "grave": true,
+  "p": 0.001,
+  "traumato": false
+ },
+ {
+  "id": "mastite",
+  "n": "Mastite (infection du sein)",
+  "c": "",
+  "fam": "femme-grossesse",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.003,
+  "traumato": false
+ },
+ {
+  "id": "avc",
+  "n": "AVC (accident vasculaire cérébral)",
+  "c": "",
+  "fam": "neuro",
+  "urg": "15",
+  "grave": true,
+  "p": 0.003,
+  "traumato": false
+ },
+ {
+  "id": "ait",
+  "n": "AIT (mini-AVC)",
+  "c": "",
+  "fam": "neuro",
+  "urg": "15",
+  "grave": true,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "hemorragiemen",
+  "n": "Hémorragie cérébrale ou méningée",
+  "c": "",
+  "fam": "neuro",
+  "urg": "15",
+  "grave": true,
+  "p": 0.0008,
+  "traumato": false
+ },
+ {
+  "id": "migraineaura",
+  "n": "Migraine avec aura",
+  "c": "",
+  "fam": "neuro",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "grappe",
+  "n": "Céphalée en grappe",
+  "c": "",
+  "fam": "neuro",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.003,
+  "traumato": false
+ },
+ {
+  "id": "vppb",
+  "n": "Vertige positionnel",
+  "c": "",
+  "fam": "neuro",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.015,
+  "traumato": false
+ },
+ {
+  "id": "nevritevest",
+  "n": "Névrite vestibulaire",
+  "c": "",
+  "fam": "neuro",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.005,
+  "traumato": false
+ },
+ {
+  "id": "meniere",
+  "n": "Maladie de Ménière",
+  "c": "",
+  "fam": "neuro",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "trijumeau",
+  "n": "Névralgie du trijumeau",
+  "c": "",
+  "fam": "neuro",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "epilepsie",
+  "n": "Crise d'épilepsie",
+  "c": "",
+  "fam": "neuro",
+  "urg": "urgences",
+  "grave": true,
+  "p": 0.004,
+  "traumato": false
+ },
+ {
+  "id": "convfebrile",
+  "n": "Convulsion de la fièvre",
+  "c": "",
+  "fam": "neuro",
+  "urg": "urgences",
+  "grave": true,
+  "p": 0.004,
+  "traumato": false
+ },
+ {
+  "id": "sciatique",
+  "n": "Sciatique",
+  "c": "",
+  "fam": "neuro",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.02,
+  "traumato": false
+ },
+ {
+  "id": "cervicobrach",
+  "n": "Névralgie cervico-brachiale",
+  "c": "",
+  "fam": "neuro",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "canalcarpien",
+  "n": "Syndrome du canal carpien",
+  "c": "",
+  "fam": "neuro",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.012,
+  "traumato": false
+ },
+ {
+  "id": "parkinson",
+  "n": "Maladie de Parkinson débutante",
+  "c": "",
+  "fam": "neuro",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "neuropathie",
+  "n": "Neuropathie (nerfs abîmés)",
+  "c": "",
+  "fam": "neuro",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "paralysiefac",
+  "n": "Paralysie faciale",
+  "c": "",
+  "fam": "neuro",
+  "urg": "urgences",
+  "grave": false,
+  "p": 0.003,
+  "traumato": false
+ },
+ {
+  "id": "cephmedoc",
+  "n": "Maux de tête dus aux médicaments",
+  "c": "",
+  "fam": "neuro",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "sep",
+  "n": "Sclérose en plaques",
+  "c": "",
+  "fam": "neuro",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.001,
+  "traumato": false
+ },
+ {
+  "id": "eczema",
+  "n": "Eczéma",
+  "c": "",
+  "fam": "peau",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.04,
+  "traumato": false
+ },
+ {
+  "id": "urticaire",
+  "n": "Urticaire",
+  "c": "",
+  "fam": "peau",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.03,
+  "traumato": false
+ },
+ {
+  "id": "psoriasis",
+  "n": "Psoriasis",
+  "c": "",
+  "fam": "peau",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.015,
+  "traumato": false
+ },
+ {
+  "id": "acne",
+  "n": "Acné",
+  "c": "",
+  "fam": "peau",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.04,
+  "traumato": false
+ },
+ {
+  "id": "impetigo",
+  "n": "Impétigo",
+  "c": "",
+  "fam": "peau",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "mycosepeau",
+  "n": "Mycose de la peau",
+  "c": "",
+  "fam": "peau",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.03,
+  "traumato": false
+ },
+ {
+  "id": "mycoseongle",
+  "n": "Mycose des ongles",
+  "c": "",
+  "fam": "peau",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.015,
+  "traumato": false
+ },
+ {
+  "id": "zona",
+  "n": "Zona",
+  "c": "",
+  "fam": "peau",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.008,
+  "traumato": false
+ },
+ {
+  "id": "herpeslab",
+  "n": "Herpès labial (bouton de fièvre)",
+  "c": "",
+  "fam": "peau",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "gale",
+  "n": "Gale",
+  "c": "",
+  "fam": "peau",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.006,
+  "traumato": false
+ },
+ {
+  "id": "poux",
+  "n": "Poux",
+  "c": "",
+  "fam": "peau",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.008,
+  "traumato": false
+ },
+ {
+  "id": "allergiemedoc",
+  "n": "Allergie à un médicament",
+  "c": "",
+  "fam": "peau",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "piqinsecte",
+  "n": "Piqûres d'insectes",
+  "c": "",
+  "fam": "peau",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.03,
+  "traumato": false
+ },
+ {
+  "id": "erysipele",
+  "n": "Érysipèle (infection de la peau)",
+  "c": "",
+  "fam": "peau",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.004,
+  "traumato": false
+ },
+ {
+  "id": "abces",
+  "n": "Abcès de la peau",
+  "c": "",
+  "fam": "peau",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "verrues",
+  "n": "Verrues",
+  "c": "",
+  "fam": "peau",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.02,
+  "traumato": false
+ },
+ {
+  "id": "molluscum",
+  "n": "Molluscum contagiosum",
+  "c": "",
+  "fam": "peau",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.006,
+  "traumato": false
+ },
+ {
+  "id": "dermcontact",
+  "n": "Eczéma de contact",
+  "c": "",
+  "fam": "peau",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.03,
+  "traumato": false
+ },
+ {
+  "id": "alopecie",
+  "n": "Chute de cheveux",
+  "c": "",
+  "fam": "peau",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "pityriasis",
+  "n": "Pityriasis rosé",
+  "c": "",
+  "fam": "peau",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.004,
+  "traumato": false
+ },
+ {
+  "id": "morsure",
+  "n": "Morsure d'animal",
+  "c": "",
+  "fam": "peau",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "tiquepiq",
+  "n": "Piqûre de tique",
+  "c": "",
+  "fam": "peau",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "panaris",
+  "n": "Panaris (infection du doigt)",
+  "c": "",
+  "fam": "peau",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "lombalgie",
+  "n": "Lombalgie (mal de dos)",
+  "c": "",
+  "fam": "os-muscles",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.08,
+  "traumato": false
+ },
+ {
+  "id": "arthrose",
+  "n": "Arthrose",
+  "c": "",
+  "fam": "os-muscles",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.05,
+  "traumato": false
+ },
+ {
+  "id": "tendinite",
+  "n": "Tendinite",
+  "c": "",
+  "fam": "os-muscles",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.04,
+  "traumato": false
+ },
+ {
+  "id": "goutte",
+  "n": "Crise de goutte",
+  "c": "",
+  "fam": "os-muscles",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.005,
+  "traumato": false
+ },
+ {
+  "id": "polyarthrite",
+  "n": "Polyarthrite rhumatoïde",
+  "c": "",
+  "fam": "os-muscles",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.004,
+  "traumato": false
+ },
+ {
+  "id": "fibromyalgie",
+  "n": "Fibromyalgie",
+  "c": "",
+  "fam": "os-muscles",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "entorse",
+  "n": "Entorse",
+  "c": "",
+  "fam": "os-muscles",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.05,
+  "traumato": false
+ },
+ {
+  "id": "fracture",
+  "n": "Fracture",
+  "c": "",
+  "fam": "os-muscles",
+  "urg": "urgences",
+  "grave": false,
+  "p": 0.02,
+  "traumato": false
+ },
+ {
+  "id": "crampesm",
+  "n": "Crampes musculaires",
+  "c": "",
+  "fam": "os-muscles",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.02,
+  "traumato": false
+ },
+ {
+  "id": "torticolis",
+  "n": "Torticolis",
+  "c": "",
+  "fam": "os-muscles",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.02,
+  "traumato": false
+ },
+ {
+  "id": "contracture",
+  "n": "Contracture musculaire",
+  "c": "",
+  "fam": "os-muscles",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.03,
+  "traumato": false
+ },
+ {
+  "id": "arthriteseptique",
+  "n": "Articulation infectée",
+  "c": "",
+  "fam": "os-muscles",
+  "urg": "urgences",
+  "grave": true,
+  "p": 0.001,
+  "traumato": false
+ },
+ {
+  "id": "spondylarth",
+  "n": "Spondylarthrite",
+  "c": "",
+  "fam": "os-muscles",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.003,
+  "traumato": false
+ },
+ {
+  "id": "bursite",
+  "n": "Bursite",
+  "c": "",
+  "fam": "os-muscles",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "pmr",
+  "n": "Pseudo-polyarthrite rhizomélique",
+  "c": "",
+  "fam": "os-muscles",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "diabete1",
+  "n": "Diabète de type 1 (début ou décompensation)",
+  "c": "",
+  "fam": "endocrino-metabo",
+  "urg": "urgences",
+  "grave": true,
+  "p": 0.003,
+  "traumato": false
+ },
+ {
+  "id": "diabete2",
+  "n": "Diabète de type 2",
+  "c": "",
+  "fam": "endocrino-metabo",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.03,
+  "traumato": false
+ },
+ {
+  "id": "hypoglycemie",
+  "n": "Hypoglycémie",
+  "c": "",
+  "fam": "endocrino-metabo",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "hypothyroidie",
+  "n": "Hypothyroïdie",
+  "c": "",
+  "fam": "endocrino-metabo",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.02,
+  "traumato": false
+ },
+ {
+  "id": "hyperthyroidie",
+  "n": "Hyperthyroïdie",
+  "c": "",
+  "fam": "endocrino-metabo",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.008,
+  "traumato": false
+ },
+ {
+  "id": "deshydratation",
+  "n": "Déshydratation",
+  "c": "",
+  "fam": "endocrino-metabo",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.02,
+  "traumato": false
+ },
+ {
+  "id": "obesite",
+  "n": "Obésité",
+  "c": "",
+  "fam": "endocrino-metabo",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.03,
+  "traumato": false
+ },
+ {
+  "id": "anemiefer",
+  "n": "Carence en fer",
+  "c": "",
+  "fam": "sang",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.04,
+  "traumato": false
+ },
+ {
+  "id": "anemie",
+  "n": "Anémie",
+  "c": "",
+  "fam": "sang",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "carenceb12",
+  "n": "Carence en vitamine B12",
+  "c": "",
+  "fam": "sang",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.008,
+  "traumato": false
+ },
+ {
+  "id": "orgelet",
+  "n": "Orgelet",
+  "c": "",
+  "fam": "yeux",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "chalazion",
+  "n": "Chalazion",
+  "c": "",
+  "fam": "yeux",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.004,
+  "traumato": false
+ },
+ {
+  "id": "keratite",
+  "n": "Kératite (cornée irritée)",
+  "c": "",
+  "fam": "yeux",
+  "urg": "urgences",
+  "grave": false,
+  "p": 0.003,
+  "traumato": false
+ },
+ {
+  "id": "glaucome",
+  "n": "Glaucome aigu",
+  "c": "",
+  "fam": "yeux",
+  "urg": "urgences",
+  "grave": true,
+  "p": 0.001,
+  "traumato": false
+ },
+ {
+  "id": "uveite",
+  "n": "Uvéite",
+  "c": "",
+  "fam": "yeux",
+  "urg": "urgences",
+  "grave": false,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "corpsetoeil",
+  "n": "Corps étranger dans l'œil",
+  "c": "",
+  "fam": "yeux",
+  "urg": "urgences",
+  "grave": false,
+  "p": 0.005,
+  "traumato": false
+ },
+ {
+  "id": "yeuxsecs",
+  "n": "Yeux secs",
+  "c": "",
+  "fam": "yeux",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.02,
+  "traumato": false
+ },
+ {
+  "id": "blepharite",
+  "n": "Blépharite",
+  "c": "",
+  "fam": "yeux",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "decolretine",
+  "n": "Décollement de la rétine",
+  "c": "",
+  "fam": "yeux",
+  "urg": "urgences",
+  "grave": true,
+  "p": 0.001,
+  "traumato": false
+ },
+ {
+  "id": "conjallerg",
+  "n": "Conjonctivite allergique",
+  "c": "",
+  "fam": "yeux",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.03,
+  "traumato": false
+ },
+ {
+  "id": "sousconj",
+  "n": "Saignement sur le blanc de l'œil",
+  "c": "",
+  "fam": "yeux",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.005,
+  "traumato": false
+ },
+ {
+  "id": "troublevue",
+  "n": "Trouble de la vue (lunettes)",
+  "c": "",
+  "fam": "yeux",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.03,
+  "traumato": false
+ },
+ {
+  "id": "anxiete",
+  "n": "Anxiété",
+  "c": "",
+  "fam": "psy-sommeil",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.05,
+  "traumato": false
+ },
+ {
+  "id": "panique",
+  "n": "Crise de panique",
+  "c": "",
+  "fam": "psy-sommeil",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.02,
+  "traumato": false
+ },
+ {
+  "id": "depression",
+  "n": "Dépression",
+  "c": "",
+  "fam": "psy-sommeil",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.04,
+  "traumato": false
+ },
+ {
+  "id": "burnout",
+  "n": "Burn-out (épuisement)",
+  "c": "",
+  "fam": "psy-sommeil",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.02,
+  "traumato": false
+ },
+ {
+  "id": "insomnie",
+  "n": "Insomnie",
+  "c": "",
+  "fam": "psy-sommeil",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.04,
+  "traumato": false
+ },
+ {
+  "id": "apnee",
+  "n": "Apnée du sommeil",
+  "c": "",
+  "fam": "psy-sommeil",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.015,
+  "traumato": false
+ },
+ {
+  "id": "tdah",
+  "n": "Trouble de l'attention (TDAH)",
+  "c": "",
+  "fam": "psy-sommeil",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "detresse",
+  "n": "Détresse psychologique sévère",
+  "c": "",
+  "fam": "psy-sommeil",
+  "urg": "15",
+  "grave": true,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "jambesimp",
+  "n": "Jambes sans repos",
+  "c": "",
+  "fam": "psy-sommeil",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.008,
+  "traumato": false
+ },
+ {
+  "id": "alcoolabus",
+  "n": "Consommation d'alcool excessive",
+  "c": "",
+  "fam": "psy-sommeil",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "co",
+  "n": "Intoxication au monoxyde de carbone",
+  "c": "",
+  "fam": "toxique-urgence",
+  "urg": "15",
+  "grave": true,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "anaphylaxie",
+  "n": "Allergie sévère (anaphylaxie)",
+  "c": "",
+  "fam": "toxique-urgence",
+  "urg": "15",
+  "grave": true,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "angioedeme",
+  "n": "Gonflement brutal du visage ou de la gorge",
+  "c": "",
+  "fam": "toxique-urgence",
+  "urg": "15",
+  "grave": true,
+  "p": 0.003,
+  "traumato": false
+ },
+ {
+  "id": "coupchaleur",
+  "n": "Coup de chaleur",
+  "c": "",
+  "fam": "toxique-urgence",
+  "urg": "15",
+  "grave": true,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "intoxalim",
+  "n": "Intoxication alimentaire",
+  "c": "",
+  "fam": "toxique-urgence",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.025,
+  "traumato": false
+ },
+ {
+  "id": "brulure",
+  "n": "Brûlure",
+  "c": "",
+  "fam": "toxique-urgence",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "coupsoleil",
+  "n": "Coup de soleil",
+  "c": "",
+  "fam": "toxique-urgence",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.02,
+  "traumato": false
+ },
+ {
+  "id": "hypothermie",
+  "n": "Hypothermie",
+  "c": "",
+  "fam": "toxique-urgence",
+  "urg": "15",
+  "grave": true,
+  "p": 0.0005,
+  "traumato": false
+ },
+ {
+  "id": "intoxmedoc",
+  "n": "Prise excessive de médicaments",
+  "c": "",
+  "fam": "toxique-urgence",
+  "urg": "15",
+  "grave": true,
+  "p": 0.001,
+  "traumato": false
+ },
+ {
+  "id": "intoxalcool",
+  "n": "Ivresse sévère",
+  "c": "",
+  "fam": "toxique-urgence",
+  "urg": "urgences",
+  "grave": false,
+  "p": 0.005,
+  "traumato": false
+ },
+ {
+  "id": "champignons",
+  "n": "Intoxication aux champignons",
+  "c": "",
+  "fam": "toxique-urgence",
+  "urg": "urgences",
+  "grave": true,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "roseole",
+  "n": "Roséole",
+  "c": "",
+  "fam": "enfant",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.006,
+  "traumato": false
+ },
+ {
+  "id": "megalery",
+  "n": "Mégalérythème épidémique (5e maladie)",
+  "c": "",
+  "fam": "enfant",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.005,
+  "traumato": false
+ },
+ {
+  "id": "piedmainbouche",
+  "n": "Syndrome pieds-mains-bouche",
+  "c": "",
+  "fam": "enfant",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.006,
+  "traumato": false
+ },
+ {
+  "id": "coliquenourr",
+  "n": "Coliques du nourrisson",
+  "c": "",
+  "fam": "enfant",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.012,
+  "traumato": false
+ },
+ {
+  "id": "refluxnourr",
+  "n": "Reflux du nourrisson",
+  "c": "",
+  "fam": "enfant",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.012,
+  "traumato": false
+ },
+ {
+  "id": "bronchiolite",
+  "n": "Bronchiolite",
+  "c": "",
+  "fam": "enfant",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "croup",
+  "n": "Laryngite aiguë de l'enfant (croup)",
+  "c": "",
+  "fam": "enfant",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.004,
+  "traumato": false
+ },
+ {
+  "id": "invagination",
+  "n": "Invagination intestinale",
+  "c": "",
+  "fam": "enfant",
+  "urg": "15",
+  "grave": true,
+  "p": 0.001,
+  "traumato": false
+ },
+ {
+  "id": "fievrenourr",
+  "n": "Fièvre du nourrisson de moins de 3 mois",
+  "c": "",
+  "fam": "enfant",
+  "urg": "urgences",
+  "grave": true,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "dentition",
+  "n": "Poussée dentaire",
+  "c": "",
+  "fam": "enfant",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "erythemefess",
+  "n": "Érythème fessier",
+  "c": "",
+  "fam": "enfant",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.015,
+  "traumato": false
+ },
+ {
+  "id": "allergielait",
+  "n": "Allergie au lait de vache",
+  "c": "",
+  "fam": "enfant",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.005,
+  "traumato": false
+ },
+ {
+  "id": "enuresie",
+  "n": "Pipi au lit",
+  "c": "",
+  "fam": "enfant",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ }
+]

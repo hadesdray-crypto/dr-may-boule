@@ -1,0 +1,878 @@
+{
+ "migraine": {
+  "s": {
+   "tete": 0.99,
+   "tetecote": 0.65,
+   "tetepulsat": 0.75,
+   "lumiere": 0.85,
+   "nausee": 0.7,
+   "vomis": 0.3,
+   "aura": 0.15,
+   "tetecasque": 0.1,
+   "tetegrappe": 0.02,
+   "tetecoup": 0.02,
+   "nuque": 0.03,
+   "fievre": 0.04,
+   "recidive": 0.85,
+   "debut": 0.15,
+   "progress": 0.4,
+   "fatigue": 0.45,
+   "stress": 0.4,
+   "aggeffort": 0.6,
+   "nuit": 0.1,
+   "duree10": 0.05,
+   "vertige": 0.15,
+   "faiblessecote": 0.02,
+   "visagetombe": 0.01,
+   "parole": 0.03,
+   "confus": 0.02,
+   "purpura": 0.01,
+   "nez": 0.1,
+   "choccrane": 0.02,
+   "pilule": 0.3,
+   "gorge": 0.05,
+   "toux": 0.05,
+   "contact": 0.1,
+   "yeuxlarmes": 0.05,
+   "sommeilcourt": 0.3,
+   "fourmill": 0.1
+  },
+  "a": "Repose-toi au calme, dans le noir, avec un linge frais sur le front, et bois un peu d'eau. Évite les écrans et le bruit.",
+  "m": "Vois ton médecin si les crises sont fréquentes ou gênantes. Si tu as une raideur de nuque, de la fièvre, une faiblesse ou une douleur jamais ressentie, appelle le 15.",
+  "src": "HAS (prise en charge diagnostique et thérapeutique de la migraine) ; NICE CKS Migraine ; Ameli ; International Headache Society (ICHD-3)",
+  "age": [
+   [
+    0,
+    6,
+    0.2
+   ],
+   [
+    6,
+    12,
+    0.8
+   ],
+   [
+    12,
+    45,
+    1.6
+   ],
+   [
+    45,
+    60,
+    1.0
+   ],
+   [
+    60,
+    120,
+    0.3
+   ]
+  ],
+  "sexe": {
+   "F": 1.0,
+   "M": 0.4
+  },
+  "risk": {
+   "migraine_atcd": 6,
+   "fam_migraine": 2.5,
+   "depression_atcd": 1.4,
+   "hta": 1.0
+  }
+ },
+ "tension": {
+  "s": {
+   "tete": 0.99,
+   "tetecasque": 0.85,
+   "tetecote": 0.12,
+   "tetepulsat": 0.1,
+   "lumiere": 0.12,
+   "nausee": 0.08,
+   "aura": 0.01,
+   "tetegrappe": 0.01,
+   "tetecoup": 0.01,
+   "nuque": 0.02,
+   "fievre": 0.03,
+   "stress": 0.7,
+   "fatigue": 0.35,
+   "debut": 0.1,
+   "progress": 0.6,
+   "recidive": 0.6,
+   "aggeffort": 0.08,
+   "nuit": 0.05,
+   "douleurcou": 0.4,
+   "sommeilcourt": 0.4,
+   "insomnie": 0.25,
+   "anxiete": 0.3,
+   "humeur": 0.12,
+   "concentr": 0.3,
+   "vertige": 0.08,
+   "faiblessecote": 0.01,
+   "visagetombe": 0.01,
+   "parole": 0.01,
+   "confus": 0.01,
+   "purpura": 0.01,
+   "choccrane": 0.02,
+   "yeuxsecs": 0.2,
+   "duree10": 0.1,
+   "vomis": 0.03
+  },
+  "a": "Détends-toi : un peu de repos, de la chaleur sur la nuque, quelques étirements doux et de l'eau. Essaie de dormir assez.",
+  "m": "Vois ton médecin si ça revient souvent ou dure des semaines. Si la douleur est violente et nouvelle, ou avec fièvre, nuque raide ou faiblesse, appelle le 15.",
+  "src": "HAS ; NICE CKS Tension-type headache ; Ameli ; International Headache Society (ICHD-3)",
+  "age": [
+   [
+    0,
+    6,
+    0.1
+   ],
+   [
+    6,
+    12,
+    0.6
+   ],
+   [
+    12,
+    60,
+    1.2
+   ],
+   [
+    60,
+    120,
+    0.6
+   ]
+  ],
+  "sexe": {
+   "F": 1.1,
+   "M": 0.9
+  },
+  "risk": {
+   "depression_atcd": 1.8,
+   "sedentaire": 1.2
+  }
+ },
+ "meningite": {
+  "s": {
+   "tete": 0.95,
+   "fievre": 0.92,
+   "fievre39": 0.7,
+   "nuque": 0.7,
+   "lumiere": 0.7,
+   "nausee": 0.75,
+   "vomis": 0.55,
+   "purpura": 0.25,
+   "confus": 0.3,
+   "somnolent": 0.3,
+   "debut": 0.55,
+   "progress": 0.45,
+   "frissons": 0.7,
+   "courba": 0.5,
+   "fatigue": 0.8,
+   "convulsion": 0.1,
+   "tetecoup": 0.03,
+   "tetecasque": 0.2,
+   "tetepulsat": 0.3,
+   "tetecote": 0.1,
+   "aura": 0.01,
+   "faiblessecote": 0.1,
+   "vuedouble": 0.05,
+   "tachy": 0.5,
+   "frhaute": 0.2,
+   "hypotens": 0.15,
+   "boutons": 0.1,
+   "eruption": 0.2,
+   "contact": 0.3,
+   "collectivite": 0.3,
+   "immuno": 0.1,
+   "appetit": 0.7,
+   "nez": 0.3,
+   "toux": 0.15,
+   "gorge": 0.2,
+   "oreille": 0.15,
+   "diarrhee": 0.12,
+   "recidive": 0.03,
+   "fievrebebe": 0.15,
+   "bebemou": 0.15,
+   "pleurs": 0.1,
+   "choccrane": 0.02
+  },
+  "a": "Reste allongé au calme, ne mange ni ne bois pas trop et ne reste pas seul. Ne cherche pas à attendre que ça passe.",
+  "m": "Appelle le 15 (ou le 112) tout de suite : fièvre avec mal de tête, nuque raide ou taches violettes sont une urgence.",
+  "src": "HAS ; Santé publique France (infections invasives à méningocoque) ; SPILF (recommandations méningites) ; NICE NG240 ; Vidal",
+  "age": [
+   [
+    0,
+    1,
+    6.0
+   ],
+   [
+    1,
+    5,
+    2.5
+   ],
+   [
+    5,
+    15,
+    1.0
+   ],
+   [
+    15,
+    25,
+    2.0
+   ],
+   [
+    25,
+    60,
+    0.6
+   ],
+   [
+    60,
+    120,
+    1.0
+   ]
+  ],
+  "saison": {
+   "hiver": 1.4,
+   "printemps": 1.2,
+   "ete": 0.7,
+   "automne": 1.0
+  },
+  "risk": {
+   "immunodep": 3,
+   "alcool": 1.5
+  },
+  "inc": [
+   2,
+   10
+  ],
+  "note": "Forme bactérienne et virale confondues ; triade classique présente seulement chez environ la moitié."
+ },
+ "avc": {
+  "s": {
+   "faiblessecote": 0.8,
+   "visagetombe": 0.6,
+   "parole": 0.6,
+   "debut": 0.85,
+   "tete": 0.3,
+   "tetecoup": 0.05,
+   "tetecote": 0.1,
+   "vertige": 0.3,
+   "equilibre": 0.45,
+   "vuedouble": 0.12,
+   "visionbaisse": 0.15,
+   "fourmill": 0.4,
+   "confus": 0.3,
+   "nausee": 0.25,
+   "vomis": 0.4,
+   "perteconn": 0.1,
+   "convulsion": 0.05,
+   "somnolent": 0.15,
+   "hta140": 0.7,
+   "hta180": 0.3,
+   "fievre": 0.05,
+   "nuque": 0.04,
+   "lumiere": 0.05,
+   "hypertens": 0.6,
+   "atcdcoeur": 0.3,
+   "palpit": 0.2,
+   "fumeur": 0.4,
+   "diabeteconnu": 0.25,
+   "progress": 0.1,
+   "recidive": 0.15,
+   "contact": 0.05,
+   "toux": 0.05,
+   "gorge": 0.05,
+   "nez": 0.05,
+   "courba": 0.03,
+   "surdite": 0.05,
+   "choccrane": 0.03,
+   "anticoag": 0.1,
+   "douleurthor": 0.04
+  },
+  "a": "Note l'heure où ça a commencé, assieds-toi ou allonge-toi, ne mange ni ne bois rien et ne conduis pas. Reste avec quelqu'un.",
+  "m": "Appelle le 15 (ou le 112) tout de suite : chaque minute compte, même si ça semble s'améliorer.",
+  "src": "HAS (AVC, prise en charge précoce) ; Société française neurovasculaire ; Ameli ; Santé publique France ; OMS",
+  "age": [
+   [
+    0,
+    18,
+    0.02
+   ],
+   [
+    18,
+    40,
+    0.15
+   ],
+   [
+    40,
+    55,
+    0.7
+   ],
+   [
+    55,
+    70,
+    2.0
+   ],
+   [
+    70,
+    120,
+    4.0
+   ]
+  ],
+  "risk": {
+   "hta": 3,
+   "diabete": 1.8,
+   "cholesterol": 1.5,
+   "fumeur": 1.6,
+   "gros_fumeur": 2,
+   "cardiopathie": 2.5,
+   "fam_coeur": 1.5,
+   "obesite": 1.3,
+   "alcool": 1.3,
+   "grossesse": 1.2
+  }
+ },
+ "ait": {
+  "s": {
+   "faiblessecote": 0.5,
+   "visagetombe": 0.4,
+   "parole": 0.5,
+   "debut": 0.9,
+   "tete": 0.2,
+   "tetecote": 0.08,
+   "vertige": 0.3,
+   "equilibre": 0.3,
+   "vuedouble": 0.1,
+   "visionbaisse": 0.25,
+   "fourmill": 0.45,
+   "confus": 0.15,
+   "nausee": 0.12,
+   "vomis": 0.1,
+   "perteconn": 0.04,
+   "convulsion": 0.02,
+   "somnolent": 0.03,
+   "hta140": 0.6,
+   "hta180": 0.1,
+   "fievre": 0.03,
+   "nuque": 0.02,
+   "lumiere": 0.04,
+   "hypertens": 0.55,
+   "atcdcoeur": 0.3,
+   "palpit": 0.2,
+   "fumeur": 0.4,
+   "diabeteconnu": 0.22,
+   "progress": 0.05,
+   "recidive": 0.2,
+   "tetecoup": 0.02,
+   "contact": 0.05,
+   "toux": 0.04,
+   "gorge": 0.04,
+   "nez": 0.04,
+   "courba": 0.03,
+   "anticoag": 0.1,
+   "douleurthor": 0.04,
+   "mouches": 0.05
+  },
+  "a": "Même si les signes sont partis, ne reste pas seul. Note l'heure et la durée des signes, et ne conduis pas.",
+  "m": "Appelle le 15 (ou le 112) tout de suite : un mini-AVC peut annoncer un vrai AVC dans les heures ou jours qui suivent.",
+  "src": "HAS (AIT, prise en charge) ; Société française neurovasculaire ; NICE NG128 ; Ameli",
+  "age": [
+   [
+    0,
+    18,
+    0.02
+   ],
+   [
+    18,
+    40,
+    0.15
+   ],
+   [
+    40,
+    55,
+    0.7
+   ],
+   [
+    55,
+    70,
+    2.0
+   ],
+   [
+    70,
+    120,
+    3.5
+   ]
+  ],
+  "risk": {
+   "hta": 2.5,
+   "diabete": 1.7,
+   "cholesterol": 1.5,
+   "fumeur": 1.6,
+   "gros_fumeur": 2,
+   "cardiopathie": 2.5,
+   "fam_coeur": 1.4,
+   "obesite": 1.2,
+   "alcool": 1.2
+  },
+  "note": "Signes transitoires (< 24 h, souvent < 1 h) : la réponse oui dépend du moment de la question."
+ },
+ "hemorragiemen": {
+  "s": {
+   "tete": 0.97,
+   "tetecoup": 0.55,
+   "debut": 0.9,
+   "nuque": 0.5,
+   "vomis": 0.55,
+   "nausee": 0.65,
+   "lumiere": 0.45,
+   "confus": 0.35,
+   "somnolent": 0.3,
+   "perteconn": 0.25,
+   "convulsion": 0.1,
+   "faiblessecote": 0.35,
+   "visagetombe": 0.2,
+   "parole": 0.25,
+   "vuedouble": 0.1,
+   "hta140": 0.6,
+   "hta180": 0.25,
+   "fievre": 0.15,
+   "brady": 0.1,
+   "tachy": 0.15,
+   "anticoag": 0.2,
+   "hypertens": 0.45,
+   "choccrane": 0.15,
+   "fumeur": 0.4,
+   "alcool": 0.15,
+   "tetecote": 0.2,
+   "tetepulsat": 0.15,
+   "tetecasque": 0.1,
+   "aura": 0.01,
+   "effort": 0.25,
+   "recidive": 0.03,
+   "progress": 0.05,
+   "purpura": 0.01,
+   "contact": 0.05,
+   "toux": 0.04,
+   "fievre39": 0.1
+  },
+  "a": "Allonge-toi, la tête un peu relevée, dans le calme. Ne mange ni ne bois rien, ne prends pas de médicament de ta propre initiative.",
+  "m": "Appelle le 15 (ou le 112) tout de suite : un mal de tête atroce et brutal est une urgence vitale.",
+  "src": "HAS ; Société française neurovasculaire ; Société française de médecine d'urgence (céphalées aiguës) ; NICE NG228 ; Ameli",
+  "age": [
+   [
+    0,
+    18,
+    0.05
+   ],
+   [
+    18,
+    35,
+    0.5
+   ],
+   [
+    35,
+    60,
+    2.0
+   ],
+   [
+    60,
+    120,
+    1.5
+   ]
+  ],
+  "sexe": {
+   "F": 1.2,
+   "M": 1.0
+  },
+  "risk": {
+   "hta": 2.5,
+   "fumeur": 1.8,
+   "gros_fumeur": 2,
+   "alcool": 1.6,
+   "anticoag": 3,
+   "fam_coeur": 1.3
+  },
+  "note": "Regroupe hémorragie sous-arachnoïdienne (la plus typique : coup de tonnerre) et intracérébrale (déficit)."
+ },
+ "migraineaura": {
+  "s": {
+   "tete": 0.9,
+   "aura": 0.95,
+   "tetecote": 0.7,
+   "tetepulsat": 0.65,
+   "lumiere": 0.75,
+   "nausee": 0.55,
+   "vomis": 0.2,
+   "tetecasque": 0.08,
+   "tetegrappe": 0.02,
+   "tetecoup": 0.02,
+   "nuque": 0.02,
+   "fievre": 0.03,
+   "recidive": 0.85,
+   "debut": 0.3,
+   "progress": 0.4,
+   "fatigue": 0.4,
+   "stress": 0.4,
+   "aggeffort": 0.5,
+   "nuit": 0.08,
+   "duree10": 0.04,
+   "vertige": 0.15,
+   "fourmill": 0.35,
+   "parole": 0.15,
+   "faiblessecote": 0.06,
+   "visagetombe": 0.02,
+   "vuedouble": 0.08,
+   "mouches": 0.5,
+   "visionbaisse": 0.1,
+   "confus": 0.04,
+   "purpura": 0.01,
+   "pilule": 0.35,
+   "choccrane": 0.02,
+   "sommeilcourt": 0.3,
+   "contact": 0.08,
+   "gorge": 0.04,
+   "toux": 0.04
+  },
+  "a": "Mets-toi au calme, dans le noir, et attends que l'aura passe (en général moins d'une heure). Ne conduis pas pendant ce temps.",
+  "m": "Vois ton médecin si c'est nouveau, surtout si tu prends la pilule. Si les signes durent plus d'une heure, ou avec faiblesse ou trouble de la parole, appelle le 15.",
+  "src": "HAS ; International Headache Society (ICHD-3) ; NICE CKS Migraine ; Ameli",
+  "age": [
+   [
+    0,
+    6,
+    0.1
+   ],
+   [
+    6,
+    12,
+    0.7
+   ],
+   [
+    12,
+    45,
+    1.6
+   ],
+   [
+    45,
+    60,
+    0.9
+   ],
+   [
+    60,
+    120,
+    0.3
+   ]
+  ],
+  "sexe": {
+   "F": 1.0,
+   "M": 0.5
+  },
+  "risk": {
+   "migraine_atcd": 6,
+   "fam_migraine": 2.5,
+   "depression_atcd": 1.2
+  },
+  "note": "Les symptômes d'aura (fourmillements, parole) peuvent ressembler à un AIT : le contexte (âge, installation progressive sur quelques minutes) les sépare."
+ },
+ "grappe": {
+  "s": {
+   "tete": 0.99,
+   "tetegrappe": 0.95,
+   "tetecote": 0.97,
+   "tetepulsat": 0.35,
+   "yeuxlarmes": 0.8,
+   "yeuxrouges": 0.25,
+   "nez": 0.7,
+   "lumiere": 0.4,
+   "nausee": 0.2,
+   "vomis": 0.05,
+   "aura": 0.05,
+   "tetecoup": 0.1,
+   "debut": 0.7,
+   "nuit": 0.7,
+   "recidive": 0.9,
+   "fievre": 0.02,
+   "nuque": 0.02,
+   "fumeur": 0.75,
+   "alcool": 0.35,
+   "stress": 0.3,
+   "fatigue": 0.2,
+   "aggeffort": 0.1,
+   "tetecasque": 0.03,
+   "duree10": 0.1,
+   "progress": 0.05,
+   "oeildouleur": 0.2,
+   "epistaxis": 0.02,
+   "visionbaisse": 0.02,
+   "faiblessecote": 0.01,
+   "visagetombe": 0.02,
+   "confus": 0.01,
+   "purpura": 0.01,
+   "toux": 0.04,
+   "gorge": 0.03,
+   "contact": 0.05,
+   "saison": 0.3,
+   "sommeilcourt": 0.3,
+   "choccrane": 0.02
+  },
+  "a": "Respire de l'air frais, assieds-toi et évite l'alcool pendant les périodes de crises. Note l'heure de chaque crise.",
+  "m": "Vois ton médecin rapidement : il existe des traitements qui soulagent bien. Si c'est la pire douleur de ta vie d'un coup, appelle le 15.",
+  "src": "HAS ; International Headache Society (ICHD-3) ; NICE CKS Cluster headache ; Ameli",
+  "age": [
+   [
+    0,
+    15,
+    0.03
+   ],
+   [
+    15,
+    25,
+    0.7
+   ],
+   [
+    25,
+    55,
+    1.8
+   ],
+   [
+    55,
+    70,
+    1.0
+   ],
+   [
+    70,
+    120,
+    0.4
+   ]
+  ],
+  "sexe": {
+   "F": 0.35,
+   "M": 1.5
+  },
+  "saison": {
+   "hiver": 1.2,
+   "printemps": 1.1,
+   "ete": 0.8,
+   "automne": 1.3
+  },
+  "risk": {
+   "fumeur": 2.5,
+   "gros_fumeur": 3,
+   "alcool": 1.3
+  }
+ },
+ "vppb": {
+  "s": {
+   "vertige": 0.99,
+   "vertigepos": 0.95,
+   "debut": 0.6,
+   "nausee": 0.5,
+   "vomis": 0.2,
+   "recidive": 0.45,
+   "tete": 0.1,
+   "lumiere": 0.03,
+   "surdite": 0.03,
+   "acouphene": 0.05,
+   "oreille": 0.03,
+   "equilibre": 0.35,
+   "vertigedebout": 0.35,
+   "faiblessecote": 0.01,
+   "visagetombe": 0.01,
+   "parole": 0.01,
+   "vuedouble": 0.02,
+   "fourmill": 0.04,
+   "fievre": 0.03,
+   "nuque": 0.01,
+   "perteconn": 0.02,
+   "malaise": 0.12,
+   "choccrane": 0.08,
+   "nez": 0.12,
+   "toux": 0.08,
+   "gorge": 0.05,
+   "contact": 0.1,
+   "duree10": 0.15,
+   "progress": 0.15,
+   "anxiete": 0.2,
+   "nuit": 0.4,
+   "tachy": 0.04,
+   "hta140": 0.15,
+   "palpit": 0.05,
+   "fatigue": 0.25
+  },
+  "a": "Évite les mouvements brusques de la tête et lève-toi lentement. Assieds-toi dès que ça tourne pour ne pas tomber.",
+  "m": "Vois ton médecin : des manœuvres simples faites par un professionnel guérissent souvent vite. Si tu as aussi une faiblesse, une parole gênée ou un mal de tête violent, appelle le 15.",
+  "src": "HAS ; NICE CKS Vertigo ; Ameli ; Société française d'ORL (VPPB)",
+  "age": [
+   [
+    0,
+    15,
+    0.03
+   ],
+   [
+    15,
+    40,
+    0.4
+   ],
+   [
+    40,
+    60,
+    1.5
+   ],
+   [
+    60,
+    120,
+    2.2
+   ]
+  ],
+  "sexe": {
+   "F": 1.5,
+   "M": 1.0
+  },
+  "risk": {
+   "migraine_atcd": 1.5,
+   "depression_atcd": 1.0
+  }
+ },
+ "nevritevest": {
+  "s": {
+   "vertige": 0.99,
+   "vertigepos": 0.3,
+   "debut": 0.6,
+   "progress": 0.35,
+   "nausee": 0.85,
+   "vomis": 0.55,
+   "equilibre": 0.9,
+   "tete": 0.15,
+   "surdite": 0.03,
+   "acouphene": 0.06,
+   "oreille": 0.04,
+   "fievre": 0.12,
+   "nez": 0.4,
+   "gorge": 0.3,
+   "toux": 0.2,
+   "contact": 0.3,
+   "courba": 0.15,
+   "fatigue": 0.5,
+   "faiblessecote": 0.01,
+   "visagetombe": 0.01,
+   "parole": 0.01,
+   "vuedouble": 0.03,
+   "fourmill": 0.03,
+   "nuque": 0.01,
+   "lumiere": 0.04,
+   "recidive": 0.05,
+   "duree10": 0.1,
+   "perteconn": 0.02,
+   "malaise": 0.12,
+   "hta140": 0.15,
+   "anxiete": 0.3,
+   "choccrane": 0.02,
+   "nuit": 0.4,
+   "saison": 0.1,
+   "tachy": 0.1
+  },
+  "a": "Reste allongé au calme dans une pièce sombre, les yeux sur un point fixe, et bois par petites gorgées. Lève-toi très doucement.",
+  "m": "Vois ton médecin dans les jours qui viennent. Si tu as aussi une faiblesse, une bouche de travers, une parole gênée ou un mal de tête violent, appelle le 15.",
+  "src": "HAS ; NICE CKS Vertigo ; Société française d'ORL ; Ameli",
+  "age": [
+   [
+    0,
+    15,
+    0.05
+   ],
+   [
+    15,
+    30,
+    0.5
+   ],
+   [
+    30,
+    60,
+    1.5
+   ],
+   [
+    60,
+    120,
+    1.0
+   ]
+  ],
+  "saison": {
+   "hiver": 1.2,
+   "printemps": 1.3,
+   "ete": 0.8,
+   "automne": 1.0
+  },
+  "risk": {
+   "migraine_atcd": 1.0
+  },
+  "note": "Vertige continu de plusieurs jours sans signe d'oreille ; l'AVC du cervelet doit rester une piste chez le sujet à risque."
+ },
+ "meniere": {
+  "s": {
+   "vertige": 0.95,
+   "vertigepos": 0.1,
+   "acouphene": 0.85,
+   "surdite": 0.75,
+   "oreille": 0.35,
+   "nausee": 0.7,
+   "vomis": 0.45,
+   "debut": 0.8,
+   "recidive": 0.9,
+   "equilibre": 0.6,
+   "tete": 0.2,
+   "lumiere": 0.05,
+   "fievre": 0.02,
+   "otorrhee": 0.01,
+   "nez": 0.1,
+   "gorge": 0.04,
+   "toux": 0.04,
+   "faiblessecote": 0.01,
+   "visagetombe": 0.01,
+   "parole": 0.01,
+   "vuedouble": 0.02,
+   "fourmill": 0.04,
+   "nuque": 0.01,
+   "perteconn": 0.02,
+   "malaise": 0.12,
+   "stress": 0.35,
+   "anxiete": 0.35,
+   "fatigue": 0.4,
+   "duree10": 0.35,
+   "progress": 0.05,
+   "contact": 0.05,
+   "choccrane": 0.02,
+   "hta140": 0.15,
+   "voyage": 0.02
+  },
+  "a": "Allonge-toi au calme pendant la crise et lève-toi lentement après. Limite le sel, le café et l'alcool.",
+  "m": "Vois ton médecin, qui pourra faire tester ton audition. Si tu perds l'audition d'un coup, consulte dans les 24 heures.",
+  "src": "HAS ; NICE CKS Ménière's disease ; Société française d'ORL ; Orphanet",
+  "age": [
+   [
+    0,
+    20,
+    0.05
+   ],
+   [
+    20,
+    40,
+    0.7
+   ],
+   [
+    40,
+    60,
+    2.0
+   ],
+   [
+    60,
+    120,
+    1.2
+   ]
+  ],
+  "sexe": {
+   "F": 1.2,
+   "M": 1.0
+  },
+  "risk": {
+   "migraine_atcd": 1.5
+  }
+ }
+}

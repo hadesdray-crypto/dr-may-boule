@@ -1,0 +1,122 @@
+[
+ {
+  "id": "allergiemedoc",
+  "n": "Allergie à un médicament",
+  "c": "",
+  "fam": "peau",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "piqinsecte",
+  "n": "Piqûres d'insectes",
+  "c": "",
+  "fam": "peau",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.03,
+  "traumato": false
+ },
+ {
+  "id": "erysipele",
+  "n": "Érysipèle (infection de la peau)",
+  "c": "",
+  "fam": "peau",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.004,
+  "traumato": false
+ },
+ {
+  "id": "abces",
+  "n": "Abcès de la peau",
+  "c": "",
+  "fam": "peau",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "verrues",
+  "n": "Verrues",
+  "c": "",
+  "fam": "peau",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.02,
+  "traumato": false
+ },
+ {
+  "id": "molluscum",
+  "n": "Molluscum contagiosum",
+  "c": "",
+  "fam": "peau",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.006,
+  "traumato": false
+ },
+ {
+  "id": "dermcontact",
+  "n": "Eczéma de contact",
+  "c": "",
+  "fam": "peau",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.03,
+  "traumato": false
+ },
+ {
+  "id": "alopecie",
+  "n": "Chute de cheveux",
+  "c": "",
+  "fam": "peau",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "pityriasis",
+  "n": "Pityriasis rosé",
+  "c": "",
+  "fam": "peau",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.004,
+  "traumato": false
+ },
+ {
+  "id": "morsure",
+  "n": "Morsure d'animal",
+  "c": "",
+  "fam": "peau",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "tiquepiq",
+  "n": "Piqûre de tique",
+  "c": "",
+  "fam": "peau",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "panaris",
+  "n": "Panaris (infection du doigt)",
+  "c": "",
+  "fam": "peau",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ }
+]

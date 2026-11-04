@@ -1,0 +1,112 @@
+[
+ {
+  "id": "cystite",
+  "n": "Infection urinaire (cystite)",
+  "c": "GC00",
+  "fam": "uro-genital",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.04,
+  "traumato": false
+ },
+ {
+  "id": "colique_rein",
+  "n": "Colique néphrétique (calcul du rein)",
+  "c": "",
+  "fam": "uro-genital",
+  "urg": "urgences",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "pyelo",
+  "n": "Pyélonéphrite (infection du rein)",
+  "c": "",
+  "fam": "uro-genital",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.006,
+  "traumato": false
+ },
+ {
+  "id": "prostatite",
+  "n": "Prostatite",
+  "c": "",
+  "fam": "uro-genital",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.003,
+  "traumato": false
+ },
+ {
+  "id": "epididymite",
+  "n": "Épididymite",
+  "c": "",
+  "fam": "uro-genital",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.004,
+  "traumato": false
+ },
+ {
+  "id": "torsion",
+  "n": "Torsion du testicule",
+  "c": "",
+  "fam": "uro-genital",
+  "urg": "urgences",
+  "grave": true,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "istbact",
+  "n": "IST fréquente (chlamydia, gonocoque)",
+  "c": "",
+  "fam": "uro-genital",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.008,
+  "traumato": false
+ },
+ {
+  "id": "herpesgen",
+  "n": "Herpès génital",
+  "c": "",
+  "fam": "uro-genital",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.004,
+  "traumato": false
+ },
+ {
+  "id": "balanite",
+  "n": "Balanite (irritation du gland)",
+  "c": "",
+  "fam": "uro-genital",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.006,
+  "traumato": false
+ },
+ {
+  "id": "retenturine",
+  "n": "Rétention d'urine",
+  "c": "",
+  "fam": "uro-genital",
+  "urg": "urgences",
+  "grave": false,
+  "p": 0.002,
+  "traumato": false
+ },
+ {
+  "id": "incontinence",
+  "n": "Fuites urinaires",
+  "c": "",
+  "fam": "uro-genital",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ }
+]

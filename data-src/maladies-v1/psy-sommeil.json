@@ -1,0 +1,690 @@
+{
+ "anxiete": {
+  "s": {
+   "anxiete": 0.95,
+   "stress": 0.8,
+   "insomnie": 0.6,
+   "humeur": 0.3,
+   "palpit": 0.35,
+   "fatigue": 0.5,
+   "concentr": 0.5,
+   "panique": 0.15,
+   "epuisement": 0.3,
+   "nausee": 0.2,
+   "ventre": 0.3,
+   "diarrhee": 0.12,
+   "tete": 0.4,
+   "tetecasque": 0.25,
+   "tachy": 0.12,
+   "souffle": 0.2,
+   "fourmill": 0.12,
+   "idees": 0.05,
+   "fievre": 0.03,
+   "toux": 0.06,
+   "sommeilcourt": 0.45,
+   "debut": 0.1,
+   "progress": 0.5,
+   "duree10": 0.7,
+   "recidive": 0.4,
+   "sommeiltrop": 0.05,
+   "alcool": 0.1,
+   "douleurthor": 0.08,
+   "vertige": 0.12,
+   "crampes": 0.1,
+   "amaigri": 0.08,
+   "appetit": 0.25,
+   "tremblement": 0.05,
+   "contact": 0.2
+  },
+  "a": "Respire lentement et profondément quelques minutes. Marche, bouge, parle à quelqu'un de confiance et évite trop de café et d'alcool.",
+  "m": "Vois ton médecin si ça dure ou si ça gâche ton quotidien : il existe de vraies aides. Si tu as des idées noires, appelle le 3114 (gratuit, 24h/24).",
+  "src": "HAS ; NICE CKS ; Ameli ; Santé publique France ; Inserm ; DSM-5",
+  "age": [
+   [
+    0,
+    6,
+    0.3
+   ],
+   [
+    6,
+    12,
+    0.8
+   ],
+   [
+    12,
+    25,
+    1.4
+   ],
+   [
+    25,
+    60,
+    1.2
+   ],
+   [
+    60,
+    120,
+    0.8
+   ]
+  ],
+  "sexe": {
+   "F": 1.3,
+   "M": 0.8
+  },
+  "risk": {
+   "depression_atcd": 4,
+   "alcool": 1.5
+  },
+  "note": "Fréquence estimée."
+ },
+ "panique": {
+  "s": {
+   "panique": 0.97,
+   "palpit": 0.85,
+   "tachy": 0.6,
+   "souffle": 0.7,
+   "anxiete": 0.65,
+   "stress": 0.5,
+   "debut": 0.85,
+   "fourmill": 0.4,
+   "douleurthor": 0.35,
+   "vertige": 0.3,
+   "sueursfroides": 0.3,
+   "malaise": 0.12,
+   "nausee": 0.3,
+   "tremblement": 0.1,
+   "recidive": 0.55,
+   "progress": 0.08,
+   "fievre": 0.02,
+   "toux": 0.04,
+   "spo2bas": 0.02,
+   "cyanose": 0.01,
+   "frhaute": 0.3,
+   "tete": 0.25,
+   "duree10": 0.15,
+   "humeur": 0.2,
+   "insomnie": 0.3,
+   "aggeffort": 0.1,
+   "douleureffort": 0.04,
+   "douleurecras": 0.1,
+   "atcdcoeur": 0.05,
+   "perteconn": 0.03,
+   "soufflebrutal": 0.2
+  },
+  "a": "Pose-toi, assieds-toi et respire doucement : inspire 4 secondes, souffle 6 secondes. La crise passe toute seule en quelques minutes.",
+  "m": "Si c'est la première fois, ou si la douleur dans la poitrine est forte ou pèse comme un étau, appelle le 15. Sinon parles-en à ton médecin si ça revient.",
+  "src": "HAS ; NICE CKS ; Ameli ; Santé publique France ; Inserm ; DSM-5",
+  "age": [
+   [
+    0,
+    12,
+    0.2
+   ],
+   [
+    12,
+    18,
+    0.9
+   ],
+   [
+    18,
+    45,
+    1.6
+   ],
+   [
+    45,
+    65,
+    0.9
+   ],
+   [
+    65,
+    120,
+    0.3
+   ]
+  ],
+  "sexe": {
+   "F": 1.5,
+   "M": 0.7
+  },
+  "risk": {
+   "depression_atcd": 3,
+   "fumeur": 1.2
+  },
+  "note": "La première crise doit toujours faire écarter une cause cardiaque ou respiratoire."
+ },
+ "depression": {
+  "s": {
+   "humeur": 0.97,
+   "fatigue": 0.8,
+   "appetit": 0.55,
+   "amaigri": 0.3,
+   "prisepoids": 0.15,
+   "insomnie": 0.65,
+   "sommeiltrop": 0.2,
+   "concentr": 0.65,
+   "idees": 0.3,
+   "anxiete": 0.5,
+   "stress": 0.5,
+   "memoire": 0.2,
+   "progress": 0.8,
+   "duree10": 0.9,
+   "debut": 0.05,
+   "epuisement": 0.4,
+   "tete": 0.3,
+   "douleurdiffuse": 0.15,
+   "ventre": 0.2,
+   "sommeilcourt": 0.5,
+   "fievre": 0.02,
+   "toux": 0.04,
+   "recidive": 0.4,
+   "alcool": 0.2,
+   "lenteur": 0.1,
+   "constip": 0.2,
+   "nuit": 0.2,
+   "palpit": 0.1,
+   "panique": 0.1,
+   "saison": 0.1
+  },
+  "a": "Garde un rythme simple : lever à heure fixe, sortir un peu chaque jour, marcher. Parle de ce que tu ressens à quelqu'un en qui tu as confiance.",
+  "m": "Prends rendez-vous avec ton médecin : la dépression se soigne bien. Si tu penses à disparaître ou à te faire du mal, appelle le 3114 (24h/24) ou le 15.",
+  "src": "HAS ; NICE CKS ; Ameli ; Santé publique France ; Inserm ; DSM-5",
+  "age": [
+   [
+    0,
+    10,
+    0.15
+   ],
+   [
+    10,
+    18,
+    0.9
+   ],
+   [
+    18,
+    65,
+    1.2
+   ],
+   [
+    65,
+    120,
+    1.1
+   ]
+  ],
+  "sexe": {
+   "F": 1.6,
+   "M": 0.7
+  },
+  "risk": {
+   "depression_atcd": 6,
+   "alcool": 1.8,
+   "thyroide": 1.5,
+   "diabete": 1.3
+  },
+  "note": "p du lot = consultation globale."
+ },
+ "burnout": {
+  "s": {
+   "epuisement": 0.97,
+   "fatigue": 0.9,
+   "stress": 0.9,
+   "insomnie": 0.65,
+   "concentr": 0.7,
+   "humeur": 0.5,
+   "anxiete": 0.55,
+   "tete": 0.45,
+   "memoire": 0.35,
+   "appetit": 0.25,
+   "idees": 0.08,
+   "ventre": 0.3,
+   "palpit": 0.2,
+   "douleurdos": 0.3,
+   "progress": 0.85,
+   "duree10": 0.9,
+   "debut": 0.04,
+   "sommeilcourt": 0.5,
+   "fievre": 0.02,
+   "toux": 0.04,
+   "amaigri": 0.1,
+   "sommeiltrop": 0.1,
+   "vertige": 0.12,
+   "nausee": 0.15,
+   "alcool": 0.12,
+   "panique": 0.08,
+   "nuit": 0.2,
+   "recidive": 0.15
+  },
+  "a": "Fais de vraies pauses, dors à heures régulières et coupe le travail le soir et le week-end. Dis ce qui ne va pas à une personne de confiance.",
+  "m": "Consulte ton médecin (ou le médecin du travail) pour parler d'un arrêt et d'un suivi. Si tu as des idées noires, appelle le 3114 (24h/24).",
+  "src": "HAS ; NICE CKS ; Ameli ; Santé publique France ; Inserm ; DSM-5",
+  "age": [
+   [
+    0,
+    18,
+    0.05
+   ],
+   [
+    18,
+    25,
+    0.8
+   ],
+   [
+    25,
+    60,
+    1.4
+   ],
+   [
+    60,
+    120,
+    0.5
+   ]
+  ],
+  "sexe": {
+   "F": 1.2,
+   "M": 0.9
+  },
+  "risk": {
+   "depression_atcd": 2.5
+  },
+  "note": "Pas une maladie codée DSM ; profil proche de la dépression, distingué par le lien au travail."
+ },
+ "insomnie": {
+  "s": {
+   "insomnie": 0.98,
+   "sommeilcourt": 0.7,
+   "fatigue": 0.6,
+   "concentr": 0.55,
+   "stress": 0.6,
+   "anxiete": 0.45,
+   "humeur": 0.25,
+   "tete": 0.25,
+   "epuisement": 0.25,
+   "sommeiltrop": 0.2,
+   "ronfle": 0.08,
+   "apnees": 0.02,
+   "jambesagit": 0.1,
+   "nuit": 0.3,
+   "duree10": 0.9,
+   "progress": 0.7,
+   "debut": 0.05,
+   "fievre": 0.02,
+   "toux": 0.04,
+   "alcool": 0.15,
+   "idees": 0.04,
+   "appetit": 0.1,
+   "palpit": 0.1,
+   "surpoids": 0.25,
+   "memoire": 0.15,
+   "medocnew": 0.1
+  },
+  "a": "Couche-toi et lève-toi à heures fixes, évite les écrans, le café et l'alcool le soir, et garde ta chambre fraîche et calme.",
+  "m": "Si ça dure depuis plus de 3 semaines, parles-en à ton médecin : il y a des méthodes efficaces sans médicament. Évite de te soigner seul avec des somnifères.",
+  "src": "HAS ; NICE CKS ; Ameli ; Inserm (Institut national du sommeil) ; Santé publique France",
+  "age": [
+   [
+    0,
+    5,
+    0.2
+   ],
+   [
+    5,
+    18,
+    0.5
+   ],
+   [
+    18,
+    60,
+    1.1
+   ],
+   [
+    60,
+    120,
+    1.5
+   ]
+  ],
+  "sexe": {
+   "F": 1.4,
+   "M": 0.8
+  },
+  "risk": {
+   "depression_atcd": 2.5,
+   "alcool": 1.3
+  }
+ },
+ "apnee": {
+  "s": {
+   "ronfle": 0.9,
+   "apnees": 0.55,
+   "fatigue": 0.75,
+   "sommeiltrop": 0.7,
+   "tete": 0.35,
+   "concentr": 0.5,
+   "insomnie": 0.35,
+   "nuit": 0.4,
+   "pipinuit": 0.4,
+   "surpoids": 0.7,
+   "hta140": 0.45,
+   "hypertens": 0.4,
+   "sedentaire": 0.35,
+   "humeur": 0.2,
+   "memoire": 0.25,
+   "reflux": 0.25,
+   "alcool": 0.25,
+   "fievre": 0.02,
+   "toux": 0.06,
+   "progress": 0.9,
+   "duree10": 0.9,
+   "debut": 0.03,
+   "stress": 0.2,
+   "epuisement": 0.2,
+   "sommeilcourt": 0.3,
+   "maigre": 0.02,
+   "douleurthor": 0.04,
+   "souffle": 0.1,
+   "palpit": 0.15
+  },
+  "a": "Évite l'alcool et les somnifères le soir, dors sur le côté et essaie de perdre du poids si tu es en surpoids.",
+  "m": "Parles-en à ton médecin : un examen du sommeil permet de confirmer la piste. Si tu t'endors en conduisant, arrête de conduire jusqu'à avis médical.",
+  "src": "HAS ; NICE CKS ; Ameli ; Société française de recherche et médecine du sommeil ; Inserm",
+  "age": [
+   [
+    0,
+    3,
+    0.3
+   ],
+   [
+    3,
+    10,
+    0.4
+   ],
+   [
+    10,
+    30,
+    0.3
+   ],
+   [
+    30,
+    50,
+    1.4
+   ],
+   [
+    50,
+    75,
+    2.0
+   ],
+   [
+    75,
+    120,
+    1.3
+   ]
+  ],
+  "sexe": {
+   "M": 1.8,
+   "F": 0.6
+  },
+  "risk": {
+   "obesite": 4,
+   "surpoids": 2,
+   "hta": 2,
+   "fumeur": 1.3,
+   "alcool": 1.4
+  }
+ },
+ "tdah": {
+  "s": {
+   "concentr": 0.97,
+   "stress": 0.35,
+   "anxiete": 0.35,
+   "humeur": 0.3,
+   "insomnie": 0.45,
+   "fatigue": 0.3,
+   "memoire": 0.3,
+   "sommeiltrop": 0.1,
+   "progress": 0.9,
+   "duree10": 0.95,
+   "debut": 0.03,
+   "recidive": 0.5,
+   "epuisement": 0.15,
+   "fievre": 0.01,
+   "toux": 0.03,
+   "tete": 0.15,
+   "collectivite": 0.4,
+   "sommeilcourt": 0.3,
+   "idees": 0.05,
+   "panique": 0.05,
+   "jambesagit": 0.15,
+   "appetit": 0.1,
+   "absences": 0.1,
+   "alcool": 0.1,
+   "contact": 0.1,
+   "amaigri": 0.03
+  },
+  "a": "Fais des listes, des pauses courtes, bouge régulièrement et organise ton espace. Dors à heures fixes.",
+  "m": "Parles-en à ton médecin : le TDAH se repère par une consultation spécialisée, souvent depuis l'enfance. Ne te soigne pas seul.",
+  "src": "HAS (recommandations TDAH) ; NICE CKS ; Ameli ; Inserm ; DSM-5",
+  "age": [
+   [
+    0,
+    4,
+    0.1
+   ],
+   [
+    4,
+    18,
+    2.5
+   ],
+   [
+    18,
+    40,
+    1.0
+   ],
+   [
+    40,
+    120,
+    0.4
+   ]
+  ],
+  "sexe": {
+   "M": 1.8,
+   "F": 0.7
+  },
+  "note": "Fréquence moindre à l'âge adulte (sous-diagnostic)."
+ },
+ "detresse": {
+  "s": {
+   "idees": 0.9,
+   "humeur": 0.95,
+   "anxiete": 0.6,
+   "insomnie": 0.7,
+   "appetit": 0.6,
+   "amaigri": 0.35,
+   "fatigue": 0.7,
+   "concentr": 0.65,
+   "stress": 0.8,
+   "epuisement": 0.45,
+   "alcool": 0.3,
+   "panique": 0.2,
+   "confus": 0.1,
+   "progress": 0.6,
+   "debut": 0.15,
+   "duree10": 0.75,
+   "sommeilcourt": 0.6,
+   "fievre": 0.02,
+   "toux": 0.03,
+   "recidive": 0.3,
+   "sommeiltrop": 0.1,
+   "tete": 0.25,
+   "palpit": 0.15,
+   "nausee": 0.15,
+   "medocnew": 0.1,
+   "voyage": 0.01
+  },
+  "a": "Ne reste pas seul : parle tout de suite à quelqu'un de proche, et éloigne-toi de tout ce qui pourrait te mettre en danger. Tu peux appeler le 3114, c'est gratuit et il répond 24h/24.",
+  "m": "Appelle le 3114 (numéro national de prévention du suicide, 24h/24) ou le 15 (ou le 112) tout de suite. Si tu es en danger immédiat, appelle le 15.",
+  "src": "3114 (prévention du suicide, Santé publique France) ; HAS ; Ameli ; Inserm ; OMS",
+  "age": [
+   [
+    0,
+    10,
+    0.1
+   ],
+   [
+    10,
+    15,
+    0.6
+   ],
+   [
+    15,
+    25,
+    1.6
+   ],
+   [
+    25,
+    65,
+    1.0
+   ],
+   [
+    65,
+    120,
+    1.3
+   ]
+  ],
+  "risk": {
+   "depression_atcd": 6,
+   "alcool": 2
+  },
+  "note": "Estimation prudente : urgence à ne pas rater, orientation 3114/15, aucune méthode décrite."
+ },
+ "jambesimp": {
+  "s": {
+   "jambesagit": 0.97,
+   "insomnie": 0.6,
+   "nuit": 0.45,
+   "fourmill": 0.4,
+   "fatigue": 0.45,
+   "sommeilcourt": 0.45,
+   "sedentaire": 0.35,
+   "crampes": 0.25,
+   "concentr": 0.3,
+   "humeur": 0.2,
+   "stress": 0.3,
+   "pale": 0.1,
+   "grossesse": 0.15,
+   "progress": 0.85,
+   "duree10": 0.9,
+   "debut": 0.03,
+   "fievre": 0.01,
+   "toux": 0.03,
+   "oedemejambes": 0.05,
+   "jambeunique": 0.01,
+   "claudication": 0.04,
+   "douleurarticul": 0.1,
+   "douleurdos": 0.15,
+   "medocnew": 0.12,
+   "tremblement": 0.05,
+   "recidive": 0.5,
+   "ronfle": 0.12
+  },
+  "a": "Marche un peu ou étire tes jambes le soir, masse tes mollets et évite le café, le tabac et l'alcool en fin de journée.",
+  "m": "Parles-en à ton médecin si ça gâche ton sommeil : une prise de sang peut chercher un manque de fer, souvent en cause.",
+  "src": "HAS ; NICE CKS ; Ameli ; Inserm ; Société française de recherche et médecine du sommeil",
+  "age": [
+   [
+    0,
+    10,
+    0.1
+   ],
+   [
+    10,
+    30,
+    0.4
+   ],
+   [
+    30,
+    50,
+    1.0
+   ],
+   [
+    50,
+    120,
+    1.8
+   ]
+  ],
+  "sexe": {
+   "F": 1.6,
+   "M": 0.7
+  },
+  "risk": {
+   "grossesse": 2.5,
+   "diabete": 1.3
+  }
+ },
+ "alcoolabus": {
+  "s": {
+   "alcool": 0.97,
+   "insomnie": 0.45,
+   "stress": 0.5,
+   "humeur": 0.45,
+   "anxiete": 0.45,
+   "fatigue": 0.5,
+   "tremblement": 0.25,
+   "nausee": 0.3,
+   "reflux": 0.3,
+   "ventre": 0.3,
+   "diarrhee": 0.15,
+   "tete": 0.3,
+   "concentr": 0.4,
+   "memoire": 0.25,
+   "appetit": 0.3,
+   "amaigri": 0.12,
+   "prisepoids": 0.2,
+   "hta140": 0.3,
+   "sueursnuit": 0.1,
+   "jaunisse": 0.03,
+   "vomisang": 0.02,
+   "idees": 0.1,
+   "progress": 0.9,
+   "duree10": 0.9,
+   "debut": 0.03,
+   "fievre": 0.02,
+   "toux": 0.06,
+   "sellesang": 0.02,
+   "vertige": 0.1,
+   "palpit": 0.2,
+   "confus": 0.05,
+   "convulsion": 0.02,
+   "fourmill": 0.12
+  },
+  "a": "Note ce que tu bois en une semaine et fixe-toi des jours sans alcool. Parle-en à une personne de confiance.",
+  "m": "Parle-en à ton médecin ou appelle Alcool Info Service (0 980 980 930, gratuit, anonyme). Ne stoppe pas brutalement seul si tu bois beaucoup chaque jour : demande conseil. Si tu trembles, es confus ou fais une convulsion, appelle le 15.",
+  "src": "HAS ; NICE CKS ; Ameli ; Santé publique France ; Addictions France ; OMS",
+  "age": [
+   [
+    0,
+    15,
+    0.02
+   ],
+   [
+    15,
+    18,
+    0.3
+   ],
+   [
+    18,
+    65,
+    1.2
+   ],
+   [
+    65,
+    120,
+    0.9
+   ]
+  ],
+  "sexe": {
+   "M": 2.0,
+   "F": 0.6
+  },
+  "risk": {
+   "alcool": 8,
+   "depression_atcd": 1.8,
+   "fumeur": 1.5
+  }
+ }
+}

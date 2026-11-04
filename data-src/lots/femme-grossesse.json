@@ -1,0 +1,152 @@
+[
+ {
+  "id": "vaginose",
+  "n": "Vaginose bactérienne",
+  "c": "",
+  "fam": "femme-grossesse",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.015,
+  "traumato": false
+ },
+ {
+  "id": "mycosevag",
+  "n": "Mycose vaginale",
+  "c": "",
+  "fam": "femme-grossesse",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.03,
+  "traumato": false
+ },
+ {
+  "id": "endometriose",
+  "n": "Endométriose",
+  "c": "",
+  "fam": "femme-grossesse",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "sopk",
+  "n": "Syndrome des ovaires polykystiques",
+  "c": "",
+  "fam": "femme-grossesse",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "dysmenorrhee",
+  "n": "Règles douloureuses",
+  "c": "",
+  "fam": "femme-grossesse",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.04,
+  "traumato": false
+ },
+ {
+  "id": "menorragie",
+  "n": "Règles très abondantes",
+  "c": "",
+  "fam": "femme-grossesse",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "kysteovaire",
+  "n": "Kyste de l'ovaire",
+  "c": "",
+  "fam": "femme-grossesse",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.008,
+  "traumato": false
+ },
+ {
+  "id": "infpelv",
+  "n": "Infection pelvienne (annexite)",
+  "c": "",
+  "fam": "femme-grossesse",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.004,
+  "traumato": false
+ },
+ {
+  "id": "menopause",
+  "n": "Ménopause",
+  "c": "",
+  "fam": "femme-grossesse",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.015,
+  "traumato": false
+ },
+ {
+  "id": "grossessedeb",
+  "n": "Grossesse débutante",
+  "c": "",
+  "fam": "femme-grossesse",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.03,
+  "traumato": false
+ },
+ {
+  "id": "nauseegross",
+  "n": "Nausées de grossesse",
+  "c": "",
+  "fam": "femme-grossesse",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "fausscouche",
+  "n": "Fausse couche possible",
+  "c": "",
+  "fam": "femme-grossesse",
+  "urg": "urgences",
+  "grave": false,
+  "p": 0.003,
+  "traumato": false
+ },
+ {
+  "id": "geu",
+  "n": "Grossesse extra-utérine",
+  "c": "",
+  "fam": "femme-grossesse",
+  "urg": "15",
+  "grave": true,
+  "p": 0.001,
+  "traumato": false
+ },
+ {
+  "id": "preeclampsie",
+  "n": "Pré-éclampsie (grossesse avec tension haute)",
+  "c": "",
+  "fam": "femme-grossesse",
+  "urg": "urgences",
+  "grave": true,
+  "p": 0.001,
+  "traumato": false
+ },
+ {
+  "id": "mastite",
+  "n": "Mastite (infection du sein)",
+  "c": "",
+  "fam": "femme-grossesse",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.003,
+  "traumato": false
+ }
+]

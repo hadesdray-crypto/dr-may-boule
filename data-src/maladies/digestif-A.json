@@ -1,0 +1,862 @@
+{
+ "gastro": {
+  "s": {
+   "diarrhee": 0.9,
+   "nausee": 0.8,
+   "vomis": 0.55,
+   "ventre": 0.85,
+   "ventrecrampes": 0.5,
+   "fievre": 0.4,
+   "fievre39": 0.08,
+   "fatigue": 0.45,
+   "courba": 0.2,
+   "tete": 0.25,
+   "appetit": 0.55,
+   "debut": 0.65,
+   "contact": 0.5,
+   "alimsuspect": 0.3,
+   "repascollect": 0.25,
+   "collectivite": 0.3,
+   "deshydrat": 0.12,
+   "frissons": 0.3,
+   "sellesang": 0.04,
+   "vomisang": 0.01,
+   "fid": 0.08,
+   "ventredur": 0.01,
+   "diarr2sem": 0.03,
+   "constip": 0.03,
+   "toux": 0.07,
+   "gorge": 0.06,
+   "nez": 0.08,
+   "amaigri": 0.02,
+   "jaunisse": 0.01,
+   "progress": 0.15,
+   "duree10": 0.03,
+   "voyage": 0.05,
+   "ventregonfle": 0.2
+  },
+  "a": "Bois souvent, par petites gorgées. Pour les petits, les solutés de réhydratation du pharmacien sont les plus efficaces. Lave-toi bien les mains et mange léger quand la faim revient.",
+  "m": "Vois un médecin si tu ne peux plus boire, si tu fais très peu pipi, s'il y a du sang ou si ça dure plus de 3 jours. Pour un bébé, appelle vite.",
+  "src": "HAS ; Ameli (gastro-entérite) ; Santé publique France ; NICE CKS Diarrhoea - adult's assessment",
+  "age": [
+   [
+    0,
+    2,
+    3.0
+   ],
+   [
+    2,
+    6,
+    1.8
+   ],
+   [
+    6,
+    15,
+    1.2
+   ],
+   [
+    15,
+    65,
+    0.8
+   ],
+   [
+    65,
+    120,
+    0.9
+   ]
+  ],
+  "saison": {
+   "hiver": 2,
+   "printemps": 0.9,
+   "ete": 0.8,
+   "automne": 1
+  },
+  "risk": {
+   "immunodep": 1.3
+  },
+  "inc": [
+   0,
+   3
+  ]
+ },
+ "appendicite": {
+  "s": {
+   "ventre": 0.98,
+   "fid": 0.7,
+   "nausee": 0.75,
+   "vomis": 0.5,
+   "fievre": 0.55,
+   "fievre39": 0.08,
+   "appetit": 0.85,
+   "diarrhee": 0.25,
+   "constip": 0.12,
+   "debut": 0.5,
+   "progress": 0.5,
+   "fatigue": 0.5,
+   "ventredur": 0.15,
+   "ventrecrampes": 0.25,
+   "ventrebas": 0.15,
+   "ventrehaut": 0.25,
+   "tachy": 0.25,
+   "frissons": 0.2,
+   "aggeffort": 0.4,
+   "nuit": 0.35,
+   "toux": 0.05,
+   "nez": 0.05,
+   "gorge": 0.04,
+   "pipi": 0.05,
+   "sellesang": 0.02,
+   "jaunisse": 0.01,
+   "courba": 0.05,
+   "contact": 0.15,
+   "apresrepas": 0.1,
+   "apresgras": 0.05,
+   "reflux": 0.05,
+   "ventregonfle": 0.15,
+   "duree10": 0.03,
+   "recidive": 0.05,
+   "arretgaz": 0.03
+  },
+  "a": "Reste au calme, ne mange ni ne bois rien et ne prends pas de remède contre la douleur sans avis. Ne mets pas de bouillotte sur le ventre.",
+  "m": "Va aux urgences tout de suite : une douleur en bas à droite du ventre avec nausées ou fièvre peut être une appendicite, qu'il ne faut pas laisser traîner.",
+  "src": "HAS ; Société nationale française de gastro-entérologie ; Merck Manual ; NICE CKS ; Ameli",
+  "age": [
+   [
+    0,
+    2,
+    0.1
+   ],
+   [
+    2,
+    5,
+    0.4
+   ],
+   [
+    5,
+    10,
+    1.2
+   ],
+   [
+    10,
+    30,
+    2.0
+   ],
+   [
+    30,
+    50,
+    1.0
+   ],
+   [
+    50,
+    70,
+    0.5
+   ],
+   [
+    70,
+    120,
+    0.4
+   ]
+  ],
+  "sexe": {
+   "F": 0.9,
+   "M": 1.1
+  },
+  "saison": {
+   "hiver": 1,
+   "printemps": 1,
+   "ete": 1.1,
+   "automne": 1
+  },
+  "risk": {},
+  "note": "Pic 10-30 ans ; douleur typique migre vers la fosse iliaque droite. Formes atypiques chez enfant, personne âgée, femme enceinte."
+ },
+ "reflux": {
+  "s": {
+   "reflux": 0.9,
+   "ventrehaut": 0.45,
+   "ventre": 0.5,
+   "apresrepas": 0.6,
+   "nausee": 0.25,
+   "toux": 0.2,
+   "touxnuit": 0.15,
+   "voixrauque": 0.15,
+   "gorge": 0.15,
+   "bloque": 0.08,
+   "ventregonfle": 0.3,
+   "recidive": 0.45,
+   "progress": 0.6,
+   "duree10": 0.6,
+   "douleurthor": 0.2,
+   "fievre": 0.03,
+   "diarrhee": 0.06,
+   "vomis": 0.06,
+   "vomisang": 0.01,
+   "sellenoires": 0.01,
+   "amaigri": 0.05,
+   "debut": 0.1,
+   "contact": 0.05,
+   "nuit": 0.3,
+   "constip": 0.08,
+   "fatigue": 0.12,
+   "douleurbras": 0.02,
+   "douleureffort": 0.04,
+   "alcool": 0.2,
+   "fumeur": 0.35,
+   "regurg": 0.02,
+   "jaunisse": 0.01,
+   "fid": 0.01
+  },
+  "a": "Évite les repas trop gras ou copieux le soir, l'alcool et le tabac, et ne t'allonge pas juste après manger. Surélève un peu le haut de ton lit.",
+  "m": "Vois ton médecin si ça revient souvent, si tu as du mal à avaler, si tu maigris ou si tu as des vomissements de sang ou des selles noires.",
+  "src": "HAS ; NICE CKS Dyspepsia and GORD ; Ameli (reflux) ; Vidal ; Société nationale française de gastro-entérologie",
+  "age": [
+   [
+    0,
+    2,
+    0.8
+   ],
+   [
+    2,
+    15,
+    0.4
+   ],
+   [
+    15,
+    30,
+    0.7
+   ],
+   [
+    30,
+    60,
+    1.5
+   ],
+   [
+    60,
+    120,
+    1.3
+   ]
+  ],
+  "risk": {
+   "obesite": 2,
+   "surpoids": 1.4,
+   "fumeur": 1.3,
+   "alcool": 1.3,
+   "reflux_atcd": 4,
+   "grossesse": 2
+  },
+  "saison": {
+   "hiver": 1,
+   "printemps": 1,
+   "ete": 1,
+   "automne": 1
+  },
+  "note": "Chez le nourrisson, régurgitations physiologiques fréquentes (regurg)."
+ },
+ "gastrite": {
+  "s": {
+   "ventre": 0.8,
+   "ventrehaut": 0.7,
+   "nausee": 0.5,
+   "vomis": 0.2,
+   "apresrepas": 0.5,
+   "reflux": 0.45,
+   "ventregonfle": 0.4,
+   "appetit": 0.45,
+   "fievre": 0.06,
+   "diarrhee": 0.1,
+   "vomisang": 0.04,
+   "sellenoires": 0.04,
+   "medocnew": 0.25,
+   "alcool": 0.3,
+   "stress": 0.35,
+   "fumeur": 0.35,
+   "progress": 0.5,
+   "duree10": 0.35,
+   "recidive": 0.3,
+   "debut": 0.3,
+   "nuit": 0.15,
+   "fatigue": 0.2,
+   "pale": 0.05,
+   "amaigri": 0.06,
+   "fid": 0.02,
+   "ventredur": 0.02,
+   "ventrecrampes": 0.15,
+   "jaunisse": 0.01,
+   "contact": 0.05,
+   "apresgras": 0.15,
+   "douleurbras": 0.02
+  },
+  "a": "Mange léger, en petites quantités, évite l'alcool, le tabac, le café et les plats épicés. Ne prends pas d'anti-douleurs de type aspirine ou ibuprofène sans avis.",
+  "m": "Vois un médecin si ça dure plus de 2 semaines ou revient. Si tu vomis du sang ou si tes selles sont noires, va aux urgences.",
+  "src": "HAS ; NICE CKS Dyspepsia - uninvestigated ; Ameli (gastrite) ; Vidal ; Société nationale française de gastro-entérologie",
+  "age": [
+   [
+    0,
+    5,
+    0.1
+   ],
+   [
+    5,
+    15,
+    0.4
+   ],
+   [
+    15,
+    30,
+    0.9
+   ],
+   [
+    30,
+    60,
+    1.3
+   ],
+   [
+    60,
+    120,
+    1.3
+   ]
+  ],
+  "risk": {
+   "alcool": 1.8,
+   "fumeur": 1.4,
+   "anticoag": 1.5,
+   "reflux_atcd": 2
+  },
+  "note": "Les AINS et Helicobacter pylori sont les causes principales."
+ },
+ "ulcere": {
+  "s": {
+   "ventre": 0.92,
+   "ventrehaut": 0.75,
+   "nuit": 0.45,
+   "nausee": 0.35,
+   "vomis": 0.15,
+   "apresrepas": 0.45,
+   "reflux": 0.35,
+   "ventregonfle": 0.3,
+   "appetit": 0.3,
+   "amaigri": 0.15,
+   "vomisang": 0.1,
+   "sellenoires": 0.12,
+   "pale": 0.15,
+   "fatigue": 0.3,
+   "tachy": 0.1,
+   "fievre": 0.04,
+   "diarrhee": 0.06,
+   "medocnew": 0.3,
+   "alcool": 0.3,
+   "fumeur": 0.45,
+   "stress": 0.3,
+   "recidive": 0.35,
+   "progress": 0.45,
+   "duree10": 0.45,
+   "debut": 0.2,
+   "ventredur": 0.04,
+   "fid": 0.02,
+   "malaise": 0.08,
+   "anticoag": 0.15,
+   "jaunisse": 0.01,
+   "contact": 0.03
+  },
+  "a": "Évite l'alcool, le tabac et les anti-douleurs de type aspirine ou ibuprofène. Mange léger en petites quantités.",
+  "m": "Vois vite un médecin : une douleur qui réveille la nuit en haut du ventre mérite un examen. Si tu vomis du sang, que tes selles sont noires ou que le ventre devient dur, appelle le 15.",
+  "src": "HAS ; NICE CKS Dyspepsia ; Ameli (ulcère) ; Vidal ; Société nationale française de gastro-entérologie ; Merck Manual",
+  "age": [
+   [
+    0,
+    10,
+    0.05
+   ],
+   [
+    10,
+    30,
+    0.4
+   ],
+   [
+    30,
+    50,
+    1.0
+   ],
+   [
+    50,
+    70,
+    1.6
+   ],
+   [
+    70,
+    120,
+    1.8
+   ]
+  ],
+  "sexe": {
+   "F": 0.8,
+   "M": 1.2
+  },
+  "risk": {
+   "fumeur": 1.6,
+   "alcool": 1.5,
+   "anticoag": 2,
+   "reflux_atcd": 3
+  },
+  "note": "Cause principale : H. pylori et anti-inflammatoires ; signes d'alerte : saignement, perforation."
+ },
+ "coliquehep": {
+  "s": {
+   "ventre": 0.97,
+   "ventredroit": 0.65,
+   "ventrehaut": 0.45,
+   "apresgras": 0.6,
+   "apresrepas": 0.55,
+   "nausee": 0.7,
+   "vomis": 0.4,
+   "debut": 0.6,
+   "ventrecrampes": 0.3,
+   "fievre": 0.05,
+   "frissons": 0.04,
+   "jaunisse": 0.05,
+   "sellepales": 0.03,
+   "nuit": 0.4,
+   "douleurbras": 0.2,
+   "douleurdos": 0.15,
+   "recidive": 0.4,
+   "diarrhee": 0.07,
+   "fatigue": 0.2,
+   "appetit": 0.4,
+   "ventredur": 0.04,
+   "fid": 0.04,
+   "sueursfroides": 0.1,
+   "tachy": 0.1,
+   "ventregonfle": 0.3,
+   "reflux": 0.15,
+   "toux": 0.03,
+   "contact": 0.03,
+   "duree10": 0.05,
+   "progress": 0.2,
+   "douleurthor": 0.1
+  },
+  "a": "Reste au calme et évite les repas gras. Ne prends pas de remède sans avis. Une bouillotte tiède peut soulager un peu.",
+  "m": "Vois un médecin dans la journée. Si tu as de la fièvre, la peau jaune ou une douleur qui dure plus de 6 heures, va aux urgences.",
+  "src": "HAS (lithiase biliaire) ; NICE CKS Gallstones ; Ameli ; Société nationale française de gastro-entérologie ; Merck Manual",
+  "age": [
+   [
+    0,
+    15,
+    0.1
+   ],
+   [
+    15,
+    30,
+    0.8
+   ],
+   [
+    30,
+    50,
+    1.6
+   ],
+   [
+    50,
+    75,
+    1.5
+   ],
+   [
+    75,
+    120,
+    1.2
+   ]
+  ],
+  "sexe": {
+   "F": 1.7,
+   "M": 0.6
+  },
+  "risk": {
+   "obesite": 1.8,
+   "surpoids": 1.3,
+   "calculs_atcd": 4,
+   "grossesse": 1.5,
+   "diabete": 1.3
+  },
+  "note": "Typique : douleur de plus de 30 minutes, souvent le soir après repas gras, sans fièvre."
+ },
+ "cholecystite": {
+  "s": {
+   "ventre": 0.98,
+   "ventredroit": 0.85,
+   "fievre": 0.8,
+   "fievre39": 0.2,
+   "frissons": 0.45,
+   "nausee": 0.75,
+   "vomis": 0.5,
+   "apresgras": 0.45,
+   "apresrepas": 0.4,
+   "jaunisse": 0.12,
+   "recidive": 0.35,
+   "douleurdos": 0.25,
+   "debut": 0.5,
+   "progress": 0.4,
+   "ventredur": 0.2,
+   "tachy": 0.35,
+   "appetit": 0.7,
+   "fatigue": 0.6,
+   "diarrhee": 0.12,
+   "sellepales": 0.05,
+   "confus": 0.04,
+   "hypotens": 0.05,
+   "toux": 0.04,
+   "nez": 0.04,
+   "gorge": 0.03,
+   "fid": 0.1,
+   "douleurbras": 0.2,
+   "contact": 0.05,
+   "duree10": 0.05,
+   "sueursfroides": 0.1,
+   "immuno": 0.06,
+   "diabeteconnu": 0.15
+  },
+  "a": "Reste au calme, ne mange rien et bois seulement si besoin de petites gorgées. Ne prends pas de remède sans avis.",
+  "m": "Va aux urgences aujourd'hui : douleur sous les côtes à droite avec fièvre, ça peut être une vésicule infectée. Appelle le 15 si tu as très mal, des frissons ou si tu es confus.",
+  "src": "HAS ; NICE CKS Gallstones ; Tokyo Guidelines ; Ameli ; Merck Manual",
+  "age": [
+   [
+    0,
+    15,
+    0.05
+   ],
+   [
+    15,
+    30,
+    0.4
+   ],
+   [
+    30,
+    50,
+    1.2
+   ],
+   [
+    50,
+    70,
+    1.8
+   ],
+   [
+    70,
+    120,
+    2.0
+   ]
+  ],
+  "sexe": {
+   "F": 1.3,
+   "M": 1.0
+  },
+  "risk": {
+   "calculs_atcd": 5,
+   "obesite": 1.5,
+   "diabete": 1.8,
+   "immunodep": 1.5
+  },
+  "note": "Souvent précédée de coliques hépatiques ; fièvre et douleur > 6 h."
+ },
+ "pancreatite": {
+  "s": {
+   "ventre": 0.99,
+   "ventrehaut": 0.85,
+   "nausee": 0.8,
+   "vomis": 0.6,
+   "douleurdos": 0.5,
+   "debut": 0.5,
+   "apresgras": 0.35,
+   "apresrepas": 0.35,
+   "fievre": 0.4,
+   "fievre39": 0.1,
+   "tachy": 0.45,
+   "ventredur": 0.12,
+   "ventregonfle": 0.4,
+   "alcool": 0.45,
+   "appetit": 0.6,
+   "fatigue": 0.4,
+   "jaunisse": 0.1,
+   "sueursfroides": 0.15,
+   "malaise": 0.12,
+   "hypotens": 0.12,
+   "frhaute": 0.2,
+   "diarrhee": 0.12,
+   "constip": 0.2,
+   "arretgaz": 0.05,
+   "vomisang": 0.02,
+   "sellesang": 0.01,
+   "fid": 0.05,
+   "ventredroit": 0.2,
+   "deshydrat": 0.25,
+   "toux": 0.03,
+   "nez": 0.03,
+   "contact": 0.03,
+   "duree10": 0.05,
+   "progress": 0.3
+  },
+  "a": "Reste allongé au calme, ne mange ni ne bois rien et n'avale aucun remède en attendant les secours. Pas d'alcool.",
+  "m": "Appelle le 15 (ou le 112) tout de suite : une forte douleur en haut du ventre qui traverse vers le dos, avec des vomissements, peut être une pancréatite.",
+  "src": "HAS ; NICE ; Société nationale française de gastro-entérologie ; Merck Manual ; Ameli",
+  "age": [
+   [
+    0,
+    15,
+    0.1
+   ],
+   [
+    15,
+    30,
+    0.6
+   ],
+   [
+    30,
+    60,
+    1.5
+   ],
+   [
+    60,
+    120,
+    1.4
+   ]
+  ],
+  "sexe": {
+   "F": 0.8,
+   "M": 1.2
+  },
+  "risk": {
+   "alcool": 4,
+   "calculs_atcd": 3,
+   "obesite": 1.3,
+   "cholesterol": 1.3
+  },
+  "note": "Causes principales : calculs biliaires et alcool."
+ },
+ "diverticulite": {
+  "s": {
+   "ventre": 0.98,
+   "ventregauche": 0.75,
+   "ventrebas": 0.2,
+   "fievre": 0.6,
+   "fievre39": 0.1,
+   "nausee": 0.4,
+   "vomis": 0.2,
+   "constip": 0.35,
+   "diarrhee": 0.25,
+   "ventregonfle": 0.4,
+   "appetit": 0.5,
+   "progress": 0.55,
+   "debut": 0.3,
+   "recidive": 0.3,
+   "ventredur": 0.1,
+   "sellesang": 0.08,
+   "fatigue": 0.4,
+   "frissons": 0.2,
+   "tachy": 0.15,
+   "pipi": 0.1,
+   "pipifreq": 0.1,
+   "fid": 0.07,
+   "ventrehaut": 0.08,
+   "ventrecrampes": 0.35,
+   "aggeffort": 0.2,
+   "duree10": 0.1,
+   "toux": 0.04,
+   "gorge": 0.03,
+   "nez": 0.03,
+   "contact": 0.05,
+   "immuno": 0.1,
+   "arretgaz": 0.04,
+   "amaigri": 0.05
+  },
+  "a": "Reste au calme, bois et mange léger sans fibres tant que tu as mal. Ne prends pas de remède sans avis.",
+  "m": "Vois un médecin dans la journée : douleur en bas à gauche avec fièvre. Va aux urgences si le ventre devient dur, si tu vomis beaucoup ou si tu as très mal.",
+  "src": "HAS ; Société nationale française de gastro-entérologie ; NICE CKS Diverticular disease ; Ameli ; Merck Manual",
+  "age": [
+   [
+    0,
+    30,
+    0.03
+   ],
+   [
+    30,
+    45,
+    0.4
+   ],
+   [
+    45,
+    60,
+    1.2
+   ],
+   [
+    60,
+    75,
+    2.2
+   ],
+   [
+    75,
+    120,
+    2.5
+   ]
+  ],
+  "risk": {
+   "obesite": 1.6,
+   "fumeur": 1.4,
+   "immunodep": 1.5,
+   "sedentaire": 1.3
+  },
+  "note": "Atteinte du sigmoïde, donc bas-gauche chez les occidentaux."
+ },
+ "colopathie": {
+  "s": {
+   "ventre": 0.92,
+   "ventrecrampes": 0.5,
+   "ventregonfle": 0.7,
+   "diarrhee": 0.4,
+   "constip": 0.5,
+   "transitalt": 0.5,
+   "recidive": 0.55,
+   "duree10": 0.6,
+   "progress": 0.45,
+   "stress": 0.4,
+   "anxiete": 0.4,
+   "apresrepas": 0.45,
+   "nausee": 0.2,
+   "fatigue": 0.3,
+   "douleurdiffuse": 0.1,
+   "insomnie": 0.2,
+   "tete": 0.25,
+   "fievre": 0.02,
+   "amaigri": 0.02,
+   "sellesang": 0.02,
+   "sellenoires": 0.01,
+   "nuit": 0.04,
+   "debut": 0.1,
+   "contact": 0.05,
+   "ventredur": 0.01,
+   "fid": 0.04,
+   "ventrebas": 0.2,
+   "ventregauche": 0.2,
+   "intolait": 0.2,
+   "glutenmal": 0.15,
+   "jaunisse": 0.01,
+   "vomis": 0.04,
+   "anal": 0.05
+  },
+  "a": "Mange à heures régulières et prends ton temps. Note ce qui aggrave (lait, gaz, stress) ; bouger et te détendre aident souvent.",
+  "m": "Vois ton médecin pour en parler si ça dure. Consulte vite si tu maigris, si tu as du sang dans les selles, de la fièvre ou si ça te réveille la nuit.",
+  "src": "HAS ; NICE CKS Irritable bowel syndrome ; Ameli (colopathie) ; Critères de Rome IV ; Société nationale française de gastro-entérologie",
+  "age": [
+   [
+    0,
+    10,
+    0.3
+   ],
+   [
+    10,
+    20,
+    0.8
+   ],
+   [
+    20,
+    50,
+    1.6
+   ],
+   [
+    50,
+    70,
+    0.8
+   ],
+   [
+    70,
+    120,
+    0.4
+   ]
+  ],
+  "sexe": {
+   "F": 1.6,
+   "M": 0.7
+  },
+  "risk": {
+   "depression_atcd": 1.8,
+   "alcool": 1.0
+  },
+  "saison": {
+   "hiver": 1,
+   "printemps": 1,
+   "ete": 1,
+   "automne": 1
+  },
+  "note": "Diagnostic d'élimination ; signes d'alerte exclus par négatifs."
+ },
+ "constipation": {
+  "s": {
+   "constip": 0.98,
+   "ventre": 0.55,
+   "ventregonfle": 0.55,
+   "ventrecrampes": 0.3,
+   "anal": 0.2,
+   "sellesang": 0.08,
+   "nausee": 0.12,
+   "appetit": 0.2,
+   "progress": 0.7,
+   "duree10": 0.5,
+   "recidive": 0.4,
+   "sedentaire": 0.35,
+   "stress": 0.2,
+   "voyage": 0.1,
+   "medocnew": 0.15,
+   "diarrhee": 0.05,
+   "fievre": 0.02,
+   "vomis": 0.04,
+   "arretgaz": 0.04,
+   "amaigri": 0.03,
+   "transitalt": 0.1,
+   "debut": 0.1,
+   "contact": 0.04,
+   "fatigue": 0.15,
+   "fid": 0.04,
+   "ventredur": 0.02,
+   "sellenoires": 0.01,
+   "jaunisse": 0.01,
+   "frilosite": 0.06,
+   "prisepoids": 0.05
+  },
+  "a": "Bois de l'eau, mange des fruits, des légumes et des céréales complètes, et bouge chaque jour. Va aux toilettes sans te retenir ni trop forcer.",
+  "m": "Vois ton médecin si ça dure plus de 2 semaines. Va aux urgences si le ventre est gonflé et dur, avec impossibilité d'évacuer des gaz, ou des vomissements.",
+  "src": "HAS ; NICE CKS Constipation ; Ameli ; Vidal ; Société nationale française de gastro-entérologie",
+  "age": [
+   [
+    0,
+    2,
+    0.8
+   ],
+   [
+    2,
+    5,
+    2.0
+   ],
+   [
+    5,
+    15,
+    1.2
+   ],
+   [
+    15,
+    60,
+    0.8
+   ],
+   [
+    60,
+    120,
+    1.8
+   ]
+  ],
+  "sexe": {
+   "F": 1.5,
+   "M": 0.7
+  },
+  "risk": {
+   "sedentaire": 1.5,
+   "grossesse": 1.6,
+   "thyroide": 1.4,
+   "depression_atcd": 1.2,
+   "diabete": 1.2
+  }
+ }
+}

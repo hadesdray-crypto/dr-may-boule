@@ -1,0 +1,796 @@
+{
+ "occlusion": {
+  "s": {
+   "ventre": 0.97,
+   "ventrecrampes": 0.8,
+   "nausee": 0.9,
+   "vomis": 0.85,
+   "ventregonfle": 0.9,
+   "arretgaz": 0.75,
+   "constip": 0.7,
+   "diarrhee": 0.12,
+   "fievre": 0.2,
+   "fievre39": 0.1,
+   "debut": 0.5,
+   "progress": 0.5,
+   "ventredur": 0.1,
+   "fid": 0.1,
+   "ventrehaut": 0.25,
+   "ventregauche": 0.2,
+   "ventrebas": 0.2,
+   "deshydrat": 0.4,
+   "tachy": 0.35,
+   "hypotens": 0.1,
+   "malaise": 0.1,
+   "appetit": 0.8,
+   "amaigri": 0.12,
+   "sellesang": 0.08,
+   "sellenoires": 0.03,
+   "vomisang": 0.03,
+   "fatigue": 0.5,
+   "soif": 0.2,
+   "nuit": 0.4,
+   "toux": 0.05,
+   "nez": 0.05,
+   "gorge": 0.03,
+   "tete": 0.1,
+   "courba": 0.05,
+   "jaunisse": 0.02,
+   "pipi": 0.02,
+   "contact": 0.1,
+   "alimsuspect": 0.05,
+   "repascollect": 0.02,
+   "reflux": 0.1,
+   "transitalt": 0.1,
+   "duree10": 0.1,
+   "immobil": 0.05,
+   "confus": 0.06,
+   "anal": 0.05
+  },
+  "a": "Ne mange pas, ne bois pas et ne prends aucun laxatif. Reste au calme, allongé ou assis, en attendant les secours.",
+  "m": "Va aux urgences sans attendre, surtout si tu vomis, si tu ne fais plus ni caca ni gaz et si le ventre gonfle. N'attends pas que ça passe.",
+  "src": "HAS ; Société nationale française de gastro-entérologie ; NICE CKS ; Merck Manual ; Ameli",
+  "age": [
+   [
+    0,
+    2,
+    0.8
+   ],
+   [
+    2,
+    40,
+    0.3
+   ],
+   [
+    40,
+    65,
+    1
+   ],
+   [
+    65,
+    120,
+    2.5
+   ]
+  ],
+  "risk": {
+   "diabete": 1.1,
+   "sedentaire": 1.1
+  },
+  "note": "Estimation clinique ; causes : brides post-opératoires, hernie, tumeur."
+ },
+ "peritonite": {
+  "s": {
+   "ventre": 0.99,
+   "ventredur": 0.75,
+   "fievre": 0.8,
+   "fievre39": 0.4,
+   "nausee": 0.8,
+   "vomis": 0.6,
+   "debut": 0.6,
+   "ventrecrampes": 0.15,
+   "ventregonfle": 0.6,
+   "arretgaz": 0.4,
+   "constip": 0.4,
+   "diarrhee": 0.2,
+   "fid": 0.3,
+   "ventrebas": 0.3,
+   "ventrehaut": 0.3,
+   "ventregauche": 0.2,
+   "tachy": 0.7,
+   "hypotens": 0.3,
+   "frissons": 0.6,
+   "malaise": 0.3,
+   "deshydrat": 0.4,
+   "confus": 0.15,
+   "appetit": 0.9,
+   "fatigue": 0.8,
+   "sueursfroides": 0.2,
+   "frhaute": 0.35,
+   "aggeffort": 0.5,
+   "nuit": 0.4,
+   "toux": 0.05,
+   "nez": 0.05,
+   "gorge": 0.03,
+   "tete": 0.1,
+   "courba": 0.2,
+   "pipi": 0.05,
+   "jaunisse": 0.03,
+   "effort": 0.05,
+   "immuno": 0.08,
+   "alcool": 0.1,
+   "sellesang": 0.03,
+   "vomisang": 0.03,
+   "contact": 0.08,
+   "repascollect": 0.02,
+   "reflux": 0.1,
+   "somnolent": 0.1
+  },
+  "a": "Reste allongé sans bouger, ne mange pas, ne bois pas et ne prends rien contre la douleur sans avis médical. Ne te lève pas seul.",
+  "m": "Appelle le 15 (ou le 112) tout de suite : un ventre dur comme du bois avec de la fièvre est une urgence.",
+  "src": "HAS ; Société nationale française de gastro-entérologie ; NICE CKS ; Merck Manual ; Ameli",
+  "age": [
+   [
+    0,
+    2,
+    0.8
+   ],
+   [
+    2,
+    10,
+    0.8
+   ],
+   [
+    10,
+    40,
+    1
+   ],
+   [
+    40,
+    65,
+    1.2
+   ],
+   [
+    65,
+    120,
+    2
+   ]
+  ],
+  "risk": {
+   "immunodep": 2,
+   "alcool": 1.3
+  },
+  "note": "Estimation clinique ; souvent secondaire à appendicite, ulcère perforé ou diverticulite."
+ },
+ "hemorroides": {
+  "s": {
+   "anal": 0.85,
+   "sellesang": 0.7,
+   "constip": 0.45,
+   "ventre": 0.12,
+   "fievre": 0.03,
+   "fievre39": 0.02,
+   "nausee": 0.04,
+   "diarrhee": 0.1,
+   "amaigri": 0.03,
+   "fatigue": 0.1,
+   "pale": 0.05,
+   "sellenoires": 0.02,
+   "sellepales": 0.01,
+   "vomisang": 0.01,
+   "ventredur": 0.01,
+   "debut": 0.2,
+   "progress": 0.5,
+   "recidive": 0.5,
+   "duree10": 0.4,
+   "apresrepas": 0.15,
+   "grossesse": 0.1,
+   "enceinte": 0.1,
+   "sedentaire": 0.2,
+   "aggeffort": 0.1,
+   "nuit": 0.05,
+   "appetit": 0.04,
+   "transitalt": 0.1,
+   "tachy": 0.03,
+   "malaise": 0.03,
+   "anticoag": 0.06,
+   "alcool": 0.1,
+   "toux": 0.1,
+   "nez": 0.12,
+   "tete": 0.1,
+   "jaunisse": 0.01,
+   "deshydrat": 0.02,
+   "ventregonfle": 0.1,
+   "effort": 0.1,
+   "stress": 0.2,
+   "voyage": 0.03
+  },
+  "a": "Mange plus de fibres (fruits, légumes), bois beaucoup d'eau et évite de forcer aux toilettes. Un bain tiède peut soulager.",
+  "m": "Vois un médecin si ça saigne souvent, si ça dure ou si tu as très mal. Du sang rouge dans les selles doit toujours être montré, surtout après 40 ans.",
+  "src": "HAS ; Société nationale française de coloproctologie ; NICE CKS ; Ameli ; Vidal",
+  "age": [
+   [
+    0,
+    15,
+    0.05
+   ],
+   [
+    15,
+    25,
+    0.5
+   ],
+   [
+    25,
+    65,
+    1.5
+   ],
+   [
+    65,
+    120,
+    1
+   ]
+  ],
+  "risk": {
+   "grossesse": 2.5,
+   "sedentaire": 1.3,
+   "obesite": 1.2
+  },
+  "note": "Estimation clinique."
+ },
+ "fissure": {
+  "s": {
+   "anal": 0.95,
+   "sellesang": 0.7,
+   "constip": 0.55,
+   "ventre": 0.1,
+   "fievre": 0.03,
+   "fievre39": 0.02,
+   "nausee": 0.03,
+   "diarrhee": 0.12,
+   "amaigri": 0.02,
+   "fatigue": 0.08,
+   "pale": 0.03,
+   "sellenoires": 0.01,
+   "sellepales": 0.01,
+   "vomisang": 0.01,
+   "ventredur": 0.01,
+   "debut": 0.45,
+   "progress": 0.2,
+   "recidive": 0.4,
+   "duree10": 0.3,
+   "apresrepas": 0.2,
+   "aggeffort": 0.05,
+   "nuit": 0.05,
+   "appetit": 0.03,
+   "tachy": 0.02,
+   "malaise": 0.02,
+   "anticoag": 0.04,
+   "stress": 0.2,
+   "toux": 0.08,
+   "nez": 0.1,
+   "tete": 0.08,
+   "jaunisse": 0.01,
+   "ventregonfle": 0.08,
+   "pleurs": 0.05,
+   "regurg": 0.03,
+   "couches": 0.03
+  },
+  "a": "Mange des fibres, bois beaucoup d'eau et va aux toilettes sans forcer. Un bain tiède peut calmer la brûlure.",
+  "m": "Vois un médecin si la douleur dure plus de quelques semaines ou revient souvent. Il peut proposer un traitement simple.",
+  "src": "HAS ; Société nationale française de coloproctologie ; NICE CKS ; Ameli ; Vidal",
+  "age": [
+   [
+    0,
+    2,
+    2
+   ],
+   [
+    2,
+    15,
+    0.8
+   ],
+   [
+    15,
+    50,
+    1.4
+   ],
+   [
+    50,
+    120,
+    0.8
+   ]
+  ],
+  "risk": {
+   "grossesse": 1.8
+  },
+  "note": "Estimation clinique. Fréquente chez le nourrisson constipé."
+ },
+ "intolactose": {
+  "s": {
+   "intolait": 0.95,
+   "ventre": 0.85,
+   "ventregonfle": 0.85,
+   "ventrecrampes": 0.6,
+   "diarrhee": 0.65,
+   "nausee": 0.3,
+   "vomis": 0.08,
+   "apresrepas": 0.8,
+   "apresaliment": 0.55,
+   "fievre": 0.02,
+   "fievre39": 0.01,
+   "sellesang": 0.02,
+   "amaigri": 0.06,
+   "constip": 0.12,
+   "transitalt": 0.15,
+   "recidive": 0.75,
+   "duree10": 0.45,
+   "progress": 0.55,
+   "debut": 0.2,
+   "fatigue": 0.15,
+   "ventrehaut": 0.2,
+   "fid": 0.05,
+   "ventredur": 0.01,
+   "nuit": 0.05,
+   "vomisang": 0.01,
+   "jaunisse": 0.01,
+   "glutenmal": 0.2,
+   "reflux": 0.12,
+   "stress": 0.2,
+   "tete": 0.1,
+   "eruption": 0.03,
+   "urticaire": 0.02,
+   "contact": 0.1,
+   "repascollect": 0.03,
+   "alimsuspect": 0.04,
+   "anal": 0.05,
+   "sellenoires": 0.01,
+   "appetit": 0.05
+  },
+  "a": "Essaie de réduire un temps le lait, la crème et les glaces, et regarde si ça va mieux. Les yaourts et fromages durs passent souvent mieux.",
+  "m": "Parle-en à ton médecin pour confirmer la piste. Consulte plus vite si tu maigris, si tu as du sang dans les selles ou de la fièvre.",
+  "src": "HAS ; Société nationale française de gastro-entérologie ; NICE CKS ; Ameli",
+  "age": [
+   [
+    0,
+    3,
+    0.2
+   ],
+   [
+    3,
+    15,
+    0.8
+   ],
+   [
+    15,
+    60,
+    1.3
+   ],
+   [
+    60,
+    120,
+    1.2
+   ]
+  ],
+  "risk": {},
+  "note": "Estimation clinique."
+ },
+ "coeliaque": {
+  "s": {
+   "glutenmal": 0.7,
+   "ventre": 0.7,
+   "ventregonfle": 0.7,
+   "diarrhee": 0.6,
+   "constip": 0.2,
+   "fatigue": 0.65,
+   "amaigri": 0.35,
+   "pale": 0.3,
+   "aphtes": 0.3,
+   "duree10": 0.8,
+   "progress": 0.7,
+   "recidive": 0.5,
+   "apresrepas": 0.5,
+   "nausee": 0.25,
+   "vomis": 0.07,
+   "fievre": 0.03,
+   "fievre39": 0.01,
+   "sellesang": 0.02,
+   "eruption": 0.08,
+   "vesicules": 0.06,
+   "demangeaisons": 0.15,
+   "douleurarticul": 0.2,
+   "crampes": 0.15,
+   "fourmill": 0.15,
+   "humeur": 0.2,
+   "anxiete": 0.2,
+   "concentr": 0.25,
+   "debut": 0.05,
+   "intolait": 0.35,
+   "transitalt": 0.2,
+   "reglesabond": 0.05,
+   "cycleirr": 0.1,
+   "maigre": 0.2,
+   "diabeteconnu": 0.08,
+   "goitre": 0.03,
+   "regurg": 0.05,
+   "saigne": 0.05,
+   "reflux": 0.15,
+   "ventredur": 0.01,
+   "sellenoires": 0.01,
+   "nuit": 0.1,
+   "toux": 0.08,
+   "nez": 0.1,
+   "gorge": 0.05,
+   "vomisang": 0.01,
+   "jaunisse": 0.01,
+   "stress": 0.2,
+   "fid": 0.05
+  },
+  "a": "Ne supprime pas le gluten tout seul avant d'avoir vu un médecin, car cela fausserait les examens. Note quand tes douleurs apparaissent.",
+  "m": "Prends rendez-vous avec ton médecin : une prise de sang peut aider. Consulte plus vite si tu maigris beaucoup.",
+  "src": "HAS ; Société nationale française de gastro-entérologie ; NICE CKS ; Orphanet ; Ameli",
+  "age": [
+   [
+    0,
+    2,
+    1
+   ],
+   [
+    2,
+    15,
+    1
+   ],
+   [
+    15,
+    60,
+    1.2
+   ],
+   [
+    60,
+    120,
+    0.8
+   ]
+  ],
+  "sexe": {
+   "F": 1.6,
+   "M": 1
+  },
+  "risk": {
+   "diabete": 2,
+   "thyroide": 2
+  },
+  "note": "Estimation clinique ; maladie souvent sous-diagnostiquée, tableau très variable."
+ },
+ "mici": {
+  "s": {
+   "diarrhee": 0.85,
+   "diarr2sem": 0.75,
+   "ventre": 0.85,
+   "ventrecrampes": 0.6,
+   "fid": 0.35,
+   "sellesang": 0.6,
+   "fatigue": 0.7,
+   "amaigri": 0.45,
+   "fievre": 0.25,
+   "fievre39": 0.08,
+   "appetit": 0.45,
+   "aphtes": 0.35,
+   "anal": 0.3,
+   "douleurarticul": 0.25,
+   "nuit": 0.35,
+   "pale": 0.3,
+   "duree10": 0.85,
+   "progress": 0.7,
+   "recidive": 0.5,
+   "nausee": 0.25,
+   "vomis": 0.1,
+   "constip": 0.1,
+   "ventregonfle": 0.35,
+   "ventredur": 0.03,
+   "debut": 0.1,
+   "yeuxrouges": 0.05,
+   "eruption": 0.08,
+   "sellenoires": 0.03,
+   "vomisang": 0.01,
+   "jaunisse": 0.03,
+   "transitalt": 0.2,
+   "fumeur": 0.3,
+   "immuno": 0.1,
+   "contact": 0.08,
+   "alimsuspect": 0.05,
+   "repascollect": 0.02,
+   "voyage": 0.06,
+   "toux": 0.06,
+   "nez": 0.06,
+   "gorge": 0.04,
+   "tachy": 0.12,
+   "stress": 0.35,
+   "maigre": 0.2,
+   "sueursnuit": 0.1,
+   "deshydrat": 0.1
+  },
+  "a": "Note tes selles, tes douleurs et ce que tu manges pour l'expliquer au médecin. Bois bien pour ne pas te déshydrater.",
+  "m": "Vois ton médecin assez vite : des examens sont nécessaires. Va aux urgences si tu as de la fièvre, un ventre très douloureux ou beaucoup de sang.",
+  "src": "HAS ; Société nationale française de gastro-entérologie (SNFGE) ; association François Aupetit ; NICE CKS ; Orphanet",
+  "age": [
+   [
+    0,
+    10,
+    0.2
+   ],
+   [
+    10,
+    15,
+    0.8
+   ],
+   [
+    15,
+    40,
+    2
+   ],
+   [
+    40,
+    60,
+    0.8
+   ],
+   [
+    60,
+    120,
+    0.5
+   ]
+  ],
+  "risk": {
+   "fumeur": 1.4,
+   "immunodep": 0.9
+  },
+  "note": "Estimation clinique ; fumeur augmente le risque de Crohn, pas de rectocolite."
+ },
+ "hernie": {
+  "s": {
+   "ventre": 0.5,
+   "fid": 0.1,
+   "ventrebas": 0.2,
+   "aggeffort": 0.55,
+   "effort": 0.45,
+   "constip": 0.2,
+   "ventregonfle": 0.15,
+   "nausee": 0.12,
+   "vomis": 0.06,
+   "fievre": 0.03,
+   "fievre39": 0.01,
+   "diarrhee": 0.04,
+   "ventredur": 0.04,
+   "arretgaz": 0.04,
+   "ventrecrampes": 0.1,
+   "sellesang": 0.02,
+   "amaigri": 0.04,
+   "fatigue": 0.1,
+   "progress": 0.5,
+   "duree10": 0.55,
+   "debut": 0.15,
+   "recidive": 0.3,
+   "toux": 0.2,
+   "testicule": 0.1,
+   "testicbrutal": 0.03,
+   "nuit": 0.05,
+   "appetit": 0.03,
+   "tachy": 0.03,
+   "douleurdos": 0.1,
+   "surpoids": 0.35,
+   "pipijet": 0.08,
+   "reflux": 0.15,
+   "bloque": 0.03,
+   "ganglionsaut": 0.2,
+   "sellenoires": 0.01,
+   "vomisang": 0.01,
+   "jaunisse": 0.01,
+   "pleurs": 0.05,
+   "malaise": 0.03,
+   "sedentaire": 0.15
+  },
+  "a": "Évite de porter des charges lourdes et de forcer aux toilettes. Si la boule rentre quand tu t'allonges, c'est plutôt rassurant.",
+  "m": "Vois ton médecin pour la montrer. Va aux urgences tout de suite si la boule devient dure, très douloureuse, ne rentre plus ou si tu vomis.",
+  "src": "HAS ; Société nationale française de chirurgie digestive ; NICE CKS ; Ameli",
+  "age": [
+   [
+    0,
+    2,
+    2
+   ],
+   [
+    2,
+    20,
+    0.6
+   ],
+   [
+    20,
+    45,
+    0.8
+   ],
+   [
+    45,
+    65,
+    1.5
+   ],
+   [
+    65,
+    120,
+    2
+   ]
+  ],
+  "sexe": {
+   "F": 0.4,
+   "M": 1.5
+  },
+  "risk": {
+   "obesite": 1.5,
+   "bpco": 1.5,
+   "fumeur": 1.2
+  },
+  "note": "Estimation clinique. Pas de question sur la boule visible : valeurs prudentes ; ganglionsaut capte parfois l'aine."
+ },
+ "hemodig": {
+  "s": {
+   "vomisang": 0.5,
+   "sellenoires": 0.6,
+   "sellesang": 0.5,
+   "malaise": 0.55,
+   "perteconn": 0.3,
+   "tachy": 0.7,
+   "hypotens": 0.5,
+   "pale": 0.7,
+   "ventre": 0.5,
+   "ventrehaut": 0.3,
+   "nausee": 0.5,
+   "vomis": 0.4,
+   "fatigue": 0.75,
+   "sueursfroides": 0.35,
+   "soufflerepos": 0.2,
+   "souffle": 0.35,
+   "vertigedebout": 0.55,
+   "confus": 0.2,
+   "deshydrat": 0.3,
+   "debut": 0.6,
+   "anticoag": 0.35,
+   "alcool": 0.4,
+   "medocnew": 0.2,
+   "reflux": 0.3,
+   "fievre": 0.08,
+   "fievre39": 0.02,
+   "diarrhee": 0.25,
+   "constip": 0.05,
+   "douleurthor": 0.12,
+   "jaunisse": 0.15,
+   "ventregonfle": 0.2,
+   "amaigri": 0.15,
+   "appetit": 0.4,
+   "somnolent": 0.2,
+   "hypotherm": 0.05,
+   "frhaute": 0.3,
+   "anal": 0.1,
+   "toux": 0.04,
+   "nez": 0.03,
+   "gorge": 0.02,
+   "tete": 0.12,
+   "eruption": 0.02,
+   "courba": 0.05,
+   "pipi": 0.02,
+   "contact": 0.05,
+   "immuno": 0.05,
+   "hypertens": 0.2,
+   "atcdcoeur": 0.2
+  },
+  "a": "Allonge-toi, jambes surélevées si tu te sens faible, et ne mange ni ne bois rien. Garde de quoi montrer ce que tu as vomi ou les selles.",
+  "m": "Appelle le 15 (ou le 112) tout de suite : vomir du sang ou avoir des selles noires peut être très grave. Ne conduis pas toi-même.",
+  "src": "HAS ; Société nationale française de gastro-entérologie ; NICE CKS ; Merck Manual ; Ameli",
+  "age": [
+   [
+    0,
+    15,
+    0.1
+   ],
+   [
+    15,
+    40,
+    0.5
+   ],
+   [
+    40,
+    60,
+    1.2
+   ],
+   [
+    60,
+    120,
+    2.5
+   ]
+  ],
+  "sexe": {
+   "F": 0.7,
+   "M": 1.3
+  },
+  "risk": {
+   "anticoag": 4,
+   "alcool": 3,
+   "reflux_atcd": 2.5,
+   "immunodep": 1.2,
+   "cardiopathie": 1.3
+  },
+  "note": "Estimation clinique ; regroupe ulcère, varices, rectorragies abondantes."
+ },
+ "oxyures": {
+  "s": {
+   "anal": 0.95,
+   "demangnuit": 0.6,
+   "demangeaisons": 0.4,
+   "nuit": 0.65,
+   "ventre": 0.25,
+   "collectivite": 0.8,
+   "contact": 0.6,
+   "insomnie": 0.2,
+   "recidive": 0.45,
+   "duree10": 0.5,
+   "progress": 0.6,
+   "debut": 0.1,
+   "nausee": 0.06,
+   "diarrhee": 0.06,
+   "constip": 0.05,
+   "appetit": 0.1,
+   "amaigri": 0.03,
+   "fievre": 0.02,
+   "fievre39": 0.01,
+   "fatigue": 0.12,
+   "concentr": 0.15,
+   "demangintime": 0.2,
+   "pertes": 0.05,
+   "sellesang": 0.01,
+   "ventredur": 0.01,
+   "vomis": 0.01,
+   "poux": 0.03,
+   "eruption": 0.03,
+   "jaunisse": 0.01,
+   "toux": 0.08,
+   "nez": 0.1,
+   "gorge": 0.04,
+   "tete": 0.08,
+   "pipi": 0.05,
+   "pleurs": 0.05,
+   "sellenoires": 0.01,
+   "malaise": 0.01,
+   "tachy": 0.02,
+   "stress": 0.15,
+   "alimsuspect": 0.03,
+   "voyage": 0.03,
+   "cohabit": 0.01
+  },
+  "a": "Lave-toi les mains avec du savon, coupe-toi les ongles courts et change souvent le linge et les draps. Toute la famille doit faire attention.",
+  "m": "Parle-en à un pharmacien ou au médecin : un traitement simple existe et se prend souvent pour toute la famille.",
+  "src": "HAS ; NICE CKS ; Ameli ; Santé publique France ; Vidal ; OMS",
+  "age": [
+   [
+    0,
+    2,
+    0.2
+   ],
+   [
+    2,
+    12,
+    4
+   ],
+   [
+    12,
+    40,
+    0.7
+   ],
+   [
+    40,
+    120,
+    0.3
+   ]
+  ],
+  "risk": {},
+  "note": "Estimation clinique.",
+  "inc": [
+   14,
+   42
+  ]
+ }
+}

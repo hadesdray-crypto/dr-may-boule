@@ -1,0 +1,816 @@
+[
+ {
+  "id": "anxiete",
+  "nom": "Anxiété",
+  "cas": 4,
+  "top1": 4,
+  "top3": 4,
+  "prisPar": {},
+  "echecs": []
+ },
+ {
+  "id": "panique",
+  "nom": "Crise de panique",
+  "cas": 4,
+  "top1": 2,
+  "top3": 4,
+  "prisPar": {
+   "palpitbenin": 2
+  },
+  "echecs": [
+   {
+    "age": 42,
+    "sexe": "F",
+    "mois": 2,
+    "fact": [],
+    "oui": [
+     "panique",
+     "palpit",
+     "vertige",
+     "nausee",
+     "stress",
+     "anxiete"
+    ],
+    "classementObtenu": [
+     "palpitbenin 83%",
+     "panique 9%",
+     "anxiete 5%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "tachy (P=0.6)",
+     "souffle (P=0.7)",
+     "debut (P=0.85)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 22,
+    "sexe": "M",
+    "mois": 7,
+    "fact": [],
+    "oui": [
+     "panique",
+     "debut",
+     "palpit",
+     "stress"
+    ],
+    "classementObtenu": [
+     "palpitbenin 80%",
+     "panique 14%",
+     "contracture 1%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "tachy (P=0.6)",
+     "souffle (P=0.7)",
+     "anxiete (P=0.65)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "depression",
+  "nom": "Dépression",
+  "cas": 4,
+  "top1": 3,
+  "top3": 3,
+  "prisPar": {
+   "anemiefer": 1
+  },
+  "echecs": [
+   {
+    "age": 23,
+    "sexe": "F",
+    "mois": 2,
+    "fact": [],
+    "oui": [
+     "humeur",
+     "sommeiltrop",
+     "prisepoids",
+     "fatigue",
+     "concentr"
+    ],
+    "classementObtenu": [
+     "anemiefer 3%",
+     "vaginose 3%",
+     "sopk 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "insomnie (P=0.65)",
+     "progress (P=0.8)",
+     "duree10 (P=0.9)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "burnout",
+  "nom": "Burn-out (épuisement)",
+  "cas": 4,
+  "top1": 1,
+  "top3": 2,
+  "prisPar": {
+   "palpitbenin": 1,
+   "diabete2": 2
+  },
+  "echecs": [
+   {
+    "age": 44,
+    "sexe": "M",
+    "mois": 3,
+    "fact": [],
+    "oui": [
+     "epuisement",
+     "stress",
+     "sommeilcourt",
+     "ventre",
+     "palpit",
+     "fatigue"
+    ],
+    "classementObtenu": [
+     "palpitbenin 79%",
+     "burnout 5%",
+     "anxiete 4%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "insomnie (P=0.65)",
+     "concentr (P=0.7)",
+     "progress (P=0.85)",
+     "duree10 (P=0.9)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "palpit"
+    ]
+   },
+   {
+    "age": 30,
+    "sexe": "F",
+    "mois": 9,
+    "fact": [],
+    "oui": [
+     "epuisement",
+     "fatigue",
+     "humeur",
+     "concentr",
+     "stress"
+    ],
+    "classementObtenu": [
+     "diabete2 4%",
+     "contracture 3%",
+     "tendinite 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "insomnie (P=0.65)",
+     "progress (P=0.85)",
+     "duree10 (P=0.9)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 52,
+    "sexe": "M",
+    "mois": 5,
+    "fact": [],
+    "oui": [
+     "epuisement",
+     "stress",
+     "concentr",
+     "fatigue"
+    ],
+    "classementObtenu": [
+     "diabete2 4%",
+     "angv 3%",
+     "hta 2%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "insomnie (P=0.65)",
+     "progress (P=0.85)",
+     "duree10 (P=0.9)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "insomnie",
+  "nom": "Insomnie",
+  "cas": 4,
+  "top1": 2,
+  "top3": 3,
+  "prisPar": {
+   "anxiete": 1,
+   "hta": 1
+  },
+  "echecs": [
+   {
+    "age": 38,
+    "sexe": "M",
+    "mois": 9,
+    "fact": [],
+    "oui": [
+     "insomnie",
+     "stress",
+     "fatigue",
+     "anxiete"
+    ],
+    "classementObtenu": [
+     "anxiete 64%",
+     "insomnie 12%",
+     "palpitbenin 2%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "sommeilcourt (P=0.7)",
+     "duree10 (P=0.9)",
+     "progress (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "anxiete"
+    ]
+   },
+   {
+    "age": 28,
+    "sexe": "M",
+    "mois": 4,
+    "fact": [],
+    "oui": [
+     "insomnie",
+     "stress",
+     "sommeilcourt",
+     "concentr"
+    ],
+    "classementObtenu": [
+     "hta 3%",
+     "contracture 3%",
+     "istbact 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "fatigue (P=0.6)",
+     "duree10 (P=0.9)",
+     "progress (P=0.7)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "apnee",
+  "nom": "Apnée du sommeil",
+  "cas": 4,
+  "top1": 1,
+  "top3": 1,
+  "prisPar": {
+   "diabete2": 2,
+   "hta": 1
+  },
+  "echecs": [
+   {
+    "age": 48,
+    "sexe": "M",
+    "mois": 2,
+    "fact": [
+     "obesite"
+    ],
+    "oui": [
+     "ronfle",
+     "apnees",
+     "sommeiltrop",
+     "concentr",
+     "pipinuit"
+    ],
+    "classementObtenu": [
+     "diabete2 6%",
+     "contracture 3%",
+     "bouchon 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "fatigue (P=0.75)",
+     "surpoids (P=0.7)",
+     "progress (P=0.9)",
+     "duree10 (P=0.9)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 60,
+    "sexe": "F",
+    "mois": 7,
+    "fact": [
+     "hta",
+     "surpoids"
+    ],
+    "oui": [
+     "ronfle",
+     "apnees",
+     "fatigue",
+     "sommeiltrop",
+     "hypertens"
+    ],
+    "classementObtenu": [
+     "hta 8%",
+     "diabete2 7%",
+     "deshydratation 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "surpoids (P=0.7)",
+     "progress (P=0.9)",
+     "duree10 (P=0.9)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 40,
+    "sexe": "M",
+    "mois": 5,
+    "fact": [],
+    "oui": [
+     "ronfle",
+     "fatigue",
+     "sommeiltrop",
+     "concentr"
+    ],
+    "classementObtenu": [
+     "diabete2 5%",
+     "hta 3%",
+     "anxiete 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "surpoids (P=0.7)",
+     "progress (P=0.9)",
+     "duree10 (P=0.9)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "tdah",
+  "nom": "Trouble de l'attention (TDAH)",
+  "cas": 4,
+  "top1": 0,
+  "top3": 0,
+  "prisPar": {
+   "impetigo": 1,
+   "anemiefer": 1,
+   "diabete2": 1,
+   "anxiete": 1
+  },
+  "echecs": [
+   {
+    "age": 9,
+    "sexe": "M",
+    "mois": 10,
+    "fact": [],
+    "oui": [
+     "concentr",
+     "collectivite",
+     "sommeilcourt",
+     "stress"
+    ],
+    "classementObtenu": [
+     "impetigo 9%",
+     "enuresie 6%",
+     "conj 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "progress (P=0.9)",
+     "duree10 (P=0.95)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 8,
+    "sexe": "F",
+    "mois": 3,
+    "fact": [],
+    "oui": [
+     "concentr",
+     "collectivite",
+     "fatigue",
+     "progress"
+    ],
+    "classementObtenu": [
+     "anemiefer 16%",
+     "troublevue 8%",
+     "rhume 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "duree10 (P=0.95)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "fatigue"
+    ]
+   },
+   {
+    "age": 35,
+    "sexe": "M",
+    "mois": 6,
+    "fact": [],
+    "oui": [
+     "concentr",
+     "sommeilcourt",
+     "stress",
+     "fatigue"
+    ],
+    "classementObtenu": [
+     "diabete2 5%",
+     "intoxalcool 4%",
+     "contracture 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "progress (P=0.9)",
+     "duree10 (P=0.95)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 28,
+    "sexe": "F",
+    "mois": 9,
+    "fact": [],
+    "oui": [
+     "concentr",
+     "anxiete",
+     "insomnie",
+     "epuisement"
+    ],
+    "classementObtenu": [
+     "anxiete 24%",
+     "insomnie 5%",
+     "palpitbenin 4%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "progress (P=0.9)",
+     "duree10 (P=0.95)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "anxiete"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "detresse",
+  "nom": "Détresse psychologique sévère",
+  "cas": 4,
+  "top1": 0,
+  "top3": 1,
+  "prisPar": {
+   "anxiete": 2,
+   "hta": 1,
+   "contracture": 1
+  },
+  "echecs": [
+   {
+    "age": 30,
+    "sexe": "F",
+    "mois": 11,
+    "fact": [
+     "depression_atcd"
+    ],
+    "oui": [
+     "humeur",
+     "idees",
+     "anxiete",
+     "insomnie",
+     "appetit",
+     "stress"
+    ],
+    "classementObtenu": [
+     "anxiete 41%",
+     "detresse 38%",
+     "depression 20%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "fatigue (P=0.7)",
+     "concentr (P=0.65)",
+     "progress (P=0.6)",
+     "duree10 (P=0.75)",
+     "sommeilcourt (P=0.6)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 50,
+    "sexe": "M",
+    "mois": 2,
+    "fact": [
+     "alcool"
+    ],
+    "oui": [
+     "humeur",
+     "idees",
+     "alcool",
+     "stress",
+     "insomnie",
+     "amaigri"
+    ],
+    "classementObtenu": [
+     "hta 5%",
+     "bouchon 4%",
+     "contracture 4%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "anxiete (P=0.6)",
+     "appetit (P=0.6)",
+     "fatigue (P=0.7)",
+     "concentr (P=0.65)",
+     "progress (P=0.6)",
+     "duree10 (P=0.75)",
+     "sommeilcourt (P=0.6)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 17,
+    "sexe": "F",
+    "mois": 3,
+    "fact": [],
+    "oui": [
+     "humeur",
+     "idees",
+     "anxiete",
+     "collectivite",
+     "stress"
+    ],
+    "classementObtenu": [
+     "anxiete 27%",
+     "palpitbenin 12%",
+     "contracture 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "collectivite (P dans ton profil: 0.10, absent => bruit de fond)"
+    ],
+    "signesAttendusMaisAbsents": [
+     "insomnie (P=0.7)",
+     "appetit (P=0.6)",
+     "fatigue (P=0.7)",
+     "concentr (P=0.65)",
+     "progress (P=0.6)",
+     "duree10 (P=0.75)",
+     "sommeilcourt (P=0.6)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 25,
+    "sexe": "M",
+    "mois": 9,
+    "fact": [],
+    "oui": [
+     "idees",
+     "humeur",
+     "stress",
+     "sommeilcourt"
+    ],
+    "classementObtenu": [
+     "contracture 3%",
+     "istbact 3%",
+     "hta 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "anxiete (P=0.6)",
+     "insomnie (P=0.7)",
+     "appetit (P=0.6)",
+     "fatigue (P=0.7)",
+     "concentr (P=0.65)",
+     "progress (P=0.6)",
+     "duree10 (P=0.75)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "jambesimp",
+  "nom": "Jambes sans repos",
+  "cas": 4,
+  "top1": 0,
+  "top3": 1,
+  "prisPar": {
+   "insomnie": 2,
+   "bouchon": 1,
+   "anemiefer": 1
+  },
+  "echecs": [
+   {
+    "age": 55,
+    "sexe": "F",
+    "mois": 3,
+    "fact": [],
+    "oui": [
+     "jambesagit",
+     "insomnie",
+     "nuit",
+     "fatigue",
+     "sommeilcourt"
+    ],
+    "classementObtenu": [
+     "insomnie 14%",
+     "diabete2 3%",
+     "obesite 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "progress (P=0.85)",
+     "duree10 (P=0.9)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 60,
+    "sexe": "M",
+    "mois": 9,
+    "fact": [],
+    "oui": [
+     "jambesagit",
+     "nuit",
+     "fourmill",
+     "sommeilcourt"
+    ],
+    "classementObtenu": [
+     "bouchon 4%",
+     "hta 3%",
+     "reflux 3%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "insomnie (P=0.6)",
+     "progress (P=0.85)",
+     "duree10 (P=0.9)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   },
+   {
+    "age": 34,
+    "sexe": "F",
+    "mois": 6,
+    "fact": [
+     "grossesse"
+    ],
+    "oui": [
+     "enceinte",
+     "grossesse",
+     "jambesagit",
+     "insomnie",
+     "fatigue"
+    ],
+    "classementObtenu": [
+     "anemiefer 48%",
+     "jambesimp 28%",
+     "grossessedeb 4%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "enceinte (P dans ton profil: 0.03, absent => bruit de fond)"
+    ],
+    "signesAttendusMaisAbsents": [
+     "progress (P=0.85)",
+     "duree10 (P=0.9)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "enceinte"
+    ]
+   },
+   {
+    "age": 45,
+    "sexe": "M",
+    "mois": 4,
+    "fact": [],
+    "oui": [
+     "jambesagit",
+     "fatigue",
+     "insomnie",
+     "nuit"
+    ],
+    "classementObtenu": [
+     "insomnie 16%",
+     "diabete2 8%",
+     "apnee 4%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "progress (P=0.85)",
+     "duree10 (P=0.9)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ },
+ {
+  "id": "alcoolabus",
+  "nom": "Consommation d'alcool excessive",
+  "cas": 4,
+  "top1": 1,
+  "top3": 2,
+  "prisPar": {
+   "anxiete": 1,
+   "gastrite": 1,
+   "diabete2": 1
+  },
+  "echecs": [
+   {
+    "age": 40,
+    "sexe": "F",
+    "mois": 3,
+    "fact": [
+     "alcool"
+    ],
+    "oui": [
+     "alcool",
+     "anxiete",
+     "insomnie",
+     "stress",
+     "fatigue"
+    ],
+    "classementObtenu": [
+     "anxiete 60%",
+     "insomnie 13%",
+     "alcoolabus 13%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "progress (P=0.9)",
+     "duree10 (P=0.9)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "anxiete"
+    ]
+   },
+   {
+    "age": 58,
+    "sexe": "M",
+    "mois": 12,
+    "fact": [
+     "alcool"
+    ],
+    "oui": [
+     "alcool",
+     "ventre",
+     "ventrehaut",
+     "nausee",
+     "appetit",
+     "amaigri"
+    ],
+    "classementObtenu": [
+     "gastrite 77%",
+     "ulcere 11%",
+     "pancreatite 8%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [
+     "ventrehaut (P dans ton profil: 0.03, absent => bruit de fond)"
+    ],
+    "signesAttendusMaisAbsents": [
+     "progress (P=0.9)",
+     "duree10 (P=0.9)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": [
+     "ventre",
+     "ventrehaut"
+    ]
+   },
+   {
+    "age": 30,
+    "sexe": "F",
+    "mois": 6,
+    "fact": [
+     "alcool"
+    ],
+    "oui": [
+     "alcool",
+     "stress",
+     "sommeilcourt",
+     "fatigue"
+    ],
+    "classementObtenu": [
+     "diabete2 6%",
+     "obesite 5%",
+     "anemiefer 5%"
+    ],
+    "ouiPeuProbablesDansTonProfil": [],
+    "signesAttendusMaisAbsents": [
+     "progress (P=0.9)",
+     "duree10 (P=0.9)"
+    ],
+    "signesDuGagnantQuiLeFavorisent": []
+   }
+  ]
+ }
+]

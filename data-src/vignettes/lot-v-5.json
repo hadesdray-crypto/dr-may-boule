@@ -1,0 +1,187 @@
+[
+ {
+  "id": "lombalgie",
+  "n": "Lombalgie (mal de dos)",
+  "fam": "os-muscles"
+ },
+ {
+  "id": "arthrose",
+  "n": "Arthrose",
+  "fam": "os-muscles"
+ },
+ {
+  "id": "tendinite",
+  "n": "Tendinite",
+  "fam": "os-muscles"
+ },
+ {
+  "id": "goutte",
+  "n": "Crise de goutte",
+  "fam": "os-muscles"
+ },
+ {
+  "id": "polyarthrite",
+  "n": "Polyarthrite rhumatoïde",
+  "fam": "os-muscles"
+ },
+ {
+  "id": "fibromyalgie",
+  "n": "Fibromyalgie",
+  "fam": "os-muscles"
+ },
+ {
+  "id": "entorse",
+  "n": "Entorse",
+  "fam": "os-muscles"
+ },
+ {
+  "id": "fracture",
+  "n": "Fracture",
+  "fam": "os-muscles"
+ },
+ {
+  "id": "crampesm",
+  "n": "Crampes musculaires",
+  "fam": "os-muscles"
+ },
+ {
+  "id": "torticolis",
+  "n": "Torticolis",
+  "fam": "os-muscles"
+ },
+ {
+  "id": "contracture",
+  "n": "Contracture musculaire",
+  "fam": "os-muscles"
+ },
+ {
+  "id": "arthriteseptique",
+  "n": "Articulation infectée",
+  "fam": "os-muscles"
+ },
+ {
+  "id": "spondylarth",
+  "n": "Spondylarthrite",
+  "fam": "os-muscles"
+ },
+ {
+  "id": "bursite",
+  "n": "Bursite",
+  "fam": "os-muscles"
+ },
+ {
+  "id": "pmr",
+  "n": "Pseudo-polyarthrite rhizomélique",
+  "fam": "os-muscles"
+ },
+ {
+  "id": "diabete1",
+  "n": "Diabète de type 1 (début ou décompensation)",
+  "fam": "endocrino-metabo"
+ },
+ {
+  "id": "diabete2",
+  "n": "Diabète de type 2",
+  "fam": "endocrino-metabo"
+ },
+ {
+  "id": "hypoglycemie",
+  "n": "Hypoglycémie",
+  "fam": "endocrino-metabo"
+ },
+ {
+  "id": "hypothyroidie",
+  "n": "Hypothyroïdie",
+  "fam": "endocrino-metabo"
+ },
+ {
+  "id": "hyperthyroidie",
+  "n": "Hyperthyroïdie",
+  "fam": "endocrino-metabo"
+ },
+ {
+  "id": "deshydratation",
+  "n": "Déshydratation",
+  "fam": "endocrino-metabo"
+ },
+ {
+  "id": "obesite",
+  "n": "Obésité",
+  "fam": "endocrino-metabo"
+ },
+ {
+  "id": "anemiefer",
+  "n": "Carence en fer",
+  "fam": "sang"
+ },
+ {
+  "id": "anemie",
+  "n": "Anémie",
+  "fam": "sang"
+ },
+ {
+  "id": "carenceb12",
+  "n": "Carence en vitamine B12",
+  "fam": "sang"
+ },
+ {
+  "id": "orgelet",
+  "n": "Orgelet",
+  "fam": "yeux"
+ },
+ {
+  "id": "chalazion",
+  "n": "Chalazion",
+  "fam": "yeux"
+ },
+ {
+  "id": "keratite",
+  "n": "Kératite (cornée irritée)",
+  "fam": "yeux"
+ },
+ {
+  "id": "glaucome",
+  "n": "Glaucome aigu",
+  "fam": "yeux"
+ },
+ {
+  "id": "uveite",
+  "n": "Uvéite",
+  "fam": "yeux"
+ },
+ {
+  "id": "corpsetoeil",
+  "n": "Corps étranger dans l'œil",
+  "fam": "yeux"
+ },
+ {
+  "id": "yeuxsecs",
+  "n": "Yeux secs",
+  "fam": "yeux"
+ },
+ {
+  "id": "blepharite",
+  "n": "Blépharite",
+  "fam": "yeux"
+ },
+ {
+  "id": "decolretine",
+  "n": "Décollement de la rétine",
+  "fam": "yeux"
+ },
+ {
+  "id": "conjallerg",
+  "n": "Conjonctivite allergique",
+  "fam": "yeux"
+ },
+ {
+  "id": "sousconj",
+  "n": "Saignement sur le blanc de l'œil",
+  "fam": "yeux"
+ },
+ {
+  "id": "troublevue",
+  "n": "Trouble de la vue (lunettes)",
+  "fam": "yeux"
+ }
+]

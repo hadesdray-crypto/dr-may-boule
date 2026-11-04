@@ -1,0 +1,152 @@
+[
+ {
+  "id": "lombalgie",
+  "n": "Lombalgie (mal de dos)",
+  "c": "",
+  "fam": "os-muscles",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.08,
+  "traumato": false
+ },
+ {
+  "id": "arthrose",
+  "n": "Arthrose",
+  "c": "",
+  "fam": "os-muscles",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.05,
+  "traumato": false
+ },
+ {
+  "id": "tendinite",
+  "n": "Tendinite",
+  "c": "",
+  "fam": "os-muscles",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.04,
+  "traumato": false
+ },
+ {
+  "id": "goutte",
+  "n": "Crise de goutte",
+  "c": "",
+  "fam": "os-muscles",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.005,
+  "traumato": false
+ },
+ {
+  "id": "polyarthrite",
+  "n": "Polyarthrite rhumatoïde",
+  "c": "",
+  "fam": "os-muscles",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.004,
+  "traumato": false
+ },
+ {
+  "id": "fibromyalgie",
+  "n": "Fibromyalgie",
+  "c": "",
+  "fam": "os-muscles",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "entorse",
+  "n": "Entorse",
+  "c": "",
+  "fam": "os-muscles",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.05,
+  "traumato": false
+ },
+ {
+  "id": "fracture",
+  "n": "Fracture",
+  "c": "",
+  "fam": "os-muscles",
+  "urg": "urgences",
+  "grave": false,
+  "p": 0.02,
+  "traumato": false
+ },
+ {
+  "id": "crampesm",
+  "n": "Crampes musculaires",
+  "c": "",
+  "fam": "os-muscles",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.02,
+  "traumato": false
+ },
+ {
+  "id": "torticolis",
+  "n": "Torticolis",
+  "c": "",
+  "fam": "os-muscles",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.02,
+  "traumato": false
+ },
+ {
+  "id": "contracture",
+  "n": "Contracture musculaire",
+  "c": "",
+  "fam": "os-muscles",
+  "urg": "domicile",
+  "grave": false,
+  "p": 0.03,
+  "traumato": false
+ },
+ {
+  "id": "arthriteseptique",
+  "n": "Articulation infectée",
+  "c": "",
+  "fam": "os-muscles",
+  "urg": "urgences",
+  "grave": true,
+  "p": 0.001,
+  "traumato": false
+ },
+ {
+  "id": "spondylarth",
+  "n": "Spondylarthrite",
+  "c": "",
+  "fam": "os-muscles",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.003,
+  "traumato": false
+ },
+ {
+  "id": "bursite",
+  "n": "Bursite",
+  "c": "",
+  "fam": "os-muscles",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "pmr",
+  "n": "Pseudo-polyarthrite rhizomélique",
+  "c": "",
+  "fam": "os-muscles",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.002,
+  "traumato": false
+ }
+]

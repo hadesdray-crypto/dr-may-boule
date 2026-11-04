@@ -1,0 +1,102 @@
+[
+ {
+  "id": "diabete1",
+  "n": "Diabète de type 1 (début ou décompensation)",
+  "c": "",
+  "fam": "endocrino-metabo",
+  "urg": "urgences",
+  "grave": true,
+  "p": 0.003,
+  "traumato": false
+ },
+ {
+  "id": "diabete2",
+  "n": "Diabète de type 2",
+  "c": "",
+  "fam": "endocrino-metabo",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.03,
+  "traumato": false
+ },
+ {
+  "id": "hypoglycemie",
+  "n": "Hypoglycémie",
+  "c": "",
+  "fam": "endocrino-metabo",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "hypothyroidie",
+  "n": "Hypothyroïdie",
+  "c": "",
+  "fam": "endocrino-metabo",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.02,
+  "traumato": false
+ },
+ {
+  "id": "hyperthyroidie",
+  "n": "Hyperthyroïdie",
+  "c": "",
+  "fam": "endocrino-metabo",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.008,
+  "traumato": false
+ },
+ {
+  "id": "deshydratation",
+  "n": "Déshydratation",
+  "c": "",
+  "fam": "endocrino-metabo",
+  "urg": "rapide",
+  "grave": false,
+  "p": 0.02,
+  "traumato": false
+ },
+ {
+  "id": "obesite",
+  "n": "Obésité",
+  "c": "",
+  "fam": "endocrino-metabo",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.03,
+  "traumato": false
+ },
+ {
+  "id": "anemiefer",
+  "n": "Carence en fer",
+  "c": "",
+  "fam": "sang",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.04,
+  "traumato": false
+ },
+ {
+  "id": "anemie",
+  "n": "Anémie",
+  "c": "",
+  "fam": "sang",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.01,
+  "traumato": false
+ },
+ {
+  "id": "carenceb12",
+  "n": "Carence en vitamine B12",
+  "c": "",
+  "fam": "sang",
+  "urg": "normal",
+  "grave": false,
+  "p": 0.008,
+  "traumato": false
+ }
+]
