@@ -104,7 +104,7 @@
   }, true);
 
   /* ---------- Bouton retour Android ---------- */
-  var lastBack = 0, BACK = { 's-perso': 's-menu', 's-entree': 's-menu', 's-hall': 's-menu', 's-choix': 's-hall', 's-porte': 's-hall', 's-cabinet': 's-hall', 's-tableau': 's-cabinet', 's-ordi': 's-hall', 's-fiche': 's-cabinet' };
+  var BACK = { 's-perso': 's-menu', 's-entree': 's-menu', 's-hall': 's-menu', 's-choix': 's-hall', 's-porte': 's-hall', 's-cabinet': 's-hall', 's-tableau': 's-cabinet', 's-ordi': 's-hall', 's-fiche': 's-cabinet' };
   T.onBack = function () {
     var top = T.modalStack[T.modalStack.length - 1];
     if (top) { if (top.o.dismissable === false) return; top.close(); return; }
@@ -113,8 +113,11 @@
     var c = document.getElementById('consent'); if (c && !c.hidden) return;
     var cur = window.MB_CUR ? window.MB_CUR() : 's-menu';
     if (BACK[cur] && window.MB_GO) { window.MB_GO(BACK[cur]); return; }
-    if (Date.now() - lastBack < 2200) { T.native.exitApp(); return; }
-    lastBack = Date.now(); T.toast('Appuie encore une fois pour quitter');
+    T.modal({
+      title: 'Quitter l\'application ?',
+      html: '<p>Tu veux fermer Dr May-Boule ?</p>',
+      buttons: [{ label: 'Rester' }, { label: 'Quitter', primary: true, onClick: function () { T.native.exitApp(); } }]
+    });
   };
 
   /* ---------- Démarrage ---------- */

@@ -3,8 +3,8 @@
 window.MB_CONFIG = {
   NOM: 'Dr May-Boule',
   APP_ID: 'dr-may-boule',
-  VERSION_WEB: '1.0.0',
-  VERSION_CODE: 1,                /* augmente à chaque mise à jour publiée */
+  VERSION_WEB: '1.0.1',
+  VERSION_CODE: 2,                /* augmente à chaque mise à jour publiée */
   UPDATE_MANIFEST_URL: '__UPDATE_MANIFEST_URL__',
   UPDATE_CHECK_EVERY_HOURS: 6,
   /* Licence : LICENCE_OBLIGATOIRE=false → l'appli s'utilise sans code. true → un code reçu après paiement est demandé. */
