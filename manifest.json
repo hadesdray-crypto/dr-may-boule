@@ -1,0 +1,216 @@
+{
+ "version": "1.0.1",
+ "versionCode": 2,
+ "date": "2026-12-09",
+ "minNative": 1,
+ "changes": [
+  "Flèche retour : à l'accueil, l'appli propose de quitter."
+ ],
+ "files": [
+  {
+   "path": "css/fonts.css",
+   "sha256": "c3158108b1be53e7490e585fbe8f9ea7be2bec71768f822cec65a05768165e3f",
+   "size": 828
+  },
+  {
+   "path": "css/mayboule.css",
+   "sha256": "33bfdb0c2e0c6c908700500bcd5ddd995c67cd2eb17db43ed1a110e2dfefe9cb",
+   "size": 40186
+  },
+  {
+   "path": "css/shell.css",
+   "sha256": "0f21552860ab1d761d25939c083910df2bfb28a9ad78865902d2d4d6a9278d0e",
+   "size": 17056
+  },
+  {
+   "path": "data/base.js",
+   "sha256": "13a34f68d828e5b77391a6eedcfc0808754d03c8a42c69331ed1d8c64f987c2d",
+   "size": 283587
+  },
+  {
+   "path": "fonts/barlow-600.woff2",
+   "sha256": "215a93c696f442034a46fbb382958f753fda60e30490683aeea6b235fcbb2b66",
+   "size": 22308
+  },
+  {
+   "path": "fonts/barlow-700.woff2",
+   "sha256": "3787a5a419171630e6890cfa47c4da067474d005cd0ff8dc11ec090fdc3ee2b8",
+   "size": 22444
+  },
+  {
+   "path": "fonts/barlow-800.woff2",
+   "sha256": "2515494e8cc2ca07c86ea78766cfa104b796aa6ed5d66821c01d51dbb0b52bce",
+   "size": 22464
+  },
+  {
+   "path": "fonts/bsd.woff2",
+   "sha256": "075292b13a638821b34726b33e49b3b711c4b9bee9b42f2bb68fa3b6ec888f2b",
+   "size": 35504
+  },
+  {
+   "path": "fonts/manrope.woff2",
+   "sha256": "a30ddcd349703aff7464c34bef3fffdff405ee50c113440d7c8693c02d210972",
+   "size": 24836
+  },
+  {
+   "path": "img/coton.webp",
+   "sha256": "1518eb56bb3e6839c9b6aabe1e749ee8541d210982af0013264ff493ee530ef8",
+   "size": 44852
+  },
+  {
+   "path": "img/face.webp",
+   "sha256": "b1e12803b10bd4f2e5511917de32c994b8eaa7de3d3a1203d3ef308e5b70b3e0",
+   "size": 42618
+  },
+  {
+   "path": "img/impatient.webp",
+   "sha256": "290791eb071b510fff0158d77cd53b31736b1c07acc809030e0d602ab35a9f1a",
+   "size": 33204
+  },
+  {
+   "path": "img/marche.webp",
+   "sha256": "cbc0d0a7524bcf818287115aaa06791ecb9bf2bc4c4cf018ef71544bd2a5943c",
+   "size": 50322
+  },
+  {
+   "path": "img/ref.webp",
+   "sha256": "5272a159e35dbababc002a7382d055a157865c000645e79fa4e6b4099a169a55",
+   "size": 16238
+  },
+  {
+   "path": "img/tape.webp",
+   "sha256": "99603c2dfe8efa4544399c41ceb358c2e2a5bd6ccb56924594e9e93ca935087d",
+   "size": 45524
+  },
+  {
+   "path": "index.html",
+   "sha256": "542f4e0b8ffa0889c21dbac7b7c7da03f03eb00584d0eb600cde71891e779cd5",
+   "size": 21193
+  },
+  {
+   "path": "js/config.js",
+   "sha256": "0dd271c7fe07433b043e09bb26361b150d526a0dcc59a5ca92b2fc47fe041fc4",
+   "size": 920
+  },
+  {
+   "path": "js/core.js",
+   "sha256": "a5022607e4ca131743a1ae0accb76b7e9fb5e00dfdd8e0c6e9fd4915e55d036b",
+   "size": 7638
+  },
+  {
+   "path": "js/devices.js",
+   "sha256": "b1c86c6a936de88b5d17f716a229b1e1dcd7de3881c912e5239b031c557f5b8a",
+   "size": 11151
+  },
+  {
+   "path": "js/engine.js",
+   "sha256": "37ab82f045bc73b353eb2a87d385268b97562265aa0787b75954c1fc6d6f242e",
+   "size": 16023
+  },
+  {
+   "path": "js/game.js",
+   "sha256": "d8d4e4ec7ef2bfe39fd3ec1925c6b1adda2e375108bf67caae6f772fdc4fe488",
+   "size": 115023
+  },
+  {
+   "path": "js/legal-config.js",
+   "sha256": "e4757219cd14bc3312dc74f506ade7c6ba10f06ba39c9e801fc7dd836771d3c9",
+   "size": 874
+  },
+  {
+   "path": "js/legal-text.js",
+   "sha256": "8f08faf849e00fb495afc371f82dbfa9c703191ba11b5faaa9170075861c7905",
+   "size": 7817
+  },
+  {
+   "path": "js/licence.js",
+   "sha256": "d0d4b195016769a1d134858d5ff2b76ac3f4f9f0dd99a3a1e8919a7be3104c15",
+   "size": 8650
+  },
+  {
+   "path": "js/native.js",
+   "sha256": "1543479e6c0b1704b0ee67ed33766a05bcd355464e75d4b403ef59f7c05f4fda",
+   "size": 2951
+  },
+  {
+   "path": "js/shell.js",
+   "sha256": "892f88996dfc80cb1d55b28bda4731fa3e8c13cf3ef646c0f5fb9239c80caa48",
+   "size": 14230
+  },
+  {
+   "path": "js/updater.js",
+   "sha256": "d981017fac4cf89874db2c1ae90e2656e7a47a11b4c73b14d60c686685cc8d5b",
+   "size": 16365
+  },
+  {
+   "path": "js/voice.js",
+   "sha256": "653568f9f97fa48e7b7676dbd20a9e1e8990dbc4378a1a8718852e580b23f560",
+   "size": 6313
+  },
+  {
+   "path": "js/voicewheel.js",
+   "sha256": "d8ddaa46ab579dde1af820900ea7c342426e5205cbc7ef5e9151edae11d5678d",
+   "size": 7001
+  },
+  {
+   "path": "privacypolicy.html",
+   "sha256": "e110d973ca2b67226686934366d1e22e0c46d02bbbce78e81b63a33312d755b0",
+   "size": 3130
+  },
+  {
+   "path": "vendor/cap-app.js",
+   "sha256": "e86ea6cda4792b7cc4e535a4a7166ed1ec7666f71001226b596c309a2fd31970",
+   "size": 1808
+  },
+  {
+   "path": "vendor/cap-ble.js",
+   "sha256": "53f2052afcbc7ccb6d35dcaee0a5202ec52cc5693c723de627ac581a668b0624",
+   "size": 44544
+  },
+  {
+   "path": "vendor/cap-core.js",
+   "sha256": "3333389c8cccd266c26399aaf7fc2a695c110684dd6340aea47935416be86a0c",
+   "size": 8726
+  },
+  {
+   "path": "vendor/cap-filesystem.js",
+   "sha256": "73714b0ea208bb7ae18cb2f95e58f0637ec5c9ba6e270a71fb29473a11432dcb",
+   "size": 30907
+  },
+  {
+   "path": "vendor/cap-health.js",
+   "sha256": "066228f6a2289617ae951676c88b9b853afbd06a493643720917b02c16d42376",
+   "size": 1969
+  },
+  {
+   "path": "vendor/cap-network.js",
+   "sha256": "b928886329504e1c7d66cf35055ce94389126fc80262dacbdadb24bf31123ecc",
+   "size": 3105
+  },
+  {
+   "path": "vendor/cap-preferences.js",
+   "sha256": "cc74e113c9d9d038667886b673c1c6753a4b04276e8b410d518350c03c5f3125",
+   "size": 2929
+  },
+  {
+   "path": "vendor/cap-splash.js",
+   "sha256": "0d7641324c594f616f191ea5ecbbc6ce01c4c255abbb72c3672927d159ff7201",
+   "size": 698
+  },
+  {
+   "path": "vendor/cap-statusbar.js",
+   "sha256": "63eecd5fd0aeaa43e0228b197e31d6dbc5eb231398750645ceb05214aa6355bc",
+   "size": 1957
+  },
+  {
+   "path": "vendor/cap-synapse.js",
+   "sha256": "e8fe545e0ac53808ee62911925a683585935be76568405a5885b81947b4f71f8",
+   "size": 1028
+  },
+  {
+   "path": "vendor/cap-tts.js",
+   "sha256": "31eb4d5825efa2a428a43bd0d4d196e4cde4bee383c5a5ae68f2bad40013edc8",
+   "size": 4572
+  }
+ ]
+}
