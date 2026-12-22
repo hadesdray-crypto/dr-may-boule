@@ -1,0 +1,6 @@
+/* Polices embarquées (hors connexion). Latin uniquement : le français y est entièrement couvert. */
+@font-face{font-family:"Big Shoulders Display";font-weight:600 900;font-style:normal;font-display:swap;src:url(../fonts/bsd.woff2) format("woff2")}
+@font-face{font-family:"Manrope";font-weight:200 800;font-style:normal;font-display:swap;src:url(../fonts/manrope.woff2) format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-weight:600;font-style:normal;font-display:swap;src:url(../fonts/barlow-600.woff2) format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-weight:700;font-style:normal;font-display:swap;src:url(../fonts/barlow-700.woff2) format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-weight:800;font-style:normal;font-display:swap;src:url(../fonts/barlow-800.woff2) format("woff2")}
